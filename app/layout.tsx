@@ -145,6 +145,11 @@ export default function RootLayout({
           {isProduction && (
             <>
               <Script
+                src="https://www.googletagmanager.com/gtm.js?id=GTM-W78WWQWH"
+                strategy="afterInteractive"
+              />
+
+              <Script
                 src="https://www.googletagmanager.com/gtag/js?id=G-F7MCW76675"
                 strategy="afterInteractive"
               />
