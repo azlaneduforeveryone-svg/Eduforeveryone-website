@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import TajweedClassesBanner from "@/components/TajweedClassesBanner";
 
 export const metadata: Metadata = {
   title: "Read Holy Quran Online — 4 Ways to Read | EduForEveryone",
@@ -142,6 +143,11 @@ export default function QuranLandingPage() {
             </div>
           </Link>
         ))}
+      </div>
+
+      {/* Tajweed classes announcement */}
+      <div className="mb-10">
+        <TajweedClassesBanner />
       </div>
 
       {/* ── Quran Script Styles Showcase Section ── */}

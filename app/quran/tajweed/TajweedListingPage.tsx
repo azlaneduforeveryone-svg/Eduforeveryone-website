@@ -2,6 +2,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import SurahName from "@/components/quran/SurahName";
+import TajweedClassesBanner from "@/components/TajweedClassesBanner";
 
 type Lang = "en" | "ur" | "hi";
 
@@ -127,6 +128,11 @@ export default function TajweedListingPage({ localSurahs = [] }: { localSurahs?:
           ))}
         </div>
       )}
+
+      {/* Tajweed classes announcement */}
+      <div className="mb-6">
+        <TajweedClassesBanner />
+      </div>
 
       {/* Search + Filter */}
       <div className="flex flex-col sm:flex-row gap-3 mb-6">
