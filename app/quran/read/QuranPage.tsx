@@ -2,6 +2,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import SurahName from "@/components/quran/SurahName";
+import TajweedClassesBanner from "@/components/TajweedClassesBanner";
 
 interface Surah {
   number: number;
@@ -42,6 +43,11 @@ export default function QuranPage() {
         <h1 className="text-4xl font-bold text-gray-900 mb-2">The Holy Quran</h1>
         <p className="text-gray-500" style={{ fontFamily: "var(--font-arabic), 'Amiri', serif" }}>القرآن الكريم</p>
         <p className="text-gray-400 text-sm mt-2">114 Surahs · 6,236 Ayahs · 40+ Translations · Audio Recitation</p>
+      </div>
+
+      {/* Tajweed classes announcement */}
+      <div className="mb-6">
+        <TajweedClassesBanner />
       </div>
 
       {/* Search + Filter */}
