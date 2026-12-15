@@ -2077,6 +2077,1046 @@ A **liquid barometer** measures **atmospheric pressure**.
 - To explain an everyday example, use the pattern: "bigger area, so smaller pressure, so it does not sink into the snow".
 - Give pressure in Pa (or N/m²). 1 kPa = 1000 Pa.
 - For liquid pressure questions, mention both depth and density.`,
+  "2.1.1": `## What you need to know
+
+- The properties that make **solids**, **liquids** and **gases** different.
+- The names for the **changes of state**: melting, freezing (solidification), boiling, evaporation and condensation.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| State of matter | Solid, liquid or gas |
+| Melting | Solid turning into liquid |
+| Freezing (solidification) | Liquid turning into solid |
+| Boiling | Liquid turning into gas, all through the liquid, at the boiling point |
+| Evaporation | Liquid turning into gas from the surface only, at any temperature |
+| Condensation | Gas turning into liquid |
+| Fixed shape | Keeps its shape without a container |
+| Compress | Squash into a smaller volume |
+
+## The three states of matter
+
+Everything around you is a solid, a liquid or a gas. Ice, water and steam are the same substance in its three states.
+
+| Property | Solid | Liquid | Gas |
+|---|---|---|---|
+| Shape | Fixed shape | Takes the shape of its container | Fills the whole container |
+| Volume | Fixed volume | Fixed volume | No fixed volume: spreads out to fill the space |
+| Can it flow? | No | Yes | Yes |
+| Can it be compressed (squashed)? | Almost not at all | Almost not at all | Yes, easily |
+| Density | High | High (usually a little less than the solid) | Very low |
+| Example | Ice, a brick, a coin | Water, oil, milk | Steam, air, the gas in a balloon |
+
+### Real-life examples
+
+- You can **squash** a sealed syringe full of air, but not one full of water. Gases compress easily; liquids do not.
+- Water poured from a jug into a glass takes the **shape** of the glass, but the **volume** stays the same.
+- A smell from the kitchen spreads through the whole house. A gas **fills** all the space it can reach.
+
+## Changes of state
+
+![A diagram of the three states with arrows between them: melting from solid to liquid, freezing from liquid to solid, boiling and evaporation from liquid to gas, and condensation from gas to liquid](/images/physics/2-1-1-changes.svg)
+
+| Change | From | To | Everyday example |
+|---|---|---|---|
+| Melting | Solid | Liquid | Ice cream melting on a hot day |
+| Freezing (solidification) | Liquid | Solid | Water turning to ice in the freezer |
+| Boiling | Liquid | Gas | Water bubbling in a kettle at 100 °C |
+| Evaporation | Liquid | Gas | Wet clothes drying on a washing line |
+| Condensation | Gas | Liquid | Water drops forming on a cold glass of juice |
+
+> Melting and freezing are opposites. Boiling (or evaporation) and condensation are opposites.
+
+> Solids turning straight into gases, and gases turning straight into solids, are not in your syllabus.
+
+## Common mistakes
+
+- Saying a liquid has a fixed shape. It has a fixed **volume**, but takes the **shape** of its container.
+- Calling condensation "evaporation" or the other way round. Condensation is gas to liquid.
+- Thinking steam is the white cloud above a kettle. Steam is invisible. The white cloud is tiny drops of water that have already condensed.
+
+## Exam tips
+
+- Learn the property table. Questions often ask for "one property of a gas that a solid does not have".
+- Use the exact names of the changes of state. "Solidification" and "freezing" both earn the mark.`,
+  "2.1.2": `## What you need to know
+
+- How the particles in solids, liquids and gases are **arranged**, how far apart they are (**separation**) and how they **move**, with simple particle diagrams.
+- How particle motion is linked to **temperature**, and what **absolute zero** (−273 °C) is.
+- How a gas produces **pressure** by its particles hitting surfaces.
+- Extended and O Level: how the **forces** and **distances** between particles explain the properties of each state, and pressure as **force per unit area**.
+- IGCSE only: **Brownian motion** as evidence for moving particles.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Particle | A tiny piece of matter: an atom, a molecule, an ion or an electron |
+| Kinetic particle model | The idea that all matter is made of tiny particles that are always moving |
+| Separation | How far apart the particles are |
+| Kinetic energy | Energy a particle has because it is moving |
+| Absolute zero | The lowest possible temperature, −273 °C, where particles have the least kinetic energy |
+| Gas pressure | The force per unit area made by gas particles hitting a surface |
+
+## The particle model
+
+All matter is made of tiny **particles** (atoms, molecules or ions) that are always moving. This is the **kinetic particle model**. ("Kinetic" means "to do with movement".)
+
+![Particle diagrams: a solid with particles packed in a regular pattern, a liquid with particles close together but jumbled, and a gas with particles far apart moving fast in all directions](/images/physics/2-1-2-particles.svg)
+
+| | Solid | Liquid | Gas |
+|---|---|---|---|
+| Arrangement | Regular pattern (a lattice) | Random, jumbled | Random |
+| Separation | Very close, touching | Close, mostly touching | Far apart, about 10 times further than in a liquid |
+| Motion | Vibrate about fixed positions | Move around each other, slide past | Move fast, in straight lines, in all directions, at random |
+
+### Real-life example: why can you pour water but not ice?
+
+1. In ice (a solid), the particles are held in fixed positions. They can only vibrate, so the ice keeps its shape.
+2. In water (a liquid), the particles can slide past each other. So water flows and takes the shape of the glass.
+3. In steam (a gas), the particles are far apart and fly about freely. So steam spreads out and can be squashed.
+
+## Temperature and particle motion
+
+When you heat something, its particles **move faster**. They have more **kinetic energy**.
+
+| Temperature | What the particles do |
+|---|---|
+| Higher | Move or vibrate faster: more kinetic energy |
+| Lower | Move or vibrate more slowly: less kinetic energy |
+| Absolute zero, −273 °C | Have the least possible kinetic energy. Nothing can be colder |
+
+> There is no upper limit to temperature, but there is a lower limit: **absolute zero, −273 °C**. At absolute zero the particles have the least kinetic energy they can ever have.
+
+## Gas pressure
+
+Gas particles move fast in all directions. When they **hit the walls** of their container, they push on them. Millions of these collisions every second make a steady force on the wall. This is **gas pressure**.
+
+1. Each particle hits the wall and bounces off.
+2. Each collision gives the wall a tiny push.
+3. All the pushes together make a force on the wall.
+4. More collisions per second, or harder collisions, make a bigger pressure.
+
+**Real-life example:** when you pump up a bicycle tyre, you push more air particles into it. More particles hit the inside of the tyre every second, so the pressure goes up and the tyre feels hard.
+
+## Extended and O Level: forces between particles
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### Forces and distances explain the properties
+
+The particles (atoms, molecules, ions and electrons) attract each other. How strong these forces are, and how far apart the particles are, explains why each state behaves as it does.
+
+| | Solid | Liquid | Gas |
+|---|---|---|---|
+| Forces between particles | Strong | Weaker, but still important | Almost none, except during collisions |
+| Distance between particles | Very small | Small | Large |
+| So the state... | Keeps a fixed shape and volume | Keeps a fixed volume, but can flow | Has no fixed shape or volume, and is easy to compress |
+
+1. A solid keeps its shape because strong forces hold each particle in place.
+2. A liquid keeps its volume because the forces still hold the particles close together. But the particles have enough energy to move past each other, so it flows.
+3. A gas spreads out because the forces are too weak to hold the fast particles together. There is lots of empty space, so it is easy to compress.
+
+### Pressure as force per unit area
+
+When gas particles hit a surface, each collision exerts a force on it. Pressure is this **force per unit area** of the surface (p = F ÷ A from topic 1.8).
+
+## IGCSE only: Brownian motion
+
+> **IGCSE only (Core and Extended).** O Level students can skip from here to Common mistakes.
+
+### What you see
+
+If you look through a microscope at **smoke in air** (or pollen grains in water), you see tiny bright specks **jiggling about at random**. This random movement is called **Brownian motion**.
+
+![A smoke cell under a microscope, and the random zigzag path of one smoke particle as it is hit by air molecules](/images/physics/2-1-2-brownian.svg)
+
+### What it shows
+
+1. The smoke specks are **microscopic particles**: small, but big enough to see with a microscope.
+2. They are being hit, on all sides, by **air molecules** that are far too small to see.
+3. The molecules hit at random, so at any moment more hit one side than the other. The speck gets knocked one way, then another.
+4. This is **evidence for the kinetic particle model**: it shows that the air molecules really are moving fast and at random.
+
+### IGCSE Extended: why the specks move
+
+The air **molecules** are tiny, but they move **very fast**. When a fast molecule hits a much bigger, slower **microscopic particle** (a smoke speck), it gives it a push. Many collisions in random directions make the speck follow a random zigzag path.
+
+> Be careful with words. The **molecules** of air are what you cannot see. The **smoke particles** (microscopic particles) are what you can see moving. Do not say "you can see the air molecules moving".
+
+## Common mistakes
+
+- Drawing gas particles close together. In a gas they are far apart.
+- Saying particles in a solid do not move. They **vibrate** about fixed positions.
+- Saying particles expand when heated. The particles stay the same size; they move faster and further apart.
+- Saying the smoke particles in Brownian motion are molecules. The smoke specks are hit **by** the air molecules.
+
+## Exam tips
+
+- In particle diagrams, draw solid particles in neat rows touching, liquid particles touching but jumbled, and gas particles spread far apart.
+- When you explain gas pressure, use the words "particles", "collide with the walls", "force" and "per unit area".
+- Remember absolute zero as **−273 °C**. It comes up again in topic 2.1.3.`,
+  "2.1.3": `## What you need to know
+
+- How the pressure of a fixed mass of gas changes when you change its **temperature** (at constant volume) or its **volume** (at constant temperature), explained with particles.
+- How to convert between **kelvin** and **degrees Celsius**: **T (in K) = θ (in °C) + 273**.
+- Extended and O Level: how to use **pV = constant** (p₁V₁ = p₂V₂) and its graph.
+- O Level only: how the **volume** of a gas changes with **temperature** at constant pressure.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Fixed mass of gas | The amount of gas does not change: none gets in or out |
+| Constant volume | The container cannot get bigger or smaller |
+| Constant temperature | The gas stays at the same temperature |
+| Kelvin (K) | The unit of the absolute temperature scale. 0 K is absolute zero |
+| Absolute zero | 0 K, which is −273 °C |
+
+## Pressure and temperature (constant volume)
+
+Heat a gas in a sealed, rigid container and its pressure goes **up**.
+
+1. The particles gain kinetic energy and move **faster**.
+2. They hit the walls **more often** (more collisions per second).
+3. They also hit the walls **harder**.
+4. So the force on the walls increases, and the **pressure increases**.
+
+**Real-life examples:**
+
+- Car tyres have a higher pressure after a long drive, because the air inside gets warm.
+- An aerosol can says "Do not heat". Heating it raises the pressure inside and it could burst.
+- A football left in the hot sun feels harder, because the air inside is at a higher pressure.
+
+## Pressure and volume (constant temperature)
+
+Squash a gas into a smaller volume (without changing its temperature) and its pressure goes **up**.
+
+![A gas in a cylinder with a piston. When the piston is pushed in, the same particles are in a smaller space, so they hit the walls more often and the pressure rises](/images/physics/2-1-3-compress.svg)
+
+1. The same number of particles is now in a **smaller space**.
+2. The particles still move at the same speed (same temperature).
+3. But they hit each part of the walls **more often**, because they have less far to travel.
+4. So the **pressure increases**.
+
+**Real-life example:** put your finger over the end of a bicycle pump and push the handle in. It gets harder and harder to push, because the pressure of the trapped air keeps rising.
+
+## The kelvin temperature scale
+
+The **kelvin scale** starts at **absolute zero**. So 0 K is the coldest possible temperature. One kelvin is the same size as one degree Celsius.
+
+> **T (in K) = θ (in °C) + 273**
+
+| | °C | K |
+|---|---|---|
+| Absolute zero | −273 | 0 |
+| Water freezes | 0 | 273 |
+| Room temperature | 27 | 300 |
+| Water boils | 100 | 373 |
+
+**Problem:** Change 27 °C into kelvin, and 350 K into °C.
+
+1. T = 27 + 273 = 300 K.
+2. θ = T − 273 = 350 − 273 = 77 °C.
+
+**Answer:** 300 K and 77 °C
+
+> Write kelvin as "K", not "°K". Temperatures in kelvin are never negative.
+
+## Extended and O Level: pV = constant
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+For a **fixed mass of gas** at **constant temperature**, pressure × volume stays the same.
+
+> **pV = constant**, so **p₁V₁ = p₂V₂**
+
+| Symbol | Means |
+|---|---|
+| p₁, V₁ | Pressure and volume at the start |
+| p₂, V₂ | Pressure and volume at the end |
+
+You can use any units, as long as both pressures use the same unit and both volumes use the same unit.
+
+**Problem:** A syringe holds 60 cm³ of air at 100 kPa. The end is sealed and the plunger is pushed in until the volume is 20 cm³. The temperature does not change. Find the new pressure.
+
+1. p₁V₁ = p₂V₂.
+2. 100 × 60 = p₂ × 20.
+3. p₂ = 6000 ÷ 20 = 300 kPa.
+
+**Answer:** 300 kPa. The volume is a third, so the pressure is three times bigger.
+
+**Problem:** A bubble of gas has a volume of 2.0 cm³ at the bottom of a lake, where the pressure is 300 kPa. What is its volume at the surface, where the pressure is 100 kPa? (Assume the temperature stays the same.)
+
+1. p₁V₁ = p₂V₂.
+2. 300 × 2.0 = 100 × V₂.
+3. V₂ = 600 ÷ 100 = 6.0 cm³.
+
+**Answer:** 6.0 cm³. The bubble gets bigger as it rises.
+
+### The graph of pressure against volume
+
+![A graph of pressure against volume for a gas at constant temperature: a curve that falls steeply at small volumes and flattens out at large volumes, passing through 100 kPa at 60 cm³ and 300 kPa at 20 cm³](/images/physics/2-1-3-pv-graph.svg)
+
+1. The curve goes **down**: bigger volume, smaller pressure.
+2. It is a **curve**, not a straight line. Doubling the volume halves the pressure.
+3. Every point on the curve gives the same value of p × V.
+
+## O Level only: volume and temperature (constant pressure)
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+Heat a gas that is free to expand (so its pressure stays the same) and its **volume increases**.
+
+1. The particles move faster and hit the walls harder and more often.
+2. If the container can expand (like a balloon or a moving piston), the walls are pushed outwards.
+3. The gas takes up more space until the pressure is back to its starting value.
+
+**Real-life examples:**
+
+- A balloon taken from a cold room into warm sunshine gets bigger.
+- A hot-air balloon: heating the air makes it expand, so it becomes less dense than the cold air outside and rises.
+
+## Common mistakes
+
+- Forgetting to add 273 when changing °C to K.
+- Saying the particles hit the walls harder when a gas is squashed at constant temperature. Their speed is the same; they just hit **more often**.
+- Using pV = constant when the temperature changes. It only works at constant temperature.
+- Drawing the pressure-volume graph as a straight line.
+
+## Exam tips
+
+- In particle explanations, always say what happens to the **speed** of the particles, the **number of collisions per second**, and the **pressure**.
+- For pV = constant, write p₁V₁ = p₂V₂ first, then put the numbers in.
+- Check your answer makes sense: smaller volume should give a bigger pressure.`,
+  "2.2.1": `## What you need to know
+
+- That solids, liquids and gases **expand** when they are heated (at constant pressure).
+- Everyday **uses** and **problems** caused by thermal expansion, including the **liquid-in-glass thermometer**.
+- Extended and O Level: how to explain expansion with **particles**, and why gases expand most and solids least.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Thermal expansion | Getting bigger when heated |
+| Contraction | Getting smaller when cooled |
+| Expansion gap | A small gap left so a structure has room to expand on hot days |
+| Liquid-in-glass thermometer | A thermometer where a liquid (like alcohol or mercury) expands up a thin glass tube |
+
+## Things expand when heated
+
+Almost everything gets bigger when it gets hotter, and smaller when it cools down.
+
+| State | How much it expands |
+|---|---|
+| Solid | A very small amount |
+| Liquid | More than a solid |
+| Gas | Much more than a liquid |
+
+You do not notice a steel ruler getting longer in the sun, but a balloon in the sun gets visibly bigger.
+
+## Everyday problems caused by expansion
+
+![A bridge with an expansion gap at one end, closed on a hot day and open on a cold day, and overhead power cables that sag in summer and are tighter in winter](/images/physics/2-2-1-gaps.svg)
+
+| Example | Problem | Solution |
+|---|---|---|
+| Bridges | A long steel or concrete bridge expands on hot days and could crack or buckle | Leave **expansion gaps** at the ends, often with rollers |
+| Railway tracks | Rails can bend out of shape in the heat | Small gaps between rail sections, or rails laid under tension |
+| Power cables | Cables sag in summer | Hang them with some slack, so they do not snap when they contract in winter |
+| Glass | Thick glass can crack if boiling water is poured in quickly | Use heat-proof glass, or warm the glass first |
+| Pavements and concrete roads | Slabs push against each other in the heat | Leave gaps filled with soft material between slabs |
+
+## Everyday uses of expansion
+
+- **Liquid-in-glass thermometer** (see below).
+- **Loosening a jar lid:** run hot water over a tight metal lid. The metal expands more than the glass, so the lid comes off more easily.
+- **Fitting a metal ring or wheel rim:** heat the ring so it expands and slides on, then it shrinks tight as it cools.
+
+## The liquid-in-glass thermometer
+
+![A liquid-in-glass thermometer: a bulb of liquid at the bottom, a very thin tube (capillary) up the middle, and a scale in degrees Celsius](/images/physics/2-2-1-thermometer.svg)
+
+1. A small **bulb** holds the liquid (often coloured alcohol).
+2. When the temperature rises, the liquid **expands**.
+3. The only place it can go is up a very **thin tube** (the capillary), so a small expansion makes the thread rise a long way.
+4. The height of the thread shows the temperature on the scale.
+
+> A thin tube makes the thermometer more sensitive: a small temperature change gives a big change in length.
+
+## Extended and O Level: explaining expansion with particles
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+When something is heated, its particles gain kinetic energy and **move or vibrate more**. They push each other a little **further apart**, so the whole object takes up more space.
+
+| State | Forces between particles | So the expansion is... |
+|---|---|---|
+| Solid | Strong forces hold particles tightly in place | Smallest: particles vibrate a bit more but cannot move far |
+| Liquid | Weaker forces | Bigger: particles move about and spread out more |
+| Gas | Almost no forces | Biggest: nothing holds the fast particles together |
+
+> The particles themselves do **not** get bigger. The **spaces between them** get bigger.
+
+## Common mistakes
+
+- Saying the particles expand. The particles stay the same size; they move further apart.
+- Saying solids expand most. Gases expand most, then liquids, then solids.
+- Forgetting the opposite effect: things **contract** when they cool, which is why cables need slack.
+
+## Exam tips
+
+- For "explain why a bridge has gaps", say: the bridge **expands** on hot days; without gaps it would push against the ends and could **buckle or crack**.
+- For particle explanations, use: "particles gain kinetic energy, vibrate more, move further apart".`,
+  "2.2.2": `## What you need to know
+
+- That when an object's temperature rises, its **internal energy** increases.
+- Extended and O Level: that a temperature rise means the **average kinetic energy** of the particles increases.
+- Extended and O Level: what **specific heat capacity** is, how to use **c = ΔE ÷ (mΔθ)**, and the experiments to measure it for a solid and a liquid.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Internal energy | The total energy of all the particles in an object |
+| Temperature | How hot something is. It goes up when the particles' average kinetic energy goes up |
+| Specific heat capacity | The energy needed to raise the temperature of 1 kg of a substance by 1 °C |
+| Δθ (delta theta) | Change in temperature |
+
+## Temperature and internal energy
+
+Everything is made of particles that move. The total energy stored by all the particles is the object's **internal energy**.
+
+When you heat something and its **temperature rises**, its **internal energy increases**.
+
+**Real-life example:** a pan of water on a cooker. Energy from the flame goes into the water's internal store, and its temperature rises.
+
+## Extended and O Level: specific heat capacity
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### Temperature and kinetic energy
+
+A rise in temperature means the **average kinetic energy of all the particles** in the object goes up. The particles move or vibrate faster on average.
+
+### What specific heat capacity means
+
+Heat 1 kg of water and 1 kg of sand with the same amount of energy. The sand gets much hotter. Different materials need different amounts of energy to warm up.
+
+The **specific heat capacity**, c, is the energy needed **per unit mass per unit temperature increase**: the energy to warm 1 kg by 1 °C.
+
+> **c = ΔE ÷ (m × Δθ)**, so **ΔE = m × c × Δθ**
+
+| Symbol | Means | Unit |
+|---|---|---|
+| c | specific heat capacity | J/(kg °C) |
+| ΔE | energy transferred | J |
+| m | mass | kg |
+| Δθ | change in temperature | °C |
+
+| Material | c in J/(kg °C) |
+|---|---|
+| Water | 4200 |
+| Cooking oil | 2000 |
+| Aluminium | 900 |
+| Sand (dry) | 800 |
+| Copper | 390 |
+
+Water has a very **high** specific heat capacity. It takes a lot of energy to warm up, and it gives out a lot as it cools.
+
+**Problem:** How much energy is needed to heat 0.50 kg of water from 20 °C to 100 °C in a kettle? (c = 4200 J/(kg °C))
+
+1. Δθ = 100 − 20 = 80 °C.
+2. ΔE = m × c × Δθ = 0.50 × 4200 × 80.
+3. ΔE = 168 000 J.
+
+**Answer:** 168 000 J (168 kJ)
+
+### Real-life examples
+
+- **Hot sand, cool sea:** on a sunny beach the sand gets very hot, but the sea stays cool. Water's specific heat capacity is about 5 times bigger than sand's.
+- **Central heating and car engines** use water to carry energy, because water stores a lot of energy for each degree.
+- **A hot-water bottle** stays warm for a long time because the water releases a lot of energy as it cools.
+
+### Experiment: specific heat capacity of a solid
+
+![An aluminium block with an electric heater in one hole and a thermometer in another, wrapped in insulation, with the heater connected to a power supply](/images/physics/2-2-2-block.svg)
+
+1. Measure the **mass** of the metal block on a balance.
+2. Put an electric heater in one hole and a thermometer in the other. A drop of oil in the thermometer hole helps good contact.
+3. Wrap the block in **insulation** to cut energy losses.
+4. Record the **starting temperature**.
+5. Switch the heater on for a measured **time** (for example 270 s). Use a heater of known **power**.
+6. Switch off. Record the **highest temperature** reached.
+7. Energy supplied ΔE = power × time.
+8. Use c = ΔE ÷ (m × Δθ).
+
+**Problem:** A 1.0 kg aluminium block is heated by a 50 W heater for 270 s. Its temperature rises from 20.0 °C to 35.0 °C. Find c.
+
+1. ΔE = power × time = 50 × 270 = 13 500 J.
+2. Δθ = 35.0 − 20.0 = 15.0 °C.
+3. c = 13 500 ÷ (1.0 × 15.0) = 900 J/(kg °C).
+
+**Answer:** 900 J/(kg °C)
+
+> Real results are usually a little **too high**. Some energy escapes to the air, so not all of it warms the block. Insulation reduces this error.
+
+### Experiment: specific heat capacity of a liquid
+
+1. Measure the **mass** of an empty beaker, add water, and measure again. The difference is the mass of water.
+2. Put in a heater and a thermometer. **Stir** the water so it heats evenly.
+3. Record the starting temperature, heat for a measured time, record the final temperature.
+4. Use ΔE = power × time, then c = ΔE ÷ (m × Δθ).
+
+**Problem:** 0.20 kg of water is heated by a 40 W heater for 210 s. The temperature rises by 10 °C. Find c.
+
+1. ΔE = 40 × 210 = 8400 J.
+2. c = 8400 ÷ (0.20 × 10) = 4200 J/(kg °C).
+
+**Answer:** 4200 J/(kg °C)
+
+## Common mistakes
+
+- Mixing up temperature and internal energy. A bath of warm water has much more internal energy than a cup of hot tea, even though the tea is hotter.
+- Using the final temperature instead of the **change** in temperature.
+- Using mass in grams. Change it to kg.
+- Forgetting to stir the liquid in the experiment.
+
+## Exam tips
+
+- Learn the definition word for word: "the energy required per unit mass per unit temperature increase".
+- In experiment questions, mention: measure mass, insulate, measure time and power, find the temperature rise, then use the equation.
+- Say why the answer may be too big: energy lost to the surroundings.`,
+  "2.2.3": `## What you need to know
+
+- That **melting** and **boiling** take in energy **without a change in temperature**.
+- The melting and boiling points of water: **0 °C** and **100 °C** at standard atmospheric pressure.
+- How to explain **condensation** and **solidification** with particles.
+- That **evaporation** is the escape of the more energetic particles from the surface of a liquid, and that it **cools** the liquid.
+- Extended and O Level: the differences between **boiling and evaporation**, what affects **how fast** a liquid evaporates, and how evaporation cools things it touches.
+- O Level only: **latent heat** explained with particles and the forces between them.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Melting point | The temperature at which a solid melts (and the liquid freezes) |
+| Boiling point | The temperature at which a liquid boils |
+| Evaporation | Particles escaping from the surface of a liquid, at any temperature |
+| Condensation | Gas turning into a liquid |
+| Solidification | Liquid turning into a solid (freezing) |
+| Latent heat | Energy taken in or given out during a change of state, with no change of temperature |
+
+## Melting and boiling: energy in, no temperature change
+
+Put ice from the freezer in a pan and heat it steadily. Measure the temperature every minute.
+
+![A heating curve for water: temperature rises from minus 20 °C to 0 °C, stays flat at 0 °C while the ice melts, rises to 100 °C, stays flat at 100 °C while the water boils, then rises again as steam](/images/physics/2-2-3-heating-curve.svg)
+
+| Part of the graph | What is happening | Temperature |
+|---|---|---|
+| A | Ice warming up | Rising |
+| B (flat) | Ice **melting** | Stays at **0 °C** |
+| C | Water warming up | Rising |
+| D (flat) | Water **boiling** | Stays at **100 °C** |
+| E | Steam warming up | Rising |
+
+During melting and boiling, energy is still going in, but the **temperature does not change**. The energy is being used to change the state.
+
+> Water melts at **0 °C** and boils at **100 °C** at standard atmospheric pressure (sea level).
+
+## Condensation and solidification
+
+These are the opposites of boiling and melting. Energy is **given out**.
+
+1. **Condensation:** gas particles cool and slow down. When they hit a cold surface, they lose energy and cannot escape each other. They come close together and form a liquid. Example: drops on a bathroom mirror after a shower.
+2. **Solidification (freezing):** liquid particles slow down as they cool. At the freezing point they stop sliding past each other and settle into a fixed, regular pattern. Example: water in an ice tray.
+
+## Evaporation
+
+In a liquid, the particles move at **different speeds**. Some are fast, some slow.
+
+![Particles in a liquid: a few of the fastest particles near the surface escape into the air, leaving slower particles behind](/images/physics/2-2-3-evaporation.svg)
+
+1. Some of the **faster, more energetic** particles near the surface have enough energy to **escape** into the air.
+2. This is **evaporation**. It happens at **any** temperature, not just at the boiling point.
+3. The particles left behind are, on average, the **slower** ones.
+4. So the average kinetic energy of the liquid goes down: **the liquid cools**.
+
+**Real-life examples:**
+
+- You feel cold getting out of a swimming pool, as the water evaporates from your skin.
+- Sweating cools you down.
+- Wet clothes dry on a washing line even though the water never boils.
+
+## Extended and O Level: more on evaporation
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### Boiling and evaporation compared
+
+| | Evaporation | Boiling |
+|---|---|---|
+| Where it happens | Only at the surface | All through the liquid (bubbles form inside) |
+| Temperature | Any temperature | Only at the boiling point |
+| Speed | Slow | Fast |
+| Bubbles? | No | Yes |
+| Effect on the liquid's temperature | Cools it | Temperature stays the same while it boils |
+
+### What makes evaporation faster
+
+| Factor | Faster evaporation when... | Why | Example |
+|---|---|---|---|
+| Temperature | The liquid is **hotter** | More particles have enough energy to escape | Clothes dry faster on a hot day |
+| Surface area | The surface is **bigger** | More particles are at the surface, ready to escape | Spreading clothes out, a puddle drying faster than a glass of water |
+| Air movement | Air **moves** over the surface (wind, a fan) | Escaped particles are carried away before they can fall back in | Clothes dry faster on a windy day |
+
+### How evaporation cools an object
+
+When a liquid evaporates from an object (like sweat on your skin), the escaping particles take energy away. The liquid cools, so it is **colder than the object**. Energy then flows from the object into the liquid. So the **object cools too**.
+
+**Real-life example:** a clay water pot (matka). Water slowly seeps through the clay and evaporates from the outside. This cools the pot and the water inside, even on a hot day.
+
+## O Level only: latent heat
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+**Latent heat** is the energy taken in or given out when a substance changes state, with **no change in temperature**.
+
+| Change | What the energy does |
+|---|---|
+| Melting | Breaks some of the **forces** holding particles in their fixed positions, so they can slide past each other |
+| Boiling | Overcomes the **forces** between particles completely, and pushes them far apart |
+| Condensing and freezing | Particles come closer together and the forces pull them in. Energy is **given out** |
+
+1. While ice is melting, the energy going in does not make the particles move faster on average, so the temperature stays at 0 °C.
+2. Instead, it is used to **break the bonds** (forces of attraction) between the particles.
+3. Boiling needs much more energy than melting, because the particles must be pulled completely apart.
+
+**Real-life example:** a burn from steam at 100 °C is worse than a burn from water at 100 °C. As the steam condenses on your skin, it gives out its latent heat as well.
+
+## Common mistakes
+
+- Saying the temperature rises while ice melts. It stays at 0 °C until all the ice has melted.
+- Saying evaporation only happens at 100 °C. It happens at any temperature.
+- Saying evaporation happens because the liquid is heated. The fastest particles escape, so the liquid **cools**.
+
+## Exam tips
+
+- In a heating curve question, point to the flat parts and say "changing state: energy is going in but the temperature does not change".
+- For evaporation cooling, use: "the **more energetic** particles escape, so the **average kinetic energy** of the remaining particles decreases, so the temperature falls".
+- Remember the three factors for evaporation: **temperature, surface area, air movement**.`,
+  "2.3.1": `## What you need to know
+
+- What **conduction** is, and which materials are good **conductors** and which are **insulators**.
+- Experiments that show the difference between good and bad thermal conductors.
+- Extended and O Level: how conduction works in solids (**lattice vibrations**), and why metals are best (**free electrons**).
+- Extended only: why gases and most liquids conduct badly, and solids that are in between.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Conduction | Thermal energy passing through a material from particle to particle, without the material moving |
+| Thermal conductor | A material that lets thermal energy pass through easily, such as copper |
+| Thermal insulator | A material that is a bad conductor, such as wood, plastic or air |
+| Lattice | The regular pattern of particles in a solid |
+| Free (delocalised) electrons | Electrons in a metal that are not tied to one atom and can move through it |
+
+## Conductors and insulators
+
+Stir hot soup with a metal spoon and the handle soon gets hot. A wooden spoon stays cool. Thermal energy travels through the metal much faster: metal is a good **conductor**, and wood is an **insulator** (a bad conductor).
+
+| Good conductors | Bad conductors (insulators) |
+|---|---|
+| Metals: copper, aluminium, iron, steel | Wood, plastic, glass, rubber, cloth, wool |
+| | Liquids such as water (most liquids) |
+| | Gases, especially still air |
+
+**Real-life examples:**
+
+- Pans are made of metal, so energy reaches the food quickly. Their handles are plastic or wood, so you do not burn your hand.
+- A metal bench feels colder than a wooden one on a cold morning, even though both are at the same temperature. The metal conducts energy away from your hand faster.
+- Woolly jumpers and duvets trap **air**, a very good insulator.
+
+## Experiment: comparing conductors
+
+![Rods of copper, aluminium, iron and glass sticking out from a tank of hot water. Each rod has a small piece of wax at its far end. The wax on the copper rod melts first and the wax on the glass rod last](/images/physics/2-3-1-rods.svg)
+
+1. Take rods of different materials, all the **same length and thickness**.
+2. Stick a small bead of **wax** (or a drawing pin held by wax) at the end of each rod.
+3. Put the other ends in **hot water** at the same time.
+4. Time how long it takes for each piece of wax to melt.
+5. The wax melts **first** on the **best conductor**.
+
+**Typical result:** copper first, then aluminium, then iron, then glass (which may not melt it at all).
+
+> To make it a fair test, keep the rods the same size and put them in the hot water at the same time and to the same depth.
+
+### Another experiment: paper on a wood and brass rod
+
+Wrap a sheet of paper tightly round a rod that is half wood and half brass, then pass it quickly over a flame. The paper over the **wood** scorches, but the paper over the **brass** does not. The brass conducts the energy away from the paper so fast that it does not get hot enough to burn.
+
+## Extended and O Level: how conduction works
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+![Two ways energy is conducted in a metal: vibrating atoms in the lattice pass energy to their neighbours, and fast free electrons carry energy quickly through the metal](/images/physics/2-3-1-electrons.svg)
+
+### In all solids: lattice vibrations
+
+1. The particles at the hot end gain energy and **vibrate more**.
+2. They bump into their neighbours and make them vibrate more too.
+3. This passes the energy along the **lattice**, particle by particle, to the cold end.
+
+This is slow, so non-metals like glass and wood are poor conductors.
+
+### In metals: free electrons as well
+
+Metals also have **free (delocalised) electrons** that can move through the whole metal.
+
+1. At the hot end, the free electrons gain kinetic energy and move **faster**.
+2. They travel quickly through the metal and collide with particles further along, passing on energy.
+3. This is much faster than lattice vibrations alone.
+
+That is why **metals are the best thermal conductors**.
+
+## Extended only: liquids, gases and in-between solids
+
+> **Extended only.** IGCSE Core and O Level students can skip from here to Common mistakes.
+
+### Why gases and most liquids conduct badly
+
+| | Why conduction is poor |
+|---|---|
+| Gases | Particles are **far apart**, so they collide with each other far less often. Energy is passed on very slowly |
+| Most liquids | Particles are close, but not in a fixed lattice, and there are no free electrons. Energy passes slowly |
+
+### Solids in between
+
+Some solids are better than insulators but worse than metals. Examples include **glass**, **concrete** and **brick**. They conduct only by lattice vibrations (no free electrons), but their particles are closely packed, so they conduct better than wood or air.
+
+## Common mistakes
+
+- Saying insulators "stop" energy. They only **slow** it down.
+- Saying cold travels into your hand from a metal bench. Energy travels **out of** your hand into the metal.
+- Saying particles move along the rod. In conduction, the particles stay in place and pass the **energy** along.
+
+## Exam tips
+
+- For the rod experiment, mention: same length, same thickness, same starting time, and the first wax to melt shows the best conductor.
+- For "why are metals good conductors", mention **free electrons** as well as vibrations.`,
+  "2.3.2": `## What you need to know
+
+- That **convection** is an important way thermal energy moves through **liquids and gases**.
+- How to explain convection using **density** changes.
+- Experiments that show convection.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Convection | Thermal energy carried by a moving liquid or gas (a fluid) |
+| Fluid | A liquid or a gas: anything that can flow |
+| Convection current | The circular flow of a fluid caused by heating at one place |
+| Density | Mass per unit volume (topic 1.4) |
+
+## What convection is
+
+In **conduction**, energy passes through a material that stays still. In **convection**, the liquid or gas itself **moves**, carrying the energy with it.
+
+Convection only happens in **liquids and gases** (fluids), because their particles can move around. It cannot happen in solids.
+
+## How convection works: density
+
+![A beaker of water heated at one bottom corner. A purple crystal at the bottom shows the coloured water rising above the flame, moving across the top, sinking on the far side and flowing back along the bottom](/images/physics/2-3-2-beaker.svg)
+
+1. The fluid near the heater gets **hot**.
+2. Its particles move faster and spread out, so it **expands**.
+3. Its **density decreases** (same mass, bigger volume).
+4. The less dense, warmer fluid **rises**, like a cork floating up in water.
+5. Cooler, **denser** fluid **sinks** to take its place.
+6. This cooler fluid is then heated, and the cycle repeats.
+
+This circular flow is called a **convection current**.
+
+## Experiment: convection in water
+
+1. Fill a beaker with cold water and let it settle.
+2. Carefully drop a small **crystal of potassium manganate(VII)** down a tube so it sits at the bottom, at one side.
+3. Gently heat the water just under the crystal with a small flame.
+4. Watch the purple colour: it **rises** above the flame, moves across the top, **sinks** on the far side and flows back along the bottom.
+
+> Heat only a small area, and gently, so you can see the current clearly.
+
+## Experiment: convection in air
+
+1. Hold a lit candle or a glowing splint near the top of a hot radiator (or above a lit candle in a box with two chimneys).
+2. The smoke is carried **upwards** by the rising warm air.
+3. In the chimney box, smoke drawn in at one chimney comes out of the other, showing air flowing in a current.
+
+## Real-life examples
+
+| Example | How convection is used |
+|---|---|
+| Room heater | Placed **low down** near the floor. Warm air rises and spreads across the room; cool air sinks and flows back to the heater |
+| Air conditioner | Fitted **high up**. Cold air sinks and spreads through the room |
+| Kettle | The heating element is at the **bottom**, so heated water rises and the whole kettle is heated by convection currents |
+| Freezer compartment | At the **top** of an old-style fridge. Cold air sinks and cools the food below |
+| Sea breeze | Land heats up faster than the sea in the day. Warm air rises over the land, and cooler air from the sea flows in to replace it |
+| Hot-air balloon | Heated air inside is less dense than the air outside, so the balloon rises |
+
+## Common mistakes
+
+- Saying "heat rises". It is the **warm fluid** that rises, because it is less dense.
+- Saying convection happens in solids. Particles in a solid cannot move around, so there is no convection.
+- Saying the particles get bigger. The fluid expands because the particles move **further apart**.
+
+## Exam tips
+
+- For any convection explanation, use the chain: **heated, expands, less dense, rises; cooler, denser fluid sinks to replace it**.
+- If asked where to put a heater or a cooler, think about which way the air must move: heaters low, coolers high.`,
+  "2.3.3": `## What you need to know
+
+- That **thermal radiation** is **infrared** radiation, and that **all objects** give it out.
+- That radiation needs **no medium**: it can travel through a vacuum, such as space.
+- How **colour** (black or white) and **texture** (dull or shiny) affect how well a surface **emits**, **absorbs** and **reflects** infrared.
+- Extended and O Level: experiments to compare emitters and absorbers, and how **surface temperature** and **surface area** affect the rate of emission.
+- Extended only: why an object stays at a **constant temperature**, and how the balance of radiation controls the **Earth's temperature**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Thermal radiation | Energy carried by infrared waves |
+| Infrared (IR) | A type of electromagnetic wave just beyond red light, which we feel as warmth |
+| Medium | A material (solid, liquid or gas) for something to travel through |
+| Emit | Give out |
+| Absorb | Take in |
+| Reflect | Bounce off |
+
+## What thermal radiation is
+
+Stand in sunshine and you feel warm, even though the Sun is 150 million km away across empty space. The energy reaches you as **infrared radiation**: an electromagnetic wave, like light, that we cannot see.
+
+1. **All objects** emit infrared radiation, even cold ones. Hotter objects emit more.
+2. Infrared needs **no medium**. It can travel through a **vacuum**, which is how the Sun's energy reaches the Earth. Conduction and convection cannot cross a vacuum.
+3. When infrared is absorbed by an object, the object warms up.
+
+> A thermal imaging camera "sees" the infrared from warm bodies. That is how rescue teams find people in the dark.
+
+## Colour and texture
+
+| Surface | Emits infrared | Absorbs infrared | Reflects infrared |
+|---|---|---|---|
+| **Dull black** | Best | Best | Worst |
+| **Shiny white or silver** | Worst | Worst | Best |
+
+A good **emitter** is also a good **absorber**. A good **reflector** is a bad absorber and a bad emitter.
+
+**Real-life examples:**
+
+- Houses in hot countries like Saudi Arabia are often painted **white**, to reflect the Sun's infrared and stay cooler.
+- **Solar water panels** are painted **dull black** to absorb as much infrared as possible.
+- Emergency blankets for runners are **shiny silver**: they reflect body heat back and emit very little.
+- Cooling fins at the back of an old fridge are painted **black** to emit energy well.
+- A black car gets much hotter in the sun than a white one.
+
+## Extended and O Level: experiments and rate of emission
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### Experiment: good and bad emitters (Leslie's cube)
+
+![A Leslie's cube full of hot water with four faces: dull black, shiny black, dull white and shiny silver. An infrared detector placed the same distance from each face gives the highest reading for the dull black face](/images/physics/2-3-3-leslie.svg)
+
+1. Fill a metal **Leslie's cube** with **hot water**. Its four sides have different surfaces: dull black, shiny black, dull white and shiny silver.
+2. All four sides are at the **same temperature**.
+3. Put an **infrared detector** (or a thermometer with a blackened bulb) the **same distance** from each face in turn.
+4. Record the reading for each face.
+
+**Result:** the **dull black** face gives the highest reading: it is the **best emitter**. The **shiny silver** face gives the lowest: it is the **worst emitter**.
+
+### Experiment: good and bad absorbers
+
+![Two metal plates the same distance from an electric heater. The back of each plate has a drawing pin stuck on with wax. The dull black plate's pin falls off first; the shiny plate's pin falls off later](/images/physics/2-3-3-absorbers.svg)
+
+1. Set up two metal plates the **same distance** either side of a radiant heater. One plate is **dull black** on the side facing the heater; the other is **shiny silver**.
+2. Stick a drawing pin to the back of each plate with a small bead of wax.
+3. Switch on the heater and time how long each pin takes to fall.
+
+**Result:** the pin on the **dull black** plate falls first. The dull black surface is the **better absorber**.
+
+> For fairness: same distance from the heater, same plate size and same amount of wax.
+
+### What affects the rate of emission
+
+An object emits infrared **faster** when:
+
+| Factor | Faster emission when... | Example |
+|---|---|---|
+| Surface temperature | It is **hotter** | A hot cup of tea emits more infrared than a warm one |
+| Surface area | It has a **bigger** surface area | Radiators and cooling fins have large surfaces; an elephant's large ears help it lose energy |
+
+## Extended only: energy balance and the Earth
+
+> **Extended only.** IGCSE Core and O Level students can skip from here to Common mistakes.
+
+### Staying at a constant temperature
+
+An object stays at a **constant temperature** when it **transfers energy away at the same rate** as it **receives energy**.
+
+| If the object... | Its temperature... |
+|---|---|
+| Receives energy faster than it loses it | **Rises** |
+| Receives energy at the same rate as it loses it | Stays **constant** |
+| Receives energy slower than it loses it | **Falls** |
+
+As a hot object cools, it emits less (its temperature is lower), until the rates balance.
+
+### The Earth's temperature
+
+The Earth's temperature is controlled by a **balance** between:
+
+1. **Incoming radiation** from the Sun, absorbed by the Earth's surface and atmosphere.
+2. **Radiation emitted** from the Earth's surface back out into space (mostly infrared).
+
+If these rates are equal, the Earth's average temperature stays steady. If more energy is absorbed than is emitted, the Earth warms up. Gases such as carbon dioxide in the atmosphere absorb some of the infrared emitted by the surface, so adding more of them makes the Earth warmer.
+
+> At night, the ground emits infrared but receives none from the Sun, so it cools. Cloudy nights are warmer, because the clouds absorb and send back some of the infrared.
+
+## Common mistakes
+
+- Saying only hot objects emit radiation. **All** objects do; hotter ones emit more.
+- Saying radiation needs air to travel. It needs **no** medium.
+- Mixing up emitting and reflecting. Shiny silver is the best **reflector** and the worst **emitter**.
+- Saying black objects "attract" heat. They **absorb** infrared better.
+
+## Exam tips
+
+- Learn the pairs: dull black is the best emitter and absorber; shiny silver is the best reflector.
+- For experiment questions, always give the **fair test**: same distance, same temperature, same size.
+- Thermal radiation is the only one of the three transfers that works through a vacuum. Questions on the Sun and space are always about radiation.`,
+  "2.3.4": `## What you need to know
+
+- How conduction, convection and radiation explain everyday things, including **heating a pan** on a cooker and **heating a room** by convection.
+- Extended only: harder examples where **more than one** transfer matters: a **fire** burning wood or coal, and a **car radiator**.
+- O Level only: how an **infrared thermometer** works, and how **thermal insulation** keeps drinks hot (vacuum flask) and buildings warm.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Conduction | Energy passed through a material from particle to particle |
+| Convection | Energy carried by a moving liquid or gas |
+| Radiation | Energy carried by infrared waves; needs no medium |
+| Thermal insulation | Material or design that slows down energy transfer |
+
+## The three transfers: a quick summary
+
+| Transfer | Happens in | Needs a medium? | Key idea |
+|---|---|---|---|
+| Conduction | Mainly solids, especially metals | Yes | Particles pass energy to neighbours |
+| Convection | Liquids and gases | Yes | Warm fluid rises, cool fluid sinks |
+| Radiation | Anything, including a vacuum | No | Infrared waves |
+
+## Heating a pan on a cooker
+
+![A pan of water on a gas flame: conduction through the metal base, convection currents in the water, radiation from the flame and the pan, and a plastic handle that stays cool](/images/physics/2-3-4-pan.svg)
+
+1. **Conduction:** the hot flame (or hot plate) heats the metal base. Energy is conducted quickly through the metal to the food or water inside. Metal is used because it is a good conductor.
+2. **Convection:** water at the bottom is heated, expands, becomes less dense and rises. Cooler water sinks to be heated. Convection currents heat all the water.
+3. **Radiation:** some energy is lost from the flame and the hot sides of the pan as infrared.
+4. **The handle** is made of plastic or wood, which are insulators, so it stays cool enough to hold.
+
+> A lid keeps more energy in: it stops warm water vapour carrying energy away by convection and evaporation.
+
+## Heating a room by convection
+
+![A room with a heater on one wall near the floor. Warm air rises above the heater, spreads across the ceiling, cools, sinks on the far side and flows back along the floor to the heater](/images/physics/2-3-4-room.svg)
+
+1. Air next to the heater is warmed. It expands and becomes **less dense**.
+2. The warm air **rises** to the ceiling and spreads across the room.
+3. It cools, becomes **denser**, and **sinks** on the far side.
+4. It flows back along the floor to the heater and is warmed again.
+
+That is why heaters are put **near the floor**. A heater fixed near the ceiling would just warm a layer of air at the top.
+
+## Extended only: fires and car radiators
+
+> **Extended only.** IGCSE Core and O Level students can skip from here to Common mistakes.
+
+### A fire burning wood or coal
+
+| Transfer | What it does |
+|---|---|
+| Radiation | The glowing fire emits lots of infrared. This is what warms your face and hands when you sit in front of it |
+| Convection | Hot air and smoke rise up the chimney. This carries a lot of energy away, so open fires waste much of their energy. Cool air is drawn in at the bottom, bringing oxygen that keeps the fire burning |
+| Conduction | The hearth and the bricks round the fire are heated by conduction, and then slowly give out energy later |
+
+### A car radiator
+
+![A car engine cooling system: water pumped through the hot engine and then through the radiator, where thin metal fins pass energy to air blown through them by the fan](/images/physics/2-3-4-radiator.svg)
+
+1. **Conduction:** the hot engine block heats the water flowing through channels around it.
+2. **Convection** (forced, by a pump): the hot water is pumped to the radiator at the front of the car.
+3. **Conduction:** energy passes from the water through the thin metal walls and fins of the radiator.
+4. **Convection:** air flowing through the radiator (pushed by the car moving and by a fan) carries the energy away.
+5. **Radiation:** a little energy is also radiated from the radiator's large surface.
+
+> The radiator has many thin fins to give a **large surface area**, so energy is transferred to the air quickly.
+
+## O Level only: infrared thermometers and insulation
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+### Infrared thermometer
+
+An **infrared thermometer** (like the forehead thermometers used in clinics and airports) measures temperature **without touching**.
+
+1. Every object emits infrared. Hotter objects emit **more**.
+2. The thermometer has a lens that focuses the infrared from the object onto a **detector**.
+3. The detector measures how much infrared arrives, and the display shows the temperature.
+
+It is useful for very hot things (like molten metal) or things you should not touch (like a sick person or food).
+
+### Vacuum flask: keeping drinks hot or cold
+
+![A vacuum flask: a double-walled glass bottle with a vacuum between the walls, silvered surfaces, an insulating stopper and a protective case](/images/physics/2-3-4-flask.svg)
+
+| Part | Which transfer it reduces | How |
+|---|---|---|
+| **Vacuum** between the double glass walls | Conduction and convection | There are no particles in a vacuum to pass energy on or to move |
+| **Silvered** (shiny) walls | Radiation | Shiny surfaces are poor emitters, and reflect infrared back to the drink |
+| **Stopper** made of plastic or cork | Conduction, convection and evaporation | It is an insulator, and stops warm air and vapour escaping from the top |
+| Plastic **case** and supports | Conduction | Insulators protect the fragile glass and touch it only at a few points |
+
+The same flask keeps cold drinks cold, because it slows energy transfer **in** as well as out.
+
+### Reducing heat loss from buildings
+
+| Method | How it reduces energy loss |
+|---|---|
+| Loft insulation (fibreglass, wool) | Traps air, a poor conductor. Trapped air cannot form convection currents |
+| Cavity wall insulation | Foam fills the gap between two walls, stopping convection currents in the gap |
+| Double glazing | Two panes of glass with a gap of air or vacuum between them reduce conduction |
+| Draught excluders | Stop warm air escaping (convection) under doors and around windows |
+| Carpets and curtains | Trap air and reduce conduction and convection |
+| Shiny foil behind radiators | Reflects infrared back into the room |
+
+## Common mistakes
+
+- Saying a vacuum flask stops all energy transfer. It only **slows** it down; the drink still cools in the end.
+- Saying insulators work because they are "thick". They work mainly because they **trap air**.
+- Giving only one transfer for a fire or a radiator. These examples need **more than one**.
+
+## Exam tips
+
+- Name the transfer **and** explain it: "the vacuum stops conduction and convection between the walls **because** there are no particles there".
+- For room heating, say the heater is **low** and explain the convection current in full.
+- In "how is energy transferred" questions, check whether the energy goes through a solid (conduction), a fluid that moves (convection), or space or air by waves (radiation).`,
 };
 
 export function getPhysicsNotes(topic: string): string | undefined {

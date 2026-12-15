@@ -1147,6 +1147,730 @@ export const PHYSICS_REVISION: Record<string, TopicRevision> = {
         "back": "Atmospheric pressure (about 760 mm at sea level)."
       }
     ]
+  },
+  "2.1.1": {
+    "mindMap": {
+      "centre": "States of matter",
+      "branches": [
+        {
+          "label": "Solid",
+          "items": [
+            "Fixed shape and volume",
+            "Cannot flow",
+            "Hardly compresses"
+          ]
+        },
+        {
+          "label": "Liquid",
+          "items": [
+            "Fixed volume",
+            "Takes container's shape",
+            "Flows"
+          ]
+        },
+        {
+          "label": "Gas",
+          "items": [
+            "Fills container",
+            "Flows",
+            "Easy to compress"
+          ]
+        },
+        {
+          "label": "Changes of state",
+          "items": [
+            "Melting and freezing",
+            "Boiling, evaporation",
+            "Condensation"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Name one property of a liquid that a solid does not have.",
+        "back": "It can flow (or it takes the shape of its container)."
+      },
+      {
+        "front": "Which state can be compressed easily?",
+        "back": "Gas."
+      },
+      {
+        "front": "What is the change from liquid to solid called?",
+        "back": "Freezing (solidification)."
+      },
+      {
+        "front": "What is the change from gas to liquid called?",
+        "back": "Condensation."
+      },
+      {
+        "front": "What is the difference between boiling and evaporation in where it happens?",
+        "back": "Boiling happens all through the liquid; evaporation only at the surface."
+      },
+      {
+        "front": "Is the white cloud above a kettle steam?",
+        "back": "No. Steam is invisible; the cloud is tiny drops of condensed water."
+      }
+    ]
+  },
+  "2.1.2": {
+    "mindMap": {
+      "centre": "Particle model",
+      "branches": [
+        {
+          "label": "Solid",
+          "items": [
+            "Regular, touching",
+            "Vibrate in place"
+          ]
+        },
+        {
+          "label": "Liquid",
+          "items": [
+            "Close, jumbled",
+            "Slide past each other"
+          ]
+        },
+        {
+          "label": "Gas",
+          "items": [
+            "Far apart",
+            "Fast, random"
+          ]
+        },
+        {
+          "label": "Temperature",
+          "items": [
+            "Hotter: faster particles",
+            "Absolute zero −273 °C"
+          ]
+        },
+        {
+          "label": "Gas pressure",
+          "items": [
+            "Particles hit walls",
+            "Force per unit area"
+          ]
+        },
+        {
+          "label": "IGCSE only",
+          "items": [
+            "Brownian motion",
+            "Smoke specks jiggle",
+            "Evidence for moving particles"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Describe the arrangement and motion of particles in a solid.",
+        "back": "Regular pattern, touching, vibrating about fixed positions."
+      },
+      {
+        "front": "Describe the particles in a gas.",
+        "back": "Far apart, moving fast in straight lines in random directions."
+      },
+      {
+        "front": "What happens to particles when the temperature rises?",
+        "back": "They move faster: more kinetic energy."
+      },
+      {
+        "front": "What is absolute zero?",
+        "back": "−273 °C, the lowest possible temperature, where particles have the least kinetic energy."
+      },
+      {
+        "front": "How does a gas make pressure?",
+        "back": "Its particles collide with the walls, exerting a force on them."
+      },
+      {
+        "front": "(Extended and O Level) Why does a solid keep its shape?",
+        "back": "Strong forces between particles hold them in fixed positions."
+      },
+      {
+        "front": "(Extended and O Level) Why is a gas easy to compress?",
+        "back": "The particles are far apart, with lots of empty space between them."
+      },
+      {
+        "front": "(IGCSE only) What is Brownian motion?",
+        "back": "The random movement of microscopic particles (like smoke) caused by collisions with fast-moving molecules."
+      },
+      {
+        "front": "(IGCSE only) What does Brownian motion show?",
+        "back": "That air or water molecules are moving fast and at random: evidence for the kinetic particle model."
+      }
+    ]
+  },
+  "2.1.3": {
+    "mindMap": {
+      "centre": "Gases and the absolute scale of temperature",
+      "branches": [
+        {
+          "label": "Heat at constant volume",
+          "items": [
+            "Faster particles",
+            "More, harder collisions",
+            "Pressure rises"
+          ]
+        },
+        {
+          "label": "Squash at constant temperature",
+          "items": [
+            "Same speed",
+            "More collisions per second",
+            "Pressure rises"
+          ]
+        },
+        {
+          "label": "Kelvin",
+          "items": [
+            "T = θ + 273",
+            "0 K = −273 °C",
+            "Never negative"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "p₁V₁ = p₂V₂",
+            "Constant temperature only",
+            "Graph is a curve"
+          ]
+        },
+        {
+          "label": "O Level only",
+          "items": [
+            "Heat at constant pressure",
+            "Volume increases"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Why does the pressure of a gas rise when heated in a sealed rigid can?",
+        "back": "Particles move faster, hitting the walls more often and harder."
+      },
+      {
+        "front": "Why does the pressure rise when a gas is squashed at constant temperature?",
+        "back": "The same particles hit the walls more often in the smaller space."
+      },
+      {
+        "front": "Change 27 °C to kelvin.",
+        "back": "300 K"
+      },
+      {
+        "front": "Change 350 K to °C.",
+        "back": "77 °C"
+      },
+      {
+        "front": "What is absolute zero in kelvin?",
+        "back": "0 K"
+      },
+      {
+        "front": "(Extended and O Level) 60 cm³ of gas at 100 kPa is squashed to 20 cm³ at constant temperature. New pressure?",
+        "back": "300 kPa"
+      },
+      {
+        "front": "(Extended and O Level) What shape is a graph of pressure against volume at constant temperature?",
+        "back": "A curve that falls as volume increases (not a straight line)."
+      },
+      {
+        "front": "(O Level only) What happens to the volume of a gas heated at constant pressure?",
+        "back": "It increases."
+      }
+    ]
+  },
+  "2.2.1": {
+    "mindMap": {
+      "centre": "Thermal expansion",
+      "branches": [
+        {
+          "label": "Expansion",
+          "items": [
+            "Solids least",
+            "Liquids more",
+            "Gases most"
+          ]
+        },
+        {
+          "label": "Problems",
+          "items": [
+            "Bridges need gaps",
+            "Cables sag in summer",
+            "Thick glass cracks"
+          ]
+        },
+        {
+          "label": "Uses",
+          "items": [
+            "Liquid-in-glass thermometer",
+            "Loosening jar lids"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Particles vibrate more",
+            "Move further apart",
+            "Particles do not grow"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Which expands most when heated: solid, liquid or gas?",
+        "back": "Gas."
+      },
+      {
+        "front": "Why do bridges have expansion gaps?",
+        "back": "So they can expand on hot days without buckling or cracking."
+      },
+      {
+        "front": "Why are power cables hung with slack?",
+        "back": "So they do not snap when they contract in cold weather."
+      },
+      {
+        "front": "How does a liquid-in-glass thermometer work?",
+        "back": "The liquid in the bulb expands when heated and rises up a thin tube."
+      },
+      {
+        "front": "Why is the tube of a thermometer very thin?",
+        "back": "A small expansion makes the thread move a long way, so it is more sensitive."
+      },
+      {
+        "front": "(Extended and O Level) Explain expansion using particles.",
+        "back": "Particles gain kinetic energy, vibrate or move more, and move further apart."
+      },
+      {
+        "front": "(Extended and O Level) Do particles get bigger when heated?",
+        "back": "No. The spaces between them get bigger."
+      }
+    ]
+  },
+  "2.2.2": {
+    "mindMap": {
+      "centre": "Specific heat capacity",
+      "branches": [
+        {
+          "label": "Internal energy",
+          "items": [
+            "Total energy of particles",
+            "Rises with temperature"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "c = ΔE ÷ (mΔθ)",
+            "Water: 4200 J/(kg °C)",
+            "High c: slow to warm"
+          ]
+        },
+        {
+          "label": "Experiment",
+          "items": [
+            "Mass, power, time",
+            "Insulate, stir liquids",
+            "ΔE = power × time"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What happens to internal energy when temperature rises?",
+        "back": "It increases."
+      },
+      {
+        "front": "(Extended and O Level) What does a temperature rise mean for the particles?",
+        "back": "Their average kinetic energy increases."
+      },
+      {
+        "front": "(Extended and O Level) Define specific heat capacity.",
+        "back": "The energy needed per unit mass per unit temperature increase."
+      },
+      {
+        "front": "(Extended and O Level) Energy to heat 0.50 kg of water from 20 °C to 100 °C? (c = 4200)",
+        "back": "168 000 J"
+      },
+      {
+        "front": "(Extended and O Level) A 50 W heater runs for 270 s, warming 1.0 kg by 15.0 °C. c?",
+        "back": "900 J/(kg °C)"
+      },
+      {
+        "front": "(Extended and O Level) Why is a measured c often too high?",
+        "back": "Energy is lost to the surroundings, so the temperature rise is smaller."
+      },
+      {
+        "front": "(Extended and O Level) Why does sand get hotter than the sea on a sunny day?",
+        "back": "Water has a much higher specific heat capacity."
+      }
+    ]
+  },
+  "2.2.3": {
+    "mindMap": {
+      "centre": "Melting, boiling and evaporation",
+      "branches": [
+        {
+          "label": "Changing state",
+          "items": [
+            "Energy in, no temperature change",
+            "Water: 0 °C and 100 °C"
+          ]
+        },
+        {
+          "label": "Evaporation",
+          "items": [
+            "Fastest particles escape",
+            "Any temperature",
+            "Liquid cools"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Boiling: all through, at boiling point",
+            "Faster: hotter, bigger area, moving air"
+          ]
+        },
+        {
+          "label": "O Level only",
+          "items": [
+            "Latent heat",
+            "Breaks forces between particles"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What happens to temperature while ice melts?",
+        "back": "It stays at 0 °C."
+      },
+      {
+        "front": "What are the melting and boiling points of water?",
+        "back": "0 °C and 100 °C at standard atmospheric pressure."
+      },
+      {
+        "front": "Describe evaporation.",
+        "back": "The more energetic particles escape from the surface of a liquid."
+      },
+      {
+        "front": "Why does evaporation cool a liquid?",
+        "back": "The fastest particles leave, so the average kinetic energy of those left falls."
+      },
+      {
+        "front": "Describe condensation in terms of particles.",
+        "back": "Gas particles lose energy, slow down and come close together to form a liquid."
+      },
+      {
+        "front": "(Extended and O Level) Give two differences between boiling and evaporation.",
+        "back": "Boiling is all through the liquid at the boiling point; evaporation is at the surface at any temperature."
+      },
+      {
+        "front": "(Extended and O Level) Name three things that speed up evaporation.",
+        "back": "Higher temperature, larger surface area, air moving over the surface."
+      },
+      {
+        "front": "(O Level only) What is latent heat?",
+        "back": "Energy taken in or given out during a change of state, with no temperature change."
+      },
+      {
+        "front": "(O Level only) Why is a steam burn worse than a boiling water burn?",
+        "back": "Steam also gives out latent heat when it condenses on the skin."
+      }
+    ]
+  },
+  "2.3.1": {
+    "mindMap": {
+      "centre": "Conduction",
+      "branches": [
+        {
+          "label": "Good conductors",
+          "items": [
+            "Metals: copper, aluminium",
+            "Energy passes quickly"
+          ]
+        },
+        {
+          "label": "Insulators",
+          "items": [
+            "Wood, plastic, glass",
+            "Still air, most liquids"
+          ]
+        },
+        {
+          "label": "Experiment",
+          "items": [
+            "Rods with wax",
+            "Same length and thickness",
+            "Best conductor melts wax first"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Lattice vibrations in all solids",
+            "Free electrons in metals"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "Gases: particles far apart",
+            "Glass, brick: in between"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is conduction?",
+        "back": "Thermal energy passing through a material from particle to particle, without the material moving."
+      },
+      {
+        "front": "Name a good thermal conductor and an insulator.",
+        "back": "Copper (or any metal); wood, plastic or air."
+      },
+      {
+        "front": "Why are pan handles plastic?",
+        "back": "Plastic is an insulator, so the handle stays cool."
+      },
+      {
+        "front": "How can you compare conductors using wax?",
+        "back": "Put wax on the ends of equal rods in hot water; the wax melts first on the best conductor."
+      },
+      {
+        "front": "(Extended and O Level) How does conduction happen in all solids?",
+        "back": "Hot particles vibrate more and pass energy to their neighbours through the lattice."
+      },
+      {
+        "front": "(Extended and O Level) Why are metals the best conductors?",
+        "back": "They have free electrons that move fast and carry energy quickly."
+      },
+      {
+        "front": "(Extended only) Why do gases conduct badly?",
+        "back": "Their particles are far apart, so they collide and pass on energy rarely."
+      }
+    ]
+  },
+  "2.3.2": {
+    "mindMap": {
+      "centre": "Convection",
+      "branches": [
+        {
+          "label": "Where",
+          "items": [
+            "Liquids and gases only",
+            "The fluid moves"
+          ]
+        },
+        {
+          "label": "How",
+          "items": [
+            "Heated fluid expands",
+            "Less dense, rises",
+            "Cooler fluid sinks"
+          ]
+        },
+        {
+          "label": "Experiments",
+          "items": [
+            "Purple crystal in water",
+            "Smoke above a heater"
+          ]
+        },
+        {
+          "label": "Examples",
+          "items": [
+            "Heaters low, coolers high",
+            "Kettle element at bottom",
+            "Sea breeze"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is convection?",
+        "back": "Thermal energy carried by a moving liquid or gas."
+      },
+      {
+        "front": "Why can convection not happen in solids?",
+        "back": "The particles cannot move around."
+      },
+      {
+        "front": "Why does warm air rise?",
+        "back": "It expands, so it is less dense than the cooler air around it."
+      },
+      {
+        "front": "What is a convection current?",
+        "back": "The circular flow of a fluid: warm fluid rises, cooler fluid sinks to replace it."
+      },
+      {
+        "front": "How can you show convection in water?",
+        "back": "Heat water gently under a purple crystal and watch the colour rise, spread and sink."
+      },
+      {
+        "front": "Why is a kettle's heating element at the bottom?",
+        "back": "So heated water rises and convection currents heat all the water."
+      }
+    ]
+  },
+  "2.3.3": {
+    "mindMap": {
+      "centre": "Radiation",
+      "branches": [
+        {
+          "label": "Thermal radiation",
+          "items": [
+            "Infrared waves",
+            "All objects emit it",
+            "Needs no medium"
+          ]
+        },
+        {
+          "label": "Dull black",
+          "items": [
+            "Best emitter",
+            "Best absorber"
+          ]
+        },
+        {
+          "label": "Shiny white or silver",
+          "items": [
+            "Best reflector",
+            "Worst emitter and absorber"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Leslie's cube for emitters",
+            "Pin and wax plates for absorbers",
+            "Hotter and bigger area: emits faster"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "Constant temperature: energy in = out",
+            "Earth's temperature: balance"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is thermal radiation?",
+        "back": "Infrared radiation."
+      },
+      {
+        "front": "Can thermal radiation travel through a vacuum?",
+        "back": "Yes, it needs no medium."
+      },
+      {
+        "front": "Which surface is the best emitter and absorber?",
+        "back": "Dull black."
+      },
+      {
+        "front": "Which surface is the best reflector of infrared?",
+        "back": "Shiny white or silver."
+      },
+      {
+        "front": "Why are houses in hot countries often painted white?",
+        "back": "White reflects infrared, so the house stays cooler."
+      },
+      {
+        "front": "(Extended and O Level) How do you compare emitters?",
+        "back": "Leslie's cube of hot water with different faces, and an infrared detector the same distance from each."
+      },
+      {
+        "front": "(Extended and O Level) Name two things that make an object emit radiation faster.",
+        "back": "Higher surface temperature and larger surface area."
+      },
+      {
+        "front": "(Extended only) When does an object stay at a constant temperature?",
+        "back": "When it loses energy at the same rate as it receives it."
+      },
+      {
+        "front": "(Extended only) What controls the Earth's temperature?",
+        "back": "The balance between incoming radiation and radiation emitted from the Earth's surface."
+      }
+    ]
+  },
+  "2.3.4": {
+    "mindMap": {
+      "centre": "Consequences of thermal energy transfer",
+      "branches": [
+        {
+          "label": "Pan on a cooker",
+          "items": [
+            "Conduction through metal base",
+            "Convection in water",
+            "Insulating handle"
+          ]
+        },
+        {
+          "label": "Room heater",
+          "items": [
+            "Placed low",
+            "Warm air rises, cool sinks"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "Fire: mostly radiation and convection",
+            "Car radiator: conduction and convection, large fins"
+          ]
+        },
+        {
+          "label": "O Level only",
+          "items": [
+            "Infrared thermometer",
+            "Vacuum flask",
+            "Home insulation traps air"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "How does energy get from a flame into the water in a pan?",
+        "back": "Conduction through the metal base, then convection currents in the water."
+      },
+      {
+        "front": "Why are room heaters placed near the floor?",
+        "back": "Warm air rises and spreads, cool air sinks back to the heater: a convection current heats the whole room."
+      },
+      {
+        "front": "(Extended only) How does a fire warm your face?",
+        "back": "Mainly by infrared radiation."
+      },
+      {
+        "front": "(Extended only) Why does a car radiator have thin fins?",
+        "back": "To give a large surface area, so energy passes to the air quickly."
+      },
+      {
+        "front": "(O Level only) How does the vacuum in a flask reduce energy transfer?",
+        "back": "No particles, so no conduction or convection."
+      },
+      {
+        "front": "(O Level only) Why are flask walls silvered?",
+        "back": "Shiny surfaces are poor emitters and reflect infrared back."
+      },
+      {
+        "front": "(O Level only) How does an infrared thermometer work?",
+        "back": "It measures how much infrared an object emits; hotter objects emit more."
+      },
+      {
+        "front": "(O Level only) Why does loft insulation work?",
+        "back": "It traps air, a poor conductor, which cannot form convection currents."
+      }
+    ]
   }
 };
 
