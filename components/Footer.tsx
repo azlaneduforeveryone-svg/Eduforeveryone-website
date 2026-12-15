@@ -23,6 +23,7 @@ const COLUMNS: { title: string; href: string; links: { label: string; href: stri
       { label: 'O Level and IGCSE Accounting', href: '/courses/accounting' },
       { label: 'O Level and IGCSE Biology', href: '/courses/biology' },
       { label: 'O Level and IGCSE Maths', href: '/courses/mathematics' },
+      { label: 'O Level and IGCSE Physics', href: '/courses/physics' },
       { label: 'All courses', href: '/courses' },
     ],
   },

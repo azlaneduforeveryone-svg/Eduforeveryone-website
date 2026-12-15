@@ -139,8 +139,9 @@ const isNumericOption = (s: string) =>
 
 import type { BiologyMcq } from "./oLevelBiologyMcqs";
 import type { MathsMcq } from "./mathsMcqs";
+import type { PhysicsMcq } from "./physicsMcqs";
 
-export type CourseMcq = AccountingMcq | BiologyMcq | MathsMcq;
+export type CourseMcq = AccountingMcq | BiologyMcq | MathsMcq | PhysicsMcq;
 
 export const shuffleQuestionOptions = <T extends CourseMcq>(q: T): T => {
   if (q.options.every(isNumericOption)) return q;

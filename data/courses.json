@@ -1,20 +1,5 @@
 [
   {
-    "id": "physics-mechanics",
-    "title": "Classical Mechanics",
-    "subject": "Science",
-    "description": "Newton's laws, kinematics, and the physics of everyday motion.",
-    "thumbnail": "⚙️",
-    "level": "Advanced",
-    "lessonCount": 3,
-    "featured": false,
-    "lessons": [
-      { "id": "lesson-1", "title": "Newton's Three Laws",    "duration": "13 min", "type": "video", "youtubeId": "kKKM8Y-u7ds" },
-      { "id": "lesson-2", "title": "Kinematics: Motion in 1D", "duration": "15 min", "type": "video", "youtubeId": "ZM8ECpBuQYE" },
-      { "id": "lesson-3", "title": "Work, Energy, and Power",  "duration": "14 min", "type": "text",  "content": "Work is done when a force moves an object. W = F × d × cos(θ). Energy is the capacity to do work. Power is the rate of doing work: P = W/t." }
-    ]
-  },
-  {
     "id": "english-essay-writing",
     "title": "Essay Writing",
     "subject": "English",

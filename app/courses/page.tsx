@@ -8,7 +8,7 @@ import SectionHeader from "@/components/ui/SectionHeader";
 
 export const metadata: Metadata = {
   title: "Free Online Courses: O Level and IGCSE Accounting, Biology and Mathematics",
-  description: "Free Cambridge O Level and IGCSE Accounting (7707, 0452) and Biology (5090, 0610) courses, plus O Level and IGCSE Mathematics (4024, 0580). Notes, flashcards and exam-style practice questions.",
+  description: "Free Cambridge O Level and IGCSE Accounting (7707, 0452) and Biology (5090, 0610) courses, plus O Level and IGCSE Mathematics (4024, 0580) and Physics (5054, 0625). Notes, flashcards and exam-style practice questions.",
   alternates: { canonical: "https://eduforeveryone.com/courses" },
   openGraph: {
     title: "All Courses | EduForEveryone",
@@ -104,6 +104,31 @@ export default function CoursesPage() {
           <div className="flex-shrink-0">
             <span className="efe-btn efe-btn-on-hero efe-btn-sm whitespace-nowrap">
               Start Mathematics →
+            </span>
+          </div>
+        </Link>
+
+        {/* Physics Hub Banner */}
+        <Link
+          href="/courses/physics"
+          className="group efe-banner flex flex-col sm:flex-row items-start sm:items-center gap-5 p-6 mb-10 transition-all hover:shadow-lg"
+        >
+          <div className="w-14 h-14 rounded-2xl bg-white/15 border border-white/25 flex items-center justify-center text-3xl flex-shrink-0">
+            ⚛️
+          </div>
+          <div className="flex-1">
+            <div className="flex flex-wrap items-center gap-2 mb-1.5">
+              <span className="text-xs font-bold bg-efe-gold-soft text-efe-gold px-2.5 py-0.5 rounded-full">NEW</span>
+              <span className="text-xs text-white/80 font-medium">O Level 5054 · IGCSE 0625</span>
+            </div>
+            <h2 className="text-xl font-bold text-white mb-1">Cambridge O Level and IGCSE Physics</h2>
+            <p className="text-white/85 text-sm leading-relaxed">
+              One course for O Level 5054 and IGCSE 0625 (Core and Extended). Plain English notes with labelled diagrams and real-life examples solved step by step. Topics are being added one by one, starting with Section 1.
+            </p>
+          </div>
+          <div className="flex-shrink-0">
+            <span className="efe-btn efe-btn-on-hero efe-btn-sm whitespace-nowrap">
+              Start Physics
             </span>
           </div>
         </Link>

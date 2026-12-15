@@ -10,6 +10,9 @@ import { ALL_O_LEVEL_TOPICS } from "@/lib/courses/accountingSyllabus";
 import { ALL_O_LEVEL_BIOLOGY_TOPICS } from "@/lib/courses/biologySyllabus";
 import { ALL_MATHS_TOPICS } from "@/lib/courses/mathsSyllabus";
 import { MATHS_REVISION } from "@/lib/courses/mathsRevision";
+import { ALL_PHYSICS_TOPICS } from "@/lib/courses/physicsSyllabus";
+import { PHYSICS_REVISION } from "@/lib/courses/physicsRevision";
+import { getPhysicsNotes } from "@/lib/courses/physicsNotes";
 import { O_LEVEL_ACCOUNTING_REVISION } from "@/lib/courses/oLevelAccountingRevision";
 import { O_LEVEL_BIOLOGY_REVISION } from "@/lib/courses/oLevelBiologyRevision";
 import type { TopicRevision } from "@/lib/courses/oLevelAccountingRevisionTypes";
@@ -76,6 +79,16 @@ export function getSearchIndex(): SearchEntry[] {
     k: `maths math mathematics 4024 0580 ${topicKeywords(MATHS_REVISION[tp.topic])}`,
   }));
 
+  // Only Physics topics that have notes (the rest are "coming soon").
+  const physics: SearchEntry[] = ALL_PHYSICS_TOPICS.filter((tp) => getPhysicsNotes(tp.topic)).map((tp) => ({
+    t: tp.topicTitle,
+    h: `/courses/physics/${tp.slug}`,
+    c: "Physics",
+    e: "⚛️",
+    d: tp.oLevel ? `O Level ${tp.oLevel}, IGCSE ${tp.topic}` : `O Level ${tp.topic}`,
+    k: `physics 5054 0625 igcse o level ${topicKeywords(PHYSICS_REVISION[tp.topic])}`,
+  }));
+
   const surahs: SearchEntry[] = SURAH_META.map((s) => ({
     t: `Surah ${s.name}`,
     h: `/quran/${s.number}`,
@@ -108,7 +121,7 @@ export function getSearchIndex(): SearchEntry[] {
 
   // Keep the first entry for each link.
   const seen = new Set<string>();
-  cached = [...pages, ...tiles, ...accounting, ...biology, ...maths, ...surahs, ...passages].filter((e) => {
+  cached = [...pages, ...tiles, ...accounting, ...biology, ...maths, ...physics, ...surahs, ...passages].filter((e) => {
     if (seen.has(e.h)) return false;
     seen.add(e.h);
     return true;

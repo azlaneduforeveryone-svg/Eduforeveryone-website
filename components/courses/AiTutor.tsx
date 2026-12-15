@@ -25,7 +25,7 @@ export default function AiTutor({
   topicTitle,
   onNeedSignIn,
 }: {
-  course?: "accounting" | "biology" | "maths";
+  course?: "accounting" | "biology" | "maths" | "physics";
   topic: string;
   topicTitle: string;
   onNeedSignIn: () => void;

@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { ALL_MATHS_TOPICS } from "@/lib/courses/mathsSyllabus";
 import { getMathsNotes } from "@/lib/courses/mathsNotes";
+import { ALL_PHYSICS_TOPICS } from "@/lib/courses/physicsSyllabus";
+import { getPhysicsNotes } from "@/lib/courses/physicsNotes";
 import { PASSAGES } from "@/lib/ielts/readingData";
 import { SURAH_META } from "@/lib/quranSurahMeta";
 import { TASK1_MODEL_ANSWERS } from "@/lib/ielts/ielts-writing-model-answers";
@@ -58,6 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     make("/courses/accounting",         0.8, "weekly"),
     make("/courses/biology",            0.8, "weekly"),
     make("/courses/mathematics",        0.8, "weekly"),
+    make("/courses/physics",            0.8, "weekly"),
     make("/notes",                      0.8, "weekly"),
     make("/quiz",                       0.8, "weekly"),
     make("/quiz/islamic-quiz",          0.8, "weekly"),
@@ -87,6 +90,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const quizUrls      = getAllQuizzes().map(q => make(`/quiz/${q.id}`, 0.7, "monthly"));
   // Only topics that have notes (empty "coming soon" pages stay out of Google).
   const mathUrls      = ALL_MATHS_TOPICS.filter(t => getMathsNotes(t.topic)).map(t => make(`/courses/mathematics/${t.slug}`, 0.7, "monthly"));
+  const physicsUrls   = ALL_PHYSICS_TOPICS.filter(t => getPhysicsNotes(t.topic)).map(t => make(`/courses/physics/${t.slug}`, 0.7, "monthly"));
   const accountingUrls = ALL_O_LEVEL_ACCOUNTING_TOPICS.map(t => make(`/courses/accounting/o-level/${t.slug}`, 0.8, "monthly"));
   const biologyUrls   = ALL_O_LEVEL_BIOLOGY_TOPICS.map(t => make(`/courses/biology/o-level/${t.slug}`, 0.8, "monthly"));
   const readingUrls   = PASSAGES.map(p => make(`/ielts/reading/${p.id}`, 0.7, "monthly"));
@@ -103,6 +107,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...noteUrls,
     ...quizUrls,
     ...mathUrls,
+    ...physicsUrls,
     ...accountingUrls,
     ...biologyUrls,
     ...readingUrls,

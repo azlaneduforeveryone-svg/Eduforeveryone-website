@@ -36,6 +36,17 @@ const nextConfig = {
         destination: "/courses/biology",
         permanent: true,
       },
+      // Old general physics course (replaced by Cambridge O Level and IGCSE Physics).
+      {
+        source: "/courses/physics-mechanics",
+        destination: "/courses/physics",
+        permanent: true,
+      },
+      {
+        source: "/courses/physics-mechanics/:path*",
+        destination: "/courses/physics",
+        permanent: true,
+      },
     ];
   },
   async headers() {
