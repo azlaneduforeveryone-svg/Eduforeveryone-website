@@ -123,6 +123,1030 @@ export const PHYSICS_REVISION: Record<string, TopicRevision> = {
         "back": "A reading that is not zero when the jaws are closed. Subtract it from every reading."
       }
     ]
+  },
+  "1.2": {
+    "mindMap": {
+      "centre": "Motion",
+      "branches": [
+        {
+          "label": "Speed",
+          "items": [
+            "v = s ÷ t, in m/s",
+            "km/h ÷ 3.6 = m/s",
+            "Average: total distance ÷ total time"
+          ]
+        },
+        {
+          "label": "Velocity",
+          "items": [
+            "Speed in a given direction",
+            "A vector",
+            "Uses displacement, not distance"
+          ]
+        },
+        {
+          "label": "Distance-time graphs",
+          "items": [
+            "Flat: at rest",
+            "Straight slope: constant speed",
+            "Gradient = speed"
+          ]
+        },
+        {
+          "label": "Speed-time graphs",
+          "items": [
+            "Flat: constant speed",
+            "Sloping: speeding up or slowing down",
+            "Area = distance"
+          ]
+        },
+        {
+          "label": "Free fall",
+          "items": [
+            "g is about 9.8 m/s²",
+            "Roughly constant near the Earth",
+            "Gains 9.8 m/s each second"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "a = Δv ÷ Δt, in m/s²",
+            "Gradient of speed-time = acceleration",
+            "Terminal velocity: air resistance = weight"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is speed?",
+        "back": "Distance travelled per unit time: v = s ÷ t."
+      },
+      {
+        "front": "What is velocity?",
+        "back": "Speed in a given direction."
+      },
+      {
+        "front": "A runner covers 100 m in 12.5 s. What is her speed?",
+        "back": "8 m/s"
+      },
+      {
+        "front": "Change 72 km/h into m/s.",
+        "back": "Divide by 3.6: 20 m/s."
+      },
+      {
+        "front": "How do you find average speed?",
+        "back": "Total distance travelled ÷ total time taken, including any stops."
+      },
+      {
+        "front": "What does a flat line on a distance-time graph mean?",
+        "back": "The object is at rest."
+      },
+      {
+        "front": "What does a flat line on a speed-time graph mean?",
+        "back": "The object is moving at a constant speed."
+      },
+      {
+        "front": "What does the gradient of a distance-time graph give?",
+        "back": "The speed."
+      },
+      {
+        "front": "What does the area under a speed-time graph give?",
+        "back": "The distance travelled."
+      },
+      {
+        "front": "A car goes from 0 to 20 m/s in 10 s, stays at 20 m/s for 20 s, then stops in 10 s. How far does it go?",
+        "back": "100 + 400 + 100 = 600 m"
+      },
+      {
+        "front": "What is the acceleration of free fall near the Earth?",
+        "back": "About 9.8 m/s², and roughly constant."
+      },
+      {
+        "front": "(Extended and O Level) What is acceleration?",
+        "back": "Change in velocity per unit time: a = Δv ÷ Δt, in m/s²."
+      },
+      {
+        "front": "(Extended and O Level) A cyclist slows from 12 m/s to 0 in 4 s. What is the acceleration?",
+        "back": "−3 m/s² (a deceleration of 3 m/s²)."
+      },
+      {
+        "front": "(Extended and O Level) What does the gradient of a speed-time graph give?",
+        "back": "The acceleration."
+      },
+      {
+        "front": "(Extended and O Level) How does a speed-time graph show changing acceleration?",
+        "back": "The line is a curve instead of a straight line."
+      },
+      {
+        "front": "(Extended and O Level) Why does a skydiver reach terminal velocity?",
+        "back": "Air resistance grows with speed until it equals her weight. The resultant force is zero, so she stops accelerating."
+      }
+    ]
+  },
+  "1.3": {
+    "mindMap": {
+      "centre": "Mass and weight",
+      "branches": [
+        {
+          "label": "Mass",
+          "items": [
+            "Amount of matter",
+            "Unit: kg",
+            "Same everywhere"
+          ]
+        },
+        {
+          "label": "Weight",
+          "items": [
+            "Gravitational force on a mass",
+            "Unit: N",
+            "Changes with g"
+          ]
+        },
+        {
+          "label": "g = W ÷ m",
+          "items": [
+            "About 9.8 N/kg on Earth",
+            "About 1.6 N/kg on the Moon",
+            "Same as acceleration of free fall"
+          ]
+        },
+        {
+          "label": "Balances",
+          "items": [
+            "Beam balance compares masses",
+            "Electronic balance reads mass",
+            "Force meter reads weight"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Gravitational field: region where mass feels a force",
+            "Weight is the field's effect on a mass"
+          ]
+        },
+        {
+          "label": "O Level only",
+          "items": [
+            "Inertia: mass resists changes in motion",
+            "More mass, harder to start or stop"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is mass?",
+        "back": "The amount of matter in an object, measured in kg."
+      },
+      {
+        "front": "What is weight?",
+        "back": "The gravitational force on an object that has mass, measured in N."
+      },
+      {
+        "front": "What is the equation linking weight, mass and g?",
+        "back": "g = W ÷ m, so W = m × g."
+      },
+      {
+        "front": "What is g on Earth?",
+        "back": "About 9.8 N/kg, the same number as the acceleration of free fall."
+      },
+      {
+        "front": "A 60 kg astronaut goes to the Moon (g = 1.6 N/kg). What are her mass and weight there?",
+        "back": "Mass 60 kg, weight 96 N."
+      },
+      {
+        "front": "A bag weighs 49 N on Earth (g = 9.8 N/kg). What is its mass?",
+        "back": "5 kg"
+      },
+      {
+        "front": "Which instrument measures weight in newtons?",
+        "back": "A force meter (newton meter)."
+      },
+      {
+        "front": "Why does a beam balance compare masses rather than weights?",
+        "back": "Both pans are pulled by the same g, so it gives the same result anywhere, even on the Moon."
+      },
+      {
+        "front": "(Extended and O Level) What is a gravitational field?",
+        "back": "A region where a mass feels a gravitational force."
+      },
+      {
+        "front": "(O Level only) What is inertia?",
+        "back": "The way mass resists changes in motion."
+      }
+    ]
+  },
+  "1.4": {
+    "mindMap": {
+      "centre": "Density",
+      "branches": [
+        {
+          "label": "ρ = m ÷ V",
+          "items": [
+            "Mass per unit volume",
+            "g/cm³ or kg/m³",
+            "× 1000 to go g/cm³ to kg/m³"
+          ]
+        },
+        {
+          "label": "Regular solid",
+          "items": [
+            "Mass on a balance",
+            "V = l × w × h",
+            "Divide"
+          ]
+        },
+        {
+          "label": "Liquid",
+          "items": [
+            "Weigh empty cylinder",
+            "Add liquid, read volume",
+            "Mass = full − empty"
+          ]
+        },
+        {
+          "label": "Irregular solid",
+          "items": [
+            "Mass on a balance",
+            "Volume by displacement",
+            "Must be fully under water"
+          ]
+        },
+        {
+          "label": "Floating",
+          "items": [
+            "Less dense than liquid: floats",
+            "More dense: sinks"
+          ]
+        },
+        {
+          "label": "IGCSE Extended only",
+          "items": [
+            "Liquids that do not mix form layers",
+            "Least dense on top"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is density?",
+        "back": "Mass per unit volume: ρ = m ÷ V."
+      },
+      {
+        "front": "What is the density of water?",
+        "back": "1.0 g/cm³ = 1000 kg/m³."
+      },
+      {
+        "front": "A block has mass 540 g and volume 200 cm³. Density?",
+        "back": "2.7 g/cm³ (aluminium)."
+      },
+      {
+        "front": "How do you find the volume of a stone?",
+        "back": "Displacement: the rise in water level when it is fully under water."
+      },
+      {
+        "front": "An empty cylinder is 120 g. With 50 cm³ of oil it is 166 g. Density of the oil?",
+        "back": "46 ÷ 50 = 0.92 g/cm³"
+      },
+      {
+        "front": "A stone of mass 36 g raises the water from 30 cm³ to 42 cm³. Density?",
+        "back": "36 ÷ 12 = 3.0 g/cm³"
+      },
+      {
+        "front": "How do you change g/cm³ into kg/m³?",
+        "back": "Multiply by 1000."
+      },
+      {
+        "front": "When does an object float?",
+        "back": "When its density is less than the liquid's density."
+      },
+      {
+        "front": "Why does ice float on water?",
+        "back": "Ice (0.92 g/cm³) is less dense than water (1.00 g/cm³)."
+      },
+      {
+        "front": "(IGCSE Extended only) Oil, water and honey are poured into a jar. Which is on top?",
+        "back": "Oil, because it is the least dense."
+      }
+    ]
+  },
+  "1.5.1": {
+    "mindMap": {
+      "centre": "Effects of forces",
+      "branches": [
+        {
+          "label": "Shape",
+          "items": [
+            "Forces stretch, squash, bend",
+            "Extension = new length − original",
+            "Load-extension graph"
+          ]
+        },
+        {
+          "label": "Resultant force",
+          "items": [
+            "Same direction: add",
+            "Opposite: subtract",
+            "Give size and direction"
+          ]
+        },
+        {
+          "label": "Newton's first law",
+          "items": [
+            "No resultant: rest or steady velocity",
+            "Resultant changes speed or direction"
+          ]
+        },
+        {
+          "label": "Friction and drag",
+          "items": [
+            "Slows motion, causes heating",
+            "Drag in liquids",
+            "Air resistance in gases"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "k = F ÷ x (N/m)",
+            "Limit of proportionality",
+            "F = ma",
+            "Circular motion: force to centre"
+          ]
+        },
+        {
+          "label": "O Level only",
+          "items": [
+            "Free-body diagrams",
+            "Third law: equal, opposite, same type, different objects",
+            "Stopping = thinking + braking"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is extension?",
+        "back": "Stretched length − original length."
+      },
+      {
+        "front": "What does a straight line through the origin on a load-extension graph show?",
+        "back": "Extension is proportional to load."
+      },
+      {
+        "front": "Forces of 300 N left and 250 N right act on a rope. Resultant?",
+        "back": "50 N to the left."
+      },
+      {
+        "front": "What happens to an object with no resultant force?",
+        "back": "It stays at rest, or keeps moving at a constant speed in a straight line."
+      },
+      {
+        "front": "Name two things a resultant force can change about motion.",
+        "back": "Speed and direction."
+      },
+      {
+        "front": "What is friction?",
+        "back": "A force between surfaces that slows motion and produces heating."
+      },
+      {
+        "front": "What is air resistance?",
+        "back": "Drag (friction) on an object moving through air."
+      },
+      {
+        "front": "(Extended and O Level) A 4.0 N load stretches a spring by 8.0 cm. Spring constant?",
+        "back": "4.0 ÷ 0.080 = 50 N/m"
+      },
+      {
+        "front": "(Extended and O Level) What is the limit of proportionality?",
+        "back": "The point where the load-extension graph stops being a straight line."
+      },
+      {
+        "front": "(Extended and O Level) A 1200 kg car has a resultant force of 3000 N. Acceleration?",
+        "back": "2.5 m/s²"
+      },
+      {
+        "front": "(Extended and O Level) Which way does the force on an object moving in a circle act?",
+        "back": "Towards the centre of the circle, at right angles to the motion."
+      },
+      {
+        "front": "(Extended and O Level) What happens to the speed in a circle if the force increases (same mass and radius)?",
+        "back": "The speed increases."
+      },
+      {
+        "front": "(O Level only) State Newton's third law.",
+        "back": "If A exerts a force on B, B exerts an equal and opposite force of the same type on A."
+      },
+      {
+        "front": "(O Level only) What is stopping distance?",
+        "back": "Thinking distance + braking distance."
+      },
+      {
+        "front": "(O Level only) Name two things that increase thinking distance.",
+        "back": "Any two: higher speed, tiredness, alcohol, drugs, distractions."
+      }
+    ]
+  },
+  "1.5.2": {
+    "mindMap": {
+      "centre": "Turning effect of forces",
+      "branches": [
+        {
+          "label": "Moment",
+          "items": [
+            "Turning effect of a force",
+            "Force × perpendicular distance",
+            "Unit: N m"
+          ]
+        },
+        {
+          "label": "Examples",
+          "items": [
+            "Door handle far from hinges",
+            "Long spanner",
+            "See-saw"
+          ]
+        },
+        {
+          "label": "Principle of moments",
+          "items": [
+            "Clockwise = anticlockwise",
+            "Heavier person sits closer"
+          ]
+        },
+        {
+          "label": "Equilibrium",
+          "items": [
+            "No resultant force",
+            "No resultant moment"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Add all moments on each side",
+            "Metre rule experiment"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is a moment?",
+        "back": "The turning effect of a force."
+      },
+      {
+        "front": "How do you calculate a moment?",
+        "back": "Force × perpendicular distance from the pivot."
+      },
+      {
+        "front": "What is the unit of moment?",
+        "back": "N m (newton metre)."
+      },
+      {
+        "front": "20 N acts 0.25 m from a nut. Moment?",
+        "back": "5 N m"
+      },
+      {
+        "front": "Why are door handles far from the hinges?",
+        "back": "A bigger distance gives a bigger moment for the same force, so the door is easier to open."
+      },
+      {
+        "front": "State the principle of moments.",
+        "back": "For a balanced object, total clockwise moment = total anticlockwise moment."
+      },
+      {
+        "front": "A 300 N child sits 2.0 m from the pivot. Where must a 400 N child sit to balance?",
+        "back": "1.5 m on the other side."
+      },
+      {
+        "front": "What two conditions mean an object is in equilibrium?",
+        "back": "No resultant force and no resultant moment."
+      },
+      {
+        "front": "(Extended and O Level) 200 N at 1.5 m and 100 N at 0.5 m balance 250 N on the other side. Distance?",
+        "back": "350 ÷ 250 = 1.4 m"
+      },
+      {
+        "front": "(Extended and O Level) Why balance the metre rule at its centre first?",
+        "back": "So its own weight has no moment about the pivot."
+      }
+    ]
+  },
+  "1.5.3": {
+    "mindMap": {
+      "centre": "Centre of gravity",
+      "branches": [
+        {
+          "label": "Centre of gravity",
+          "items": [
+            "Where the weight seems to act",
+            "Middle of a ruler",
+            "Can be in empty space (ring)"
+          ]
+        },
+        {
+          "label": "Plumb line method",
+          "items": [
+            "Card swings freely on a pin",
+            "Draw line along plumb line",
+            "Repeat: lines cross at C of G"
+          ]
+        },
+        {
+          "label": "Stability",
+          "items": [
+            "Low centre of gravity",
+            "Wide base",
+            "Topples when weight acts outside base"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is the centre of gravity?",
+        "back": "The point through which the whole weight of an object seems to act."
+      },
+      {
+        "front": "Where is the centre of gravity of a uniform ruler?",
+        "back": "In the middle."
+      },
+      {
+        "front": "Can the centre of gravity be outside the material?",
+        "back": "Yes, for a ring it is in the empty centre."
+      },
+      {
+        "front": "How do you find the centre of gravity of an odd-shaped card?",
+        "back": "Hang it from a pin with a plumb line, draw the line, repeat from another hole. The lines cross at the centre of gravity."
+      },
+      {
+        "front": "Why must the card swing freely?",
+        "back": "So it comes to rest with its centre of gravity directly below the pin."
+      },
+      {
+        "front": "When does a tilted object topple?",
+        "back": "When the line of its weight falls outside its base."
+      },
+      {
+        "front": "Name two ways to make an object more stable.",
+        "back": "Lower its centre of gravity and widen its base."
+      },
+      {
+        "front": "Why are racing cars low and wide?",
+        "back": "A low centre of gravity and a wide base make them hard to tip over."
+      }
+    ]
+  },
+  "1.6": {
+    "mindMap": {
+      "centre": "Momentum",
+      "branches": [
+        {
+          "label": "p = mv",
+          "items": [
+            "Unit: kg m/s",
+            "A vector: has direction",
+            "Choose a positive direction"
+          ]
+        },
+        {
+          "label": "Conservation",
+          "items": [
+            "Total before = total after",
+            "Collisions: add masses if they stick",
+            "Explosions: total stays 0"
+          ]
+        },
+        {
+          "label": "Impulse",
+          "items": [
+            "FΔt = Δ(mv)",
+            "Unit: N s"
+          ]
+        },
+        {
+          "label": "F = Δp ÷ Δt",
+          "items": [
+            "Longer time, smaller force",
+            "Airbags, crumple zones, seat belts",
+            "Bend knees when landing"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is momentum?",
+        "back": "Mass × velocity: p = mv, in kg m/s."
+      },
+      {
+        "front": "Find the momentum of a 1200 kg car at 15 m/s.",
+        "back": "18 000 kg m/s"
+      },
+      {
+        "front": "State the principle of conservation of momentum.",
+        "back": "In a collision or explosion, total momentum before = total momentum after (if no outside force acts)."
+      },
+      {
+        "front": "A 2 kg trolley at 3 m/s hits a 1 kg trolley at rest. They stick. Velocity after?",
+        "back": "6 ÷ 3 = 2 m/s"
+      },
+      {
+        "front": "Why does a gun recoil?",
+        "back": "Total momentum is zero before and after, so the gun moves backwards as the bullet moves forwards."
+      },
+      {
+        "front": "What is impulse?",
+        "back": "Force × time it acts = change in momentum, in N s."
+      },
+      {
+        "front": "A 0.06 kg ball goes from 0 to 50 m/s in 0.005 s. Average force?",
+        "back": "3 ÷ 0.005 = 600 N"
+      },
+      {
+        "front": "How does an airbag reduce injury?",
+        "back": "It makes the stop take longer. Same change in momentum, so a smaller force (F = Δp ÷ Δt)."
+      }
+    ]
+  },
+  "1.7.1": {
+    "mindMap": {
+      "centre": "Energy",
+      "branches": [
+        {
+          "label": "Stores",
+          "items": [
+            "Kinetic, gravitational potential, chemical",
+            "Elastic, nuclear, electrostatic",
+            "Internal (thermal)"
+          ]
+        },
+        {
+          "label": "Transfers",
+          "items": [
+            "Mechanical work",
+            "Electrical work",
+            "Heating",
+            "Waves"
+          ]
+        },
+        {
+          "label": "Conservation",
+          "items": [
+            "Never made or destroyed",
+            "Wasted energy heats the surroundings"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Eₖ = ½mv²",
+            "ΔEₚ = mgΔh",
+            "Sankey: arrow width = energy"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Name the seven energy stores.",
+        "back": "Kinetic, gravitational potential, chemical, elastic (strain), nuclear, electrostatic, internal (thermal)."
+      },
+      {
+        "front": "Name the four ways energy is transferred.",
+        "back": "Mechanical work, electrical work, heating, and waves (electromagnetic, sound and others)."
+      },
+      {
+        "front": "State the principle of conservation of energy.",
+        "back": "Energy cannot be created or destroyed, only transferred between stores."
+      },
+      {
+        "front": "What happens to energy when a car brakes?",
+        "back": "Kinetic store to the internal store of the brakes, by friction (mechanical work)."
+      },
+      {
+        "front": "(Extended and O Level) Kinetic energy of a 1000 kg car at 20 m/s?",
+        "back": "½ × 1000 × 20² = 200 000 J"
+      },
+      {
+        "front": "(Extended and O Level) Energy gained by a 50 kg student climbing 3.0 m? (g = 9.8 N/kg)",
+        "back": "1470 J"
+      },
+      {
+        "front": "(Extended and O Level) What happens to kinetic energy if speed doubles?",
+        "back": "It becomes four times bigger."
+      },
+      {
+        "front": "(Extended and O Level) What does the width of a Sankey arrow show?",
+        "back": "How much energy it carries."
+      }
+    ]
+  },
+  "1.7.2": {
+    "mindMap": {
+      "centre": "Work",
+      "branches": [
+        {
+          "label": "Work",
+          "items": [
+            "Work done = energy transferred",
+            "Force must move the object"
+          ]
+        },
+        {
+          "label": "W = Fd",
+          "items": [
+            "Unit: J (= N m)",
+            "d in direction of force"
+          ]
+        },
+        {
+          "label": "Electrical work",
+          "items": [
+            "Done by a current",
+            "Also transfers energy"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is work done equal to?",
+        "back": "The energy transferred."
+      },
+      {
+        "front": "Give the equation for mechanical work.",
+        "back": "W = F × d"
+      },
+      {
+        "front": "A 50 N push moves a box 4.0 m. Work done?",
+        "back": "200 J"
+      },
+      {
+        "front": "Lifting a 20 N bag 0.8 m: work done?",
+        "back": "16 J"
+      },
+      {
+        "front": "You push a wall that does not move. How much work do you do on it?",
+        "back": "None, because the wall does not move."
+      },
+      {
+        "front": "A crane does 60 000 J lifting a load 15 m. Force?",
+        "back": "4000 N"
+      }
+    ]
+  },
+  "1.7.3": {
+    "mindMap": {
+      "centre": "Energy resources",
+      "branches": [
+        {
+          "label": "Power station",
+          "items": [
+            "Boiler: water to steam",
+            "Turbine: spun by steam",
+            "Generator: makes electricity"
+          ]
+        },
+        {
+          "label": "Non-renewable",
+          "items": [
+            "Coal, oil, gas",
+            "Nuclear (uranium)"
+          ]
+        },
+        {
+          "label": "Renewable",
+          "items": [
+            "Wind, solar, hydro",
+            "Tides, waves, geothermal",
+            "Biofuels"
+          ]
+        },
+        {
+          "label": "Compare by",
+          "items": [
+            "Renewability, availability",
+            "Reliability, scale",
+            "Environmental impact"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Efficiency = useful out ÷ total in × 100%",
+            "Energy or power"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "Sun is the source of most resources",
+            "Not geothermal, nuclear, tidal",
+            "Fusion in the Sun"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Put in order: generator, boiler, turbine.",
+        "back": "Boiler, turbine, generator."
+      },
+      {
+        "front": "Name three non-renewable energy resources.",
+        "back": "Any three: coal, oil, natural gas, nuclear fuel."
+      },
+      {
+        "front": "What is the difference between solar cells and solar panels?",
+        "back": "Solar cells make electricity from light. Solar panels heat water."
+      },
+      {
+        "front": "Give one disadvantage of wind power.",
+        "back": "Unreliable: no electricity when the wind does not blow (also noisy, spoils views)."
+      },
+      {
+        "front": "Give one disadvantage of nuclear power.",
+        "back": "Radioactive waste stays dangerous for thousands of years (also risk of accidents)."
+      },
+      {
+        "front": "Give one disadvantage of fossil fuels.",
+        "back": "Burning them releases carbon dioxide, which adds to climate change."
+      },
+      {
+        "front": "What does efficiency tell you?",
+        "back": "What fraction of the energy put in comes out as useful energy."
+      },
+      {
+        "front": "(Extended and O Level) A motor takes in 500 J and gives 400 J useful. Efficiency?",
+        "back": "80%"
+      },
+      {
+        "front": "(Extended and O Level) Can efficiency be more than 100%?",
+        "back": "No."
+      },
+      {
+        "front": "(Extended only) Which three resources do not get their energy from the Sun?",
+        "back": "Geothermal, nuclear and tidal."
+      },
+      {
+        "front": "(Extended only) How does the Sun release energy?",
+        "back": "Nuclear fusion: small nuclei join to make bigger ones."
+      }
+    ]
+  },
+  "1.7.4": {
+    "mindMap": {
+      "centre": "Power",
+      "branches": [
+        {
+          "label": "Power",
+          "items": [
+            "Work done per unit time",
+            "Energy transferred per unit time"
+          ]
+        },
+        {
+          "label": "Equations",
+          "items": [
+            "P = W ÷ t",
+            "P = ΔE ÷ t"
+          ]
+        },
+        {
+          "label": "Units",
+          "items": [
+            "Watt: 1 J per second",
+            "1 kW = 1000 W",
+            "Time in seconds"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is power?",
+        "back": "Work done per unit time, or energy transferred per unit time."
+      },
+      {
+        "front": "What is 1 watt?",
+        "back": "1 joule per second."
+      },
+      {
+        "front": "A 600 N student climbs 5.0 m in 10 s. Power?",
+        "back": "3000 J ÷ 10 s = 300 W"
+      },
+      {
+        "front": "How much energy does a 2000 W kettle transfer in 2 minutes?",
+        "back": "2000 × 120 = 240 000 J"
+      },
+      {
+        "front": "Two students do the same work, one faster. Who has more power?",
+        "back": "The faster one."
+      },
+      {
+        "front": "A lift motor does 45 000 J in 15 s. Power?",
+        "back": "3000 W"
+      }
+    ]
+  },
+  "1.8": {
+    "mindMap": {
+      "centre": "Pressure",
+      "branches": [
+        {
+          "label": "p = F ÷ A",
+          "items": [
+            "Unit: Pa = N/m²",
+            "Area in m²"
+          ]
+        },
+        {
+          "label": "High pressure",
+          "items": [
+            "Small area",
+            "Knife, needle, studs"
+          ]
+        },
+        {
+          "label": "Low pressure",
+          "items": [
+            "Large area",
+            "Snowshoes, tractor tyres, camel feet"
+          ]
+        },
+        {
+          "label": "Liquids",
+          "items": [
+            "More pressure deeper",
+            "More pressure in denser liquid",
+            "Dams thicker at the bottom"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Δp = ρgΔh",
+            "ρ in kg/m³"
+          ]
+        },
+        {
+          "label": "O Level only",
+          "items": [
+            "Acts at right angles to surfaces",
+            "Barometer: 760 mm of mercury"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is pressure?",
+        "back": "Force per unit area: p = F ÷ A."
+      },
+      {
+        "front": "What is the unit of pressure?",
+        "back": "The pascal (Pa), which is 1 N/m²."
+      },
+      {
+        "front": "A 20 N brick rests on 0.020 m². Pressure?",
+        "back": "1000 Pa"
+      },
+      {
+        "front": "Why do snowshoes stop you sinking?",
+        "back": "They spread your weight over a bigger area, so the pressure is smaller."
+      },
+      {
+        "front": "Why is a knife sharp?",
+        "back": "A small area gives a big pressure for the same force."
+      },
+      {
+        "front": "How does liquid pressure change with depth?",
+        "back": "It increases with depth."
+      },
+      {
+        "front": "Why are dams thicker at the bottom?",
+        "back": "Water pressure is greatest at the bottom."
+      },
+      {
+        "front": "(Extended and O Level) Extra pressure 10 m under water (ρ = 1000 kg/m³, g = 9.8 N/kg)?",
+        "back": "98 000 Pa"
+      },
+      {
+        "front": "(O Level only) In which direction does fluid pressure act on a surface?",
+        "back": "At right angles to the surface."
+      },
+      {
+        "front": "(O Level only) What does the height of a mercury barometer column measure?",
+        "back": "Atmospheric pressure (about 760 mm at sea level)."
+      }
+    ]
   }
 };
 

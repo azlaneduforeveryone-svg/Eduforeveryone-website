@@ -123,7 +123,7 @@ export default function CoursesPage() {
             </div>
             <h2 className="text-xl font-bold text-white mb-1">Cambridge O Level and IGCSE Physics</h2>
             <p className="text-white/85 text-sm leading-relaxed">
-              One course for O Level 5054 and IGCSE 0625 (Core and Extended). Plain English notes with labelled diagrams and real-life examples solved step by step. Topics are being added one by one, starting with Section 1.
+              One course for O Level 5054 and IGCSE 0625 (Core and Extended). Plain English notes with labelled diagrams and real-life examples solved step by step. Section 1 (Motion, forces and energy) is ready. The other sections are being added.
             </p>
           </div>
           <div className="flex-shrink-0">
