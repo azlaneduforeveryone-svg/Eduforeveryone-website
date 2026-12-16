@@ -144,7 +144,7 @@ export default function PhysicsHubClient({ sections }: PhysicsHubClientProps) {
                   {levelInfo.label} progress
                 </h2>
                 <p className="text-sm text-efe-muted">
-                  Showing the {totalTopics} topics in your syllabus, numbered as in your syllabus. Sections 1 to 4 (motion, forces and energy, thermal physics, waves, and electricity and magnetism) are ready. Sections 5 and 6 are being added.
+                  Showing the {totalTopics} topics in your syllabus, numbered as in your syllabus. Sections 1 to 5 (motion, forces and energy, thermal physics, waves, electricity and magnetism, and nuclear physics) are ready. Section 6 (space physics) is being added.
                 </p>
               </div>
               <div className="text-right">

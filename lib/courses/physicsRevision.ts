@@ -3635,6 +3635,504 @@ export const PHYSICS_REVISION: Record<string, TopicRevision> = {
         "back": "From the centre line to the top of a peak, not trough to peak."
       }
     ]
+  },
+  "5.1.1": {
+    "mindMap": {
+      "centre": "The atom",
+      "branches": [
+        {
+          "label": "Structure",
+          "items": [
+            "Tiny positive nucleus",
+            "Electrons orbit outside",
+            "Mostly empty space"
+          ]
+        },
+        {
+          "label": "Ions",
+          "items": [
+            "Lose electrons: positive ion",
+            "Gain electrons: negative ion"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Alpha scattering by gold foil",
+            "Most pass straight through",
+            "A few bounce back"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Describe the structure of an atom.",
+        "back": "A tiny positively charged nucleus, with negatively charged electrons moving in orbits around it."
+      },
+      {
+        "front": "Where is most of the mass of an atom?",
+        "back": "In the nucleus."
+      },
+      {
+        "front": "What forms when an atom loses an electron?",
+        "back": "A positive ion."
+      },
+      {
+        "front": "What forms when an atom gains an electron?",
+        "back": "A negative ion."
+      },
+      {
+        "front": "(Extended and O Level) What did most alpha particles do in the gold foil experiment?",
+        "back": "Passed straight through, showing the atom is mostly empty space."
+      },
+      {
+        "front": "(Extended and O Level) Why did a very few alpha particles bounce back?",
+        "back": "They came close to a tiny, dense, positive nucleus and were strongly repelled."
+      },
+      {
+        "front": "(Extended and O Level) Name the three conclusions from alpha scattering.",
+        "back": "The nucleus is very small, it is positively charged, and it holds most of the mass."
+      }
+    ]
+  },
+  "5.1.2": {
+    "mindMap": {
+      "centre": "The nucleus",
+      "branches": [
+        {
+          "label": "Particles",
+          "items": [
+            "Proton: +1, mass 1",
+            "Neutron: 0, mass 1",
+            "Electron: −1, tiny mass"
+          ]
+        },
+        {
+          "label": "Numbers",
+          "items": [
+            "Z = proton number",
+            "A = nucleon number",
+            "Neutrons = A − Z"
+          ]
+        },
+        {
+          "label": "Isotopes",
+          "items": [
+            "Same protons",
+            "Different neutrons"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Fission: big nucleus splits",
+            "Fusion: small nuclei join",
+            "Both release energy"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "Z gives relative charge",
+            "A gives relative mass"
+          ]
+        },
+        {
+          "label": "O Level only",
+          "items": [
+            "Chain reaction",
+            "Moderator, control rods, coolant"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is the proton number Z?",
+        "back": "The number of protons in the nucleus."
+      },
+      {
+        "front": "What is the nucleon number A?",
+        "back": "The total number of protons and neutrons in the nucleus."
+      },
+      {
+        "front": "How many neutrons are in uranium-235 (Z = 92)?",
+        "back": "235 minus 92 = 143."
+      },
+      {
+        "front": "What are isotopes?",
+        "back": "Atoms of the same element with the same number of protons but different numbers of neutrons."
+      },
+      {
+        "front": "Why do isotopes of an element react the same way chemically?",
+        "back": "They have the same number of protons, so the same number of electrons."
+      },
+      {
+        "front": "(Extended and O Level) What is nuclear fission?",
+        "back": "A large nucleus such as uranium-235 absorbs a neutron and splits into two smaller nuclei, releasing neutrons and energy."
+      },
+      {
+        "front": "(Extended and O Level) What is nuclear fusion?",
+        "back": "Two light nuclei join to make a heavier nucleus, releasing energy. It powers the Sun."
+      },
+      {
+        "front": "(Extended and O Level) In a nuclear equation, what must balance?",
+        "back": "The top numbers (nucleon numbers) and the bottom numbers (proton numbers or charge)."
+      },
+      {
+        "front": "(Extended only) What does the proton number tell you about the nucleus?",
+        "back": "Its relative charge."
+      },
+      {
+        "front": "(O Level only) What do control rods do in a reactor?",
+        "back": "Absorb neutrons, to control the rate of the chain reaction."
+      },
+      {
+        "front": "(O Level only) What does the moderator do?",
+        "back": "Slows down the neutrons so they are more likely to cause fission."
+      }
+    ]
+  },
+  "5.2.1": {
+    "mindMap": {
+      "centre": "Detection of radioactivity",
+      "branches": [
+        {
+          "label": "Background",
+          "items": [
+            "Radon gas",
+            "Rocks and buildings",
+            "Food and drink",
+            "Cosmic rays"
+          ]
+        },
+        {
+          "label": "Detecting",
+          "items": [
+            "GM tube and counter",
+            "Counts per second or per minute"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Corrected = measured − background"
+          ]
+        },
+        {
+          "label": "O Level only",
+          "items": [
+            "Cloud chamber or spark counter: alpha",
+            "GM tube: beta and gamma"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is background radiation?",
+        "back": "Ionising radiation that is around us all the time, from natural and man-made sources."
+      },
+      {
+        "front": "Name four sources of background radiation.",
+        "back": "Radon gas, rocks and buildings, food and drink, cosmic rays."
+      },
+      {
+        "front": "What does a Geiger-Müller tube with a counter measure?",
+        "back": "The count rate: the number of counts in a certain time."
+      },
+      {
+        "front": "Give the units of count rate.",
+        "back": "Counts per second or counts per minute."
+      },
+      {
+        "front": "(Extended and O Level) Background is 15 counts/min and the reading with the source is 75 counts/min. Find the corrected count rate.",
+        "back": "75 minus 15 = 60 counts/min."
+      },
+      {
+        "front": "(O Level only) Which detector suits alpha particles?",
+        "back": "A cloud chamber or a spark counter."
+      }
+    ]
+  },
+  "5.2.2": {
+    "mindMap": {
+      "centre": "The three types of nuclear emission",
+      "branches": [
+        {
+          "label": "Alpha",
+          "items": [
+            "Helium nucleus",
+            "Stopped by paper",
+            "Most ionising"
+          ]
+        },
+        {
+          "label": "Beta",
+          "items": [
+            "Fast electron",
+            "Stopped by aluminium"
+          ]
+        },
+        {
+          "label": "Gamma",
+          "items": [
+            "Electromagnetic wave",
+            "Reduced by thick lead",
+            "Least ionising"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "α and β bend in fields",
+            "γ goes straight"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "Ionising depends on KE and charge"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is an alpha particle?",
+        "back": "A helium nucleus: 2 protons and 2 neutrons."
+      },
+      {
+        "front": "What is a beta particle?",
+        "back": "A fast-moving electron from the nucleus."
+      },
+      {
+        "front": "What is gamma radiation?",
+        "back": "An electromagnetic wave with no mass and no charge."
+      },
+      {
+        "front": "What stops alpha radiation?",
+        "back": "A sheet of paper (or a few cm of air)."
+      },
+      {
+        "front": "What stops beta radiation?",
+        "back": "A few millimetres of aluminium."
+      },
+      {
+        "front": "What reduces gamma radiation?",
+        "back": "Several centimetres of lead or thick concrete."
+      },
+      {
+        "front": "Which radiation is the most ionising?",
+        "back": "Alpha."
+      },
+      {
+        "front": "(Extended and O Level) Which way does beta bend between charged plates?",
+        "back": "Strongly towards the positive plate."
+      },
+      {
+        "front": "(Extended and O Level) Why does gamma not bend in a field?",
+        "back": "It has no charge."
+      },
+      {
+        "front": "(Extended only) Why is alpha the most ionising?",
+        "back": "It has the largest charge (+2) and is slow and heavy, so it ionises with many atoms."
+      }
+    ]
+  },
+  "5.2.3": {
+    "mindMap": {
+      "centre": "Radioactive decay",
+      "branches": [
+        {
+          "label": "Decay",
+          "items": [
+            "Spontaneous",
+            "Random"
+          ]
+        },
+        {
+          "label": "Changes",
+          "items": [
+            "α and β change the element",
+            "γ does not"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "α: A down 4, Z down 2",
+            "β: A same, Z up 1"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "Too many neutrons or too heavy",
+            "Neutron becomes proton + electron"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What does random mean for radioactive decay?",
+        "back": "You cannot predict which nucleus will decay next, or when."
+      },
+      {
+        "front": "What does spontaneous mean for radioactive decay?",
+        "back": "Nothing outside makes it happen, and heating or pressure does not change it."
+      },
+      {
+        "front": "Which emissions change the element?",
+        "back": "Alpha and beta."
+      },
+      {
+        "front": "(Extended and O Level) What happens to A and Z in alpha decay?",
+        "back": "A goes down by 4 and Z goes down by 2."
+      },
+      {
+        "front": "(Extended and O Level) What happens to A and Z in beta decay?",
+        "back": "A stays the same and Z goes up by 1."
+      },
+      {
+        "front": "(Extended and O Level) Radium-226 (Z = 88) emits an alpha particle. What are A and Z of the new nucleus?",
+        "back": "A = 222 and Z = 86 (radon)."
+      },
+      {
+        "front": "(Extended only) What happens inside the nucleus in beta decay?",
+        "back": "A neutron changes into a proton and an electron; the electron is emitted."
+      }
+    ]
+  },
+  "5.2.4": {
+    "mindMap": {
+      "centre": "Half-life",
+      "branches": [
+        {
+          "label": "Meaning",
+          "items": [
+            "Time for half the nuclei to decay",
+            "Count rate halves too"
+          ]
+        },
+        {
+          "label": "Calculating",
+          "items": [
+            "Count halvings",
+            "Half-life = time ÷ halvings"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Choose by radiation type",
+            "Choose by half-life"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "Subtract background first"
+          ]
+        },
+        {
+          "label": "O Level only",
+          "items": [
+            "Carbon-14 dating",
+            "Half-life 5700 years"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Define half-life.",
+        "back": "The time taken for half the nuclei of that isotope in any sample to decay."
+      },
+      {
+        "front": "80 g of an isotope has a half-life of 5 days. How much is left after 15 days?",
+        "back": "3 half-lives, so 80, 40, 20, 10 g. Answer: 10 g."
+      },
+      {
+        "front": "A count rate falls from 640 to 40 counts/min in 12 minutes. Find the half-life.",
+        "back": "4 halvings in 12 minutes, so 3 minutes."
+      },
+      {
+        "front": "(Extended and O Level) Why does a smoke alarm use an alpha source?",
+        "back": "Alpha ionises the air strongly but is easily stopped, so it is safe; its long half-life means no replacing."
+      },
+      {
+        "front": "(Extended and O Level) Why is a beta source used to check paper thickness?",
+        "back": "Beta is partly absorbed by paper, so the count rate changes when the thickness changes."
+      },
+      {
+        "front": "(Extended and O Level) Why do medical tracers have short half-lives?",
+        "back": "So little radioactive material stays in the patient's body."
+      },
+      {
+        "front": "(Extended only) Why must you subtract background before finding half-life?",
+        "back": "Background does not halve, so including it gives the wrong half-life."
+      },
+      {
+        "front": "(O Level only) Ancient wood has 1/4 of the carbon-14 activity of living wood. How old is it?",
+        "back": "2 half-lives, so 2 × 5700 = 11 400 years."
+      }
+    ]
+  },
+  "5.2.5": {
+    "mindMap": {
+      "centre": "Safety precautions",
+      "branches": [
+        {
+          "label": "Dangers",
+          "items": [
+            "Kills cells",
+            "Mutations",
+            "Cancer"
+          ]
+        },
+        {
+          "label": "Handling",
+          "items": [
+            "Long tongs",
+            "Lead-lined box",
+            "Point away from people"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Less time",
+            "More distance",
+            "Shielding"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Name three effects of ionising radiation on living things.",
+        "back": "Cell death, mutations and cancer."
+      },
+      {
+        "front": "How should a radioactive source be stored?",
+        "back": "In a lead-lined box, labelled, and locked away."
+      },
+      {
+        "front": "How should a radioactive source be moved?",
+        "back": "With long tongs, held away from the body and never pointed at anyone."
+      },
+      {
+        "front": "Why is alpha most dangerous inside the body?",
+        "back": "It is strongly ionising and all its energy is absorbed by nearby cells."
+      },
+      {
+        "front": "(Extended and O Level) Name three ways to reduce exposure.",
+        "back": "Spend less time near the source, keep a greater distance, and use shielding such as lead."
+      }
+    ]
   }
 };
 

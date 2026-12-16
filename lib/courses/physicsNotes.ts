@@ -5572,6 +5572,644 @@ So the trace shows the **shape** of a signal: a flat line for a steady d.c. p.d.
 
 - Write down the setting with its unit (V/div or ms/div) before you calculate.
 - For better accuracy, measure across **several** complete waves and divide by the number of waves.`,
+  "5.1.1": `## What you need to know
+
+- The structure of an atom: a **positively charged nucleus** with **negatively charged electrons** orbiting it.
+- How atoms form **positive ions** (by losing electrons) and **negative ions** (by gaining electrons).
+- Extended and O Level: how the **alpha-particle scattering experiment** gave evidence for the nuclear model of the atom.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Atom | The smallest part of an element |
+| Nucleus | The tiny, heavy, positively charged centre of an atom |
+| Electron | A tiny negatively charged particle that orbits the nucleus |
+| Ion | An atom that has lost or gained electrons, so it has an overall charge |
+| Alpha particle | A small, positively charged particle (a helium nucleus) given out by some radioactive materials |
+
+## The structure of the atom
+
+![A simple atom: a tiny positive nucleus in the centre with negative electrons in orbits around it. Most of the atom is empty space](/images/physics/5-1-1-atom.svg)
+
+1. At the centre is a tiny **nucleus**. It is **positively charged**.
+2. **Electrons** orbit the nucleus. They are **negatively charged**.
+3. Most of the atom is **empty space**.
+4. A normal atom is **neutral**: the positive charge of the nucleus equals the total negative charge of the electrons.
+
+> The nucleus is about **100 000 times smaller** than the atom. If an atom were the size of a football stadium, the nucleus would be about the size of a pea on the centre spot.
+
+## Ions
+
+An atom can lose or gain electrons. It then has an overall charge and is called an **ion**.
+
+| What happens | Result | Example |
+|---|---|---|
+| Atom **loses** one or more electrons | **Positive** ion (more positive charge than negative) | A sodium atom loses 1 electron and becomes Na⁺ |
+| Atom **gains** one or more electrons | **Negative** ion (more negative charge than positive) | A chlorine atom gains 1 electron and becomes Cl⁻ |
+
+> Only **electrons** move when ions form. The nucleus does not change.
+
+## Extended and O Level: the alpha-particle scattering experiment
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+About 100 years ago, scientists (Geiger and Marsden, working with Rutherford) fired **alpha particles** at a very thin sheet of **gold foil** and watched where they went.
+
+![Alpha particles fired at gold atoms: most pass straight through the empty space, a few are deflected by small angles when they pass near a nucleus, and a very few bounce almost straight back after heading straight at a nucleus](/images/physics/5-1-1-scattering.svg)
+
+| What they saw | What it showed |
+|---|---|
+| **Most** alpha particles went **straight through** | The atom is mostly **empty space**, and the nucleus is **very small** |
+| **Some** were deflected (bent) through **small angles** | The nucleus is **positively charged**: it repels the positive alpha particles that pass close to it |
+| A **very few** bounced **back** | The nucleus contains **most of the mass** of the atom: it is heavy enough to turn a fast alpha particle right round |
+
+This disproved the older "plum pudding" model, where positive charge was spread through the whole atom. It led to the **nuclear model**: a tiny, heavy, positive nucleus with electrons around it.
+
+## Common mistakes
+
+- Saying the nucleus is negative. It is **positive**; the electrons are negative.
+- Saying a positive ion has gained protons. It has **lost electrons**.
+- Saying most alpha particles bounced back. **Most** went straight through; only a **very few** bounced back.
+
+## Exam tips
+
+- For the scattering experiment, link each observation to one conclusion, as in the table.
+- Learn the three conclusions: **small nucleus with empty space around it**, **most of the mass**, **positive charge**.`,
+  "5.1.2": `## What you need to know
+
+- That the nucleus is made of **protons** and **neutrons**, and the relative charges of protons, neutrons and electrons.
+- What the **proton number (Z)** and **nucleon number (A)** are, and how to find the number of **neutrons**.
+- How to use **nuclide notation**.
+- What an **isotope** is.
+- Extended and O Level: **nuclear fission** and **nuclear fusion**, with nuclide equations.
+- Extended only: how Z and A link to the **relative charge** and **relative mass** of the nucleus.
+- O Level only: **chain reactions** and how a nuclear reactor is **controlled**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Proton | A particle in the nucleus with a positive charge |
+| Neutron | A particle in the nucleus with no charge |
+| Nucleon | Any particle in the nucleus: a proton or a neutron |
+| Proton number (atomic number), Z | The number of protons in the nucleus |
+| Nucleon number (mass number), A | The total number of protons and neutrons in the nucleus |
+| Isotope | A form of an element with the same number of protons but a different number of neutrons |
+| Nuclide | A particular nucleus, with a particular number of protons and neutrons |
+
+## Inside the nucleus
+
+The nucleus contains **protons** and **neutrons**.
+
+| Particle | Where it is | Relative charge | Relative mass |
+|---|---|---|---|
+| Proton | Nucleus | **+1** | 1 |
+| Neutron | Nucleus | **0** | 1 |
+| Electron | Orbiting the nucleus | **−1** | About 1/2000 (almost nothing) |
+
+## Proton number, nucleon number and nuclide notation
+
+![Nuclide notation for carbon-12: the nucleon number 12 written at the top left of the symbol C, and the proton number 6 at the bottom left. Underneath: 6 protons and 12 minus 6 equals 6 neutrons](/images/physics/5-1-2-nuclide.svg)
+
+> **number of neutrons = nucleon number − proton number = A − Z**
+
+In **nuclide notation**, the nucleon number A is written at the **top left** of the element symbol, and the proton number Z at the **bottom left**. For example, carbon-12 is written with 12 at the top left and 6 at the bottom left of C.
+
+**Problem:** Uranium-235 has proton number 92 and nucleon number 235. How many protons, neutrons and electrons does a neutral atom have?
+
+1. Protons = Z = 92.
+2. Neutrons = A − Z = 235 − 92 = 143.
+3. A neutral atom has as many electrons as protons: 92.
+
+**Answer:** 92 protons, 143 neutrons, 92 electrons
+
+> Every atom of the same **element** has the same proton number. Change the number of protons and you have a different element.
+
+## Isotopes
+
+**Isotopes** are forms of the same element with the **same number of protons** but a **different number of neutrons**. An element may have several isotopes.
+
+| Isotope | Protons (Z) | Neutrons (A − Z) | Nucleon number (A) |
+|---|---|---|---|
+| Carbon-12 | 6 | 6 | 12 |
+| Carbon-13 | 6 | 7 | 13 |
+| Carbon-14 | 6 | 8 | 14 |
+
+All three are carbon, because they all have 6 protons, and they react chemically in the same way. Carbon-14 is radioactive (see topic 5.2.3).
+
+## Extended and O Level: fission and fusion
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+![Fission: a neutron hits a uranium-235 nucleus, which splits into two smaller nuclei and releases three neutrons and energy. Fusion: two light hydrogen nuclei join to make a helium nucleus, releasing a neutron and energy](/images/physics/5-1-2-fission-fusion.svg)
+
+### Nuclear fission
+
+**Fission** is the **splitting** of a large nucleus into two smaller nuclei.
+
+1. A slow **neutron** is absorbed by a large nucleus such as **uranium-235**.
+2. The nucleus becomes unstable and **splits** into two smaller **daughter nuclei**.
+3. It also releases **two or three neutrons** and a large amount of **energy**.
+
+> **²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n + energy**
+
+Check the equation balances:
+
+1. Top numbers (nucleons): 235 + 1 = 236, and 141 + 92 + 3 = 236.
+2. Bottom numbers (charge): 92 + 0 = 92, and 56 + 36 + 0 = 92.
+
+Fission is used in **nuclear power stations**.
+
+### Nuclear fusion
+
+**Fusion** is the **joining** of two light nuclei to make a heavier nucleus.
+
+> **²₁H + ³₁H → ⁴₂He + ¹₀n + energy**
+
+Check: top numbers 2 + 3 = 5 and 4 + 1 = 5; bottom numbers 1 + 1 = 2 and 2 + 0 = 2.
+
+Fusion releases energy in the **Sun** and other **stars**. It needs a huge temperature, because the positive nuclei repel each other and must collide very fast to join.
+
+### Mass and energy
+
+In both fission and fusion, the total **mass** of the particles after the reaction is very slightly **less** than before. This "missing" mass has been changed into a large amount of **energy**. (You do not need to calculate it.)
+
+## Extended only: what Z and A tell you
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+1. The **proton number Z** tells you the **relative charge** of the nucleus: a nucleus with Z = 6 has a charge of +6 (relative to one proton).
+2. The **nucleon number A** tells you the **relative mass** of the nucleus: a nucleus with A = 12 has about 12 times the mass of one proton.
+
+## O Level only: chain reactions and nuclear reactors
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+![A chain reaction: one neutron splits a uranium nucleus, releasing three neutrons. Each of these splits another nucleus, releasing more neutrons, so the number of fissions grows quickly](/images/physics/5-1-2-chain.svg)
+
+1. Each fission releases **two or three neutrons**.
+2. Each of these can cause **another** fission, which releases more neutrons, and so on.
+3. This is a **chain reaction**. Uncontrolled, it grows very fast and releases a huge amount of energy (as in a nuclear bomb).
+
+In a **nuclear reactor**, the chain reaction is **controlled** so that, on average, exactly **one** neutron from each fission causes another fission.
+
+| Part | What it does |
+|---|---|
+| **Moderator** (water or graphite) | Slows down the fast neutrons, so they are more likely to be absorbed by uranium-235 and cause fission |
+| **Control rods** (boron or cadmium) | **Absorb** neutrons. Lowering them in slows the reaction; raising them out speeds it up |
+| **Coolant** (water or gas) | Carries the heat away from the reactor core to make steam for the turbines |
+
+## Common mistakes
+
+- Saying the nucleon number is the number of neutrons. It is protons **plus** neutrons.
+- Saying isotopes have different numbers of protons. They have the **same** protons, different **neutrons**.
+- Mixing up fission (**splitting**) and fusion (**joining**).
+
+## Exam tips
+
+- Always check nuclide equations: the top numbers must add up the same on both sides, and so must the bottom numbers.
+- To find neutrons, always use A − Z.`,
+  "5.2.1": `## What you need to know
+
+- What **background radiation** is, and its main **sources**.
+- That ionising radiation is measured with a **detector** connected to a **counter**.
+- That **count rate** is measured in counts per second or counts per minute.
+- Extended and O Level: how to find the **corrected count rate** by taking away the background.
+- O Level only: which detectors are used for **alpha**, **beta** and **gamma** radiation.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Ionising radiation | Radiation that can knock electrons off atoms, turning them into ions |
+| Background radiation | Radiation that is around us all the time, from natural and man-made sources |
+| Detector | A device that responds when ionising radiation hits it, such as a Geiger-Müller tube |
+| Count rate | The number of counts the detector records each second or each minute |
+| Corrected count rate | The count rate from a source after the background count rate has been taken away |
+
+## Background radiation
+
+**Background radiation** is the ionising radiation that is around us **all the time**, wherever we are. It is not dangerous at normal levels.
+
+The main sources:
+
+| Source | Where it comes from |
+|---|---|
+| **Radon gas** in the air | A radioactive gas that seeps out of rocks and soil, and can collect in houses. In most places it is the **largest** single source of background radiation |
+| **Rocks and buildings** | Rocks such as granite contain radioactive elements; so do bricks and concrete made from them |
+| **Food and drink** | Tiny amounts of radioactive isotopes, such as potassium-40 in bananas, are taken into our bodies |
+| **Cosmic rays** | High-energy radiation from space. People on long aeroplane flights get more |
+
+Smaller amounts come from medical X-rays and from nuclear power and past nuclear tests.
+
+## Detecting and measuring radiation
+
+![A Geiger-Müller tube pointing at a radioactive source, connected by a cable to a counter that shows the number of counts](/images/physics/5-2-1-detector.svg)
+
+1. Ionising radiation is detected with a **detector** connected to a **counter**. A common one is the **Geiger-Müller (GM) tube**.
+2. Each time radiation enters the tube, it makes a small pulse of current, and the counter adds **one count**.
+3. The **count rate** is the number of counts in a certain time, in **counts per second** or **counts per minute**.
+
+> Even with no source nearby, the counter keeps clicking. That is the background radiation.
+
+## Extended and O Level: corrected count rate
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+A detector near a source records radiation from the source **and** from the background. To find the count rate from the source alone:
+
+> **corrected count rate = measured count rate − background count rate**
+
+**Problem:** With no source, a GM tube records 15 counts/min. With a source in place, it records 75 counts/min. Find the corrected count rate.
+
+1. Corrected count rate = 75 − 15.
+2. Corrected count rate = 60 counts/min.
+
+**Answer:** 60 counts/min
+
+> Measure the background for a **long** time (several minutes) and find the average, because radioactive decay is random.
+
+## O Level only: which detector for which radiation
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+| Radiation | Detector |
+|---|---|
+| **Alpha** particles | A **cloud chamber** (alpha particles leave short, thick, straight tracks) or a **spark counter** (alpha particles cause sparks between two wires) |
+| **Beta** and **gamma** radiation | A **Geiger-Müller tube** and counter |
+
+Alpha particles cannot get through the window of most GM tubes, so other detectors are used for them.
+
+## Common mistakes
+
+- Forgetting to take away the background count before using a count rate.
+- Saying background radiation comes only from nuclear power stations. Most of it is **natural**: radon, rocks, food and cosmic rays.
+- Giving a count rate without its unit (counts/s or counts/min).
+
+## Exam tips
+
+- Learn the four main background sources: **radon gas, rocks and buildings, food and drink, cosmic rays**.
+- In any experiment with a source, say you would **measure the background first** and subtract it.`,
+  "5.2.2": `## What you need to know
+
+- That radiation is given out by a nucleus **spontaneously** and in **random** directions.
+- What **alpha (α)**, **beta (β)** and **gamma (γ)** radiation are, and how they compare in **ionising effect** and **penetrating power**.
+- Extended and O Level: how α, β and γ are **deflected** by electric and magnetic fields.
+- Extended only: **why** they have different ionising effects, using **kinetic energy** and **charge**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Spontaneous | Happens by itself, without any cause from outside |
+| Random | Cannot be predicted: you cannot tell which nucleus will decay next, or when, or which way the radiation will go |
+| Ionising effect | How strongly the radiation knocks electrons off atoms it passes |
+| Penetrating power | How far the radiation can travel through materials |
+| Alpha particle (α) | Two protons and two neutrons: a helium nucleus |
+| Beta particle (β) | A fast-moving electron, given out by the nucleus |
+| Gamma ray (γ) | High-frequency electromagnetic radiation |
+
+## The three types of radiation
+
+Emission from a nucleus is **spontaneous** (nothing triggers it) and **random** in direction.
+
+| | Alpha (α) | Beta (β) | Gamma (γ) |
+|---|---|---|---|
+| What it is | 2 protons + 2 neutrons (a helium nucleus) | A fast electron from the nucleus | An electromagnetic wave |
+| Charge | +2 | −1 | 0 |
+| Mass | Heavy (4) | Very light | None |
+| Ionising effect | **Strong** | Medium | **Weak** |
+| Penetrating power | **Weak** | Medium | **Strong** |
+| Stopped by | A sheet of **paper**, a few cm of air, or skin | A few mm of **aluminium** | Several cm of **lead** or thick concrete (reduced, not fully stopped) |
+
+![Alpha, beta and gamma radiation going towards a sheet of paper, a few millimetres of aluminium and a thick block of lead. Alpha is stopped by the paper, beta passes the paper but is stopped by the aluminium, and gamma passes through both and is only reduced by the lead](/images/physics/5-2-2-penetration.svg)
+
+> The more strongly radiation ionises, the **less** it penetrates. Alpha uses up its energy quickly by ionising lots of atoms, so it does not get far.
+
+## Extended and O Level: deflection in electric and magnetic fields
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+![Alpha, beta and gamma radiation passing between two charged plates. Alpha bends a little towards the negative plate, beta bends a lot towards the positive plate, and gamma goes straight through](/images/physics/5-2-2-deflection.svg)
+
+| Radiation | In an electric field (between charged plates) | In a magnetic field |
+|---|---|---|
+| Alpha (+) | Bends **a little** towards the **negative** plate | Bends a little one way |
+| Beta (−) | Bends **a lot** towards the **positive** plate | Bends a lot the **opposite** way to alpha |
+| Gamma (no charge) | **Not** deflected | **Not** deflected |
+
+1. Alpha and beta are deflected because they are **charged**. They bend in **opposite** directions because their charges are opposite.
+2. Beta bends **more** than alpha because it is **much lighter**.
+3. Gamma has **no charge**, so it goes straight on.
+
+> In a magnetic field, use Fleming's left-hand rule (topic 4.5.4). Remember that beta particles are negative, so the conventional current is **opposite** to the direction they move.
+
+## Extended only: why alpha ionises most
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+| Radiation | Kinetic energy | Charge | Ionising effect |
+|---|---|---|---|
+| Alpha | Large, and it is slow and heavy, so it spends a long time near each atom | **+2** (biggest) | **Strongest** |
+| Beta | Smaller mass, much faster | −1 | Medium |
+| Gamma | No charge to pull on electrons | 0 | **Weakest** |
+
+1. A **bigger charge** pulls or pushes harder on the electrons of atoms it passes, so it knocks more of them off.
+2. Alpha particles are **slow and heavy** with a large kinetic energy. They spend longer near each atom and can ionise many atoms before losing all their energy.
+3. Gamma rays have **no charge**, so they only rarely ionise an atom.
+
+## Common mistakes
+
+- Saying gamma is stopped by aluminium. Gamma needs thick **lead** or concrete, and even then is only reduced.
+- Mixing up ionising and penetrating: alpha is the **most** ionising and the **least** penetrating.
+- Saying beta particles are electrons from the electron shells. They come from the **nucleus**.
+
+## Exam tips
+
+- Learn the table: paper, aluminium, lead.
+- In deflection questions, say which way each bends **and** why (its charge), and that beta bends more because it is lighter.`,
+  "5.2.3": `## What you need to know
+
+- That **radioactive decay** is a change in an **unstable** nucleus that gives out α, β and/or γ radiation, and that it is **spontaneous** and **random**.
+- That in **α-decay** and **β-decay**, the nucleus becomes a **different element**.
+- Extended and O Level: how to write **decay equations** in nuclide notation.
+- Extended only: **why** some isotopes are radioactive, and what happens in **β-decay** (a neutron becomes a proton and an electron).
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Unstable nucleus | A nucleus that will decay at some point, giving out radiation |
+| Radioactive decay | The change of an unstable nucleus, giving out α, β or γ radiation |
+| Parent nucleus | The nucleus before it decays |
+| Daughter nucleus | The nucleus left after the decay |
+
+## Radioactive decay
+
+Some nuclei are **unstable**. Sooner or later, each one **decays**: it changes and gives out radiation.
+
+1. Decay is **spontaneous**: nothing outside makes it happen, and heating or squeezing the material does not change it.
+2. Decay is **random**: you cannot predict **which** nucleus will decay next, or **when**.
+3. But with millions of nuclei, the **average** behaviour is very predictable. That is why the half-life (topic 5.2.4) is the same every time.
+
+| Decay | What changes |
+|---|---|
+| **Alpha** decay | The nucleus loses 2 protons and 2 neutrons. It becomes a **different element** |
+| **Beta** decay | One neutron turns into a proton. The nucleus becomes a **different element** |
+| **Gamma** emission | The nucleus loses energy only. It stays the **same element** |
+
+## Extended and O Level: decay equations
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+In a decay equation, the top numbers (nucleon numbers) and the bottom numbers (proton numbers, or charges) must **add up to the same** on both sides.
+
+| Particle | Nuclide notation |
+|---|---|
+| Alpha particle | ⁴₂He (or ⁴₂α) |
+| Beta particle | ⁰₋₁e (or ⁰₋₁β) |
+| Gamma ray | ⁰₀γ |
+
+### Alpha decay
+
+> **²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He**
+
+1. Nucleon number goes **down by 4**: from 238 to 234.
+2. Proton number goes **down by 2**: from 92 to 90. Uranium becomes thorium.
+3. Check: 234 + 4 = 238, and 90 + 2 = 92.
+
+### Beta decay
+
+> **¹⁴₆C → ¹⁴₇N + ⁰₋₁e**
+
+1. Nucleon number **stays the same**: 14.
+2. Proton number goes **up by 1**: from 6 to 7. Carbon becomes nitrogen.
+3. Check: 14 + 0 = 14, and 7 + (−1) = 6.
+
+### Gamma emission
+
+> **⁹⁹ᵐ₄₃Tc → ⁹⁹₄₃Tc + ⁰₀γ**
+
+The small **m** after 99 means the nucleus has extra energy stored in it. Some exam papers show this with a star (*) instead.
+
+Nothing changes in the numbers: the nucleus just gives out its extra **energy** as gamma. It is still the same element.
+
+**Problem:** Radium-226 (proton number 88) decays by alpha emission to radon (Rn). Write the equation.
+
+1. Nucleon number: 226 − 4 = 222.
+2. Proton number: 88 − 2 = 86.
+3. ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He.
+
+**Answer:** ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He
+
+## Extended only: why nuclei decay
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+### Why some isotopes are radioactive
+
+An isotope may be unstable because:
+
+1. It has **too many neutrons** compared with protons, or
+2. Its nucleus is **too heavy** (too many nucleons in total, as in uranium).
+
+Alpha decay, beta decay and gamma emission all make the nucleus **more stable**. Beta decay and alpha decay can reduce the number of excess neutrons, and alpha decay makes a heavy nucleus lighter.
+
+### What happens in beta decay
+
+In beta decay, a **neutron** in the nucleus changes into a **proton** and an **electron**:
+
+> **neutron → proton + electron**
+
+The proton stays in the nucleus (so the proton number goes up by 1). The electron is thrown out at high speed: that is the **beta particle**.
+
+## Common mistakes
+
+- In alpha decay, taking away 4 from the proton number. Take 4 from the **nucleon** number and 2 from the **proton** number.
+- In beta decay, changing the nucleon number. It stays the **same**; the proton number goes **up** by 1.
+- Saying gamma emission changes the element. It does **not**.
+
+## Exam tips
+
+- After writing a decay equation, check both the top and bottom numbers balance.
+- Use a periodic table (given in the exam) to name the new element from its proton number.`,
+  "5.2.4": `## What you need to know
+
+- What the **half-life** of an isotope is.
+- How to use half-life in simple calculations, with **tables** or **decay curves**.
+- Extended and O Level: how the **type of radiation** and the **half-life** decide which isotope is used for smoke alarms, food irradiation, sterilising, thickness control and cancer treatment.
+- Extended only: how to find the half-life from data where the **background has not been taken away**.
+- O Level only: **carbon-14 dating**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Half-life | The time taken for **half** the nuclei of an isotope in any sample to decay |
+| Activity | How many nuclei decay each second. Shown by the count rate |
+| Decay curve | A graph of count rate (or number of nuclei) against time |
+
+## What half-life means
+
+Radioactive decay is random, but with millions of nuclei the pattern is regular. In every half-life, **half** of the undecayed nuclei decay.
+
+> **Half-life** is the time taken for **half** the nuclei of that isotope in any sample to decay.
+
+So in each half-life, the **count rate** (activity) also **halves**.
+
+![A decay curve: count rate starts at 800 counts per minute and halves every 2 hours, to 400, then 200, then 100. Dashed lines show each half-life of 2 hours on the time axis](/images/physics/5-2-4-curve.svg)
+
+| Time (hours) | 0 | 2 | 4 | 6 |
+|---|---|---|---|---|
+| Count rate (counts/min) | 800 | 400 | 200 | 100 |
+
+1. Pick a starting count rate on the curve (800).
+2. Find the time when it has dropped to **half** (400). That time, **2 hours**, is the half-life.
+3. Check with another pair: 400 drops to 200 between 2 h and 4 h, again 2 hours.
+
+**Problem:** A sample contains 80 g of a radioactive isotope with a half-life of 5 days. How much of that isotope is left after 15 days?
+
+1. Number of half-lives = 15 ÷ 5 = 3.
+2. Halve three times: 80 g, then 40 g, then 20 g, then 10 g.
+
+**Answer:** 10 g
+
+**Problem:** The count rate from a source falls from 640 to 40 counts/min in 12 minutes. Find the half-life.
+
+1. Count the halvings: 640, 320, 160, 80, 40. That is 4 half-lives.
+2. Half-life = 12 ÷ 4 = 3 minutes.
+
+**Answer:** 3 minutes
+
+> The count rate never quite reaches zero: it keeps halving. In practice, after about 10 half-lives very little is left.
+
+## Extended and O Level: choosing an isotope
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+To choose an isotope for a job, think about two things:
+
+1. **Type of radiation:** does it need to pass **through** something (beta or gamma), or be **stopped** easily (alpha)?
+2. **Half-life:** does the source need to last a **long** time, or should it decay **quickly** so it does not stay dangerous?
+
+| Use | Radiation | Half-life | Why |
+|---|---|---|---|
+| **Household smoke alarm** (americium-241) | Alpha | Long (hundreds of years) | Alpha ionises the air strongly but is stopped by the smoke and by the case, so it is safe. A long half-life means no replacing |
+| **Irradiating food** to kill bacteria (cobalt-60) | Gamma | Fairly long (years) | Gamma passes right through the packed food. The food does not become radioactive |
+| **Sterilising medical equipment** (cobalt-60) | Gamma | Fairly long | Gamma passes through the sealed packets and kills bacteria inside |
+| **Measuring and controlling thickness** of paper or thin metal sheets | Beta | Long | Some beta passes through thin sheets. If the sheet gets thicker, fewer get through, and the rollers are adjusted. Alpha would all be stopped; gamma would all pass through |
+| **Thickness of thick steel** | Gamma | Long | Only gamma can pass through thick metal |
+| **Diagnosing cancer** (tracers such as technetium-99m) | Gamma | Short (hours) | Gamma passes out of the body to a detector. A short half-life means little stays in the patient |
+| **Treating cancer** (cobalt-60) | Gamma | Fairly long | Beams of gamma from different directions meet at the tumour and kill the cancer cells |
+
+![A paper-making machine: paper passes between a beta source below and a detector above. If the detector's count rate falls, the paper is too thick and the rollers move closer together](/images/physics/5-2-4-thickness.svg)
+
+## Extended only: half-life when background is included
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+Real readings include the **background** count. Before finding the half-life, **subtract the background** from every reading. If you do not, the readings never halve properly, and the half-life comes out too long.
+
+**Problem:** The background count rate is 20 counts/min. A source gives these readings (background not taken away). Find the half-life.
+
+| Time (min) | 0 | 10 | 20 | 30 |
+|---|---|---|---|---|
+| Measured count rate (counts/min) | 420 | 220 | 120 | 70 |
+| Corrected count rate (counts/min) | 400 | 200 | 100 | 50 |
+
+1. Subtract 20 from each reading to get the corrected count rate (bottom row).
+2. The corrected count rate halves every 10 minutes: 400, 200, 100, 50.
+
+**Answer:** 10 minutes
+
+> Without subtracting, 420 would drop to 210 somewhere after 10 minutes, giving the wrong answer.
+
+## O Level only: carbon-14 dating
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+Living things take in carbon all their lives, including a small, steady amount of radioactive **carbon-14**. When they **die**, they stop taking it in, and the carbon-14 starts to decay. Its **half-life is about 5700 years**.
+
+By measuring how much carbon-14 is left in an old piece of wood, bone or cloth, we can work out how long ago it died.
+
+**Problem:** A piece of ancient wood has one quarter (1/4) of the carbon-14 activity of living wood. How old is it? (Half-life of carbon-14 = 5700 years)
+
+1. Going from 1 to 1/2 to 1/4 is 2 half-lives.
+2. Age = 2 × 5700 = 11 400 years.
+
+**Answer:** about 11 400 years
+
+## Common mistakes
+
+- Saying half-life is half the time it takes for the whole sample to decay. A sample never fully decays.
+- Saying the mass of the sample halves. Only the amount of the **original isotope** halves; the sample turns into daughter products.
+- Forgetting to subtract the background count rate.
+
+## Exam tips
+
+- Count halvings step by step: write each halving out, then multiply by the half-life.
+- On a decay curve, read the half-life at least twice from different starting points and take the average.`,
+  "5.2.5": `## What you need to know
+
+- The effects of **ionising radiation** on living things: **cell death**, **mutations** and **cancer**.
+- How radioactive materials are **moved**, **used** and **stored** safely.
+- Extended and O Level: the three ways to reduce exposure: **less time**, **more distance**, and **shielding**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Ionising radiation | Radiation (alpha, beta, gamma, X-rays) that can knock electrons off atoms and damage living cells |
+| Mutation | A change in the DNA of a cell |
+| Exposure | How much radiation a person receives |
+| Shielding | Material placed between the source and people to absorb the radiation |
+
+## Why ionising radiation is dangerous
+
+When ionising radiation passes through the body, it can damage the **cells**:
+
+| Effect | What happens |
+|---|---|
+| **Cell death** | A large dose kills cells. Very large doses cause radiation sickness and burns |
+| **Mutations** | Damage to **DNA** changes how the cell works |
+| **Cancer** | Mutated cells may divide out of control, forming a tumour |
+
+> **Outside** the body, alpha is the least dangerous: it is stopped by skin. **Inside** the body (if swallowed or breathed in), alpha is the **most** dangerous, because all its ionising damage is done to nearby cells.
+
+## Moving, using and storing sources safely
+
+| Situation | Safe practice |
+|---|---|
+| **Storing** | Keep sources in **lead-lined boxes**, locked away in a labelled store with the radiation warning sign |
+| **Moving** | Carry sources in their lead-lined boxes. Keep them **away from your body** |
+| **Using** | Pick sources up with long **tongs**, never your hands. Point the source **away** from people. Use it for the shortest time needed, then put it straight back |
+| **Workers** | People who work with radiation wear a **film badge** or dosimeter that records how much radiation they receive |
+
+## Extended and O Level: time, distance and shielding
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+![Three ways to reduce exposure to a radioactive source: spend less time near it, increase the distance using long tongs, and put shielding such as lead between the source and people](/images/physics/5-2-5-safety.svg)
+
+| Precaution | How it reduces exposure | Example |
+|---|---|---|
+| **Reduce exposure time** | Less time near the source means less radiation is received | Take readings quickly; put the source away as soon as you have finished |
+| **Increase distance** | Radiation spreads out and is absorbed by air, so less reaches you further away | Use long tongs; stand back; radiographers leave the room during an X-ray |
+| **Use shielding** | A material absorbs the radiation before it reaches you | Lead-lined boxes, lead aprons, thick concrete walls around nuclear reactors and X-ray rooms |
+
+**Real-life example:** a hospital radiographer taking X-rays stands behind a **lead screen**, in another room, and only switches on the X-rays for a **fraction of a second**. All three precautions at once.
+
+## Common mistakes
+
+- Saying alpha is always the least dangerous. It is the **most** dangerous **inside** the body.
+- Saying radiation makes objects radioactive. Being exposed to radiation (irradiation) does not make something radioactive; being contaminated by a radioactive material does.
+- Giving vague answers like "be careful". Name a specific precaution and explain how it helps.
+
+## Exam tips
+
+- Learn the three effects: **cell death, mutations, cancer**.
+- For safety questions, use the three ideas: **time, distance, shielding**, with an example of each.`,
 };
 
 export function getPhysicsNotes(topic: string): string | undefined {
