@@ -3987,6 +3987,1591 @@ Sound generally travels **fastest in solids**, slower in **liquids** and **slowe
 - Learn the numbers: 20 Hz to 20 000 Hz for hearing, 330 to 350 m/s in air, ultrasound above 20 kHz.
 - In the speed of sound experiment, say how you would make it accurate: large distance, repeat and average, measured with a trundle wheel.
 - For oscilloscope traces, count the waves on the screen to compare frequency, and compare the heights to compare amplitude.`,
+  "4.1": `## What you need to know
+
+- The forces between magnetic **poles**, and between magnets and **magnetic materials**.
+- What **induced magnetism** is.
+- The difference between **temporary** magnets (soft iron) and **permanent** magnets (steel).
+- The difference between **magnetic** and **non-magnetic** materials.
+- What a **magnetic field** is, the field pattern round a **bar magnet**, and how to **plot** it with a compass or iron filings.
+- Uses of **permanent magnets** and **electromagnets**.
+- Extended and O Level: how the **spacing of field lines** shows the strength of the field.
+- Extended only: that magnetic forces come from **interactions between magnetic fields**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Pole | The end of a magnet, where the force is strongest: north (N) or south (S) |
+| Magnetic material | A material that is attracted to a magnet and can be magnetised: iron, steel, nickel, cobalt |
+| Induced magnetism | Magnetism caused in a magnetic material when it is placed near a magnet |
+| Temporary magnet | Loses its magnetism easily when the magnet is taken away (soft iron) |
+| Permanent magnet | Keeps its magnetism (steel) |
+| Magnetic field | A region where a magnetic pole feels a force |
+| Field line | A line showing the direction of the force on a north pole |
+
+## Magnetic poles and forces
+
+Every magnet has a **north pole** and a **south pole**.
+
+| Poles | Force |
+|---|---|
+| N and N, or S and S (like poles) | **Repel** (push apart) |
+| N and S (unlike poles) | **Attract** (pull together) |
+| Either pole and an unmagnetised magnetic material (like an iron nail) | **Attract** |
+
+![Pairs of magnets: two north poles pushing apart, two south poles pushing apart, a north and a south pole pulling together, and a magnet attracting an iron nail which becomes an induced magnet](/images/physics/4-1-poles.svg)
+
+> The only sure test for a magnet is **repulsion**. Both a magnet and a plain piece of iron are attracted to a magnet, but only a magnet can be **repelled** by one.
+
+## Magnetic and non-magnetic materials
+
+| Magnetic materials | Non-magnetic materials |
+|---|---|
+| Iron, steel, nickel, cobalt | Copper, aluminium, brass, gold, wood, plastic, glass |
+
+> Not all metals are magnetic. A drinks can made of aluminium is not attracted to a magnet; a steel can is.
+
+## Induced magnetism
+
+Hold an iron nail near a magnet and the nail becomes a **magnet** itself. This is **induced magnetism**.
+
+1. The end of the nail nearest the magnet's N pole becomes an **S pole**. That is why it is attracted.
+2. The nail can now pick up another nail, and that one another: a chain of nails.
+3. Take the magnet away and the soft iron nails lose their magnetism and fall apart.
+
+## Temporary and permanent magnets
+
+| | Soft iron | Steel |
+|---|---|---|
+| Magnetised | Easily | Less easily |
+| Keeps its magnetism? | No: a **temporary** magnet | Yes: a **permanent** magnet |
+| Used for | Electromagnet cores, transformer cores | Permanent magnets: fridge magnets, compasses, loudspeakers |
+
+## Magnetic fields
+
+A **magnetic field** is a region where a magnetic pole feels a force.
+
+We draw the field with **field lines**:
+
+1. The direction of the field at a point is the direction of the **force on a north pole** placed there.
+2. So field lines go **from N to S** outside the magnet.
+3. Field lines never cross.
+
+![The magnetic field of a bar magnet: curved field lines leave the north pole and loop round to the south pole, with arrows pointing from N to S. Lines are close together near the poles and further apart away from them. A small plotting compass on one line points along it](/images/physics/4-1-bar-field.svg)
+
+### Experiment: plotting the field with a compass
+
+1. Put a bar magnet on a sheet of paper and draw round it.
+2. Put a small **plotting compass** near the N pole. Mark a dot at the end its needle points to.
+3. Move the compass so its tail is at the dot. Mark a new dot at its tip.
+4. Keep going until you reach the S pole. Join the dots: this is one field line. Add an arrow from N towards S.
+5. Repeat from different starting points.
+
+### Experiment: iron filings
+
+Put a sheet of paper over the magnet and sprinkle **iron filings** on it. Tap the paper gently. The filings line up along the field lines and show the **pattern** quickly. But they do **not** show the **direction**; use a compass for that.
+
+## Uses of magnets
+
+| Permanent magnets | Electromagnets |
+|---|---|
+| Fridge door seals and fridge magnets | Scrapyard cranes that lift and drop cars (switch off to let go) |
+| Compasses | Electric bells and relays |
+| Loudspeakers and microphones | MRI scanners in hospitals |
+| Electric motors and generators | Magnetic door locks |
+
+An **electromagnet** is a coil of wire, usually round a soft iron core. It is magnetic only when a current flows, so it can be **switched on and off**.
+
+## Extended and O Level: field strength from field lines
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+The **spacing** of field lines shows how **strong** the field is:
+
+| Field lines | Field |
+|---|---|
+| Close together | **Strong** (near the poles) |
+| Far apart | **Weak** (away from the magnet) |
+
+## Extended only: why magnets push and pull
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+Magnetic forces come from **interactions between magnetic fields**. When two magnets are near each other, their fields combine. Each magnet sits in the field of the other, and that field pushes or pulls on its poles. That is why the force can act across empty space, without the magnets touching.
+
+## Common mistakes
+
+- Saying all metals are magnetic. Only iron, steel, nickel and cobalt (from your list) are.
+- Drawing field lines from S to N. Outside the magnet, they go **from N to S**.
+- Saying attraction proves something is a magnet. Only **repulsion** does.
+- Mixing up soft iron and steel: soft iron is **temporary**, steel is **permanent**.
+
+## Exam tips
+
+- Draw field lines with a sharp pencil, with arrows, not touching or crossing, closer together near the poles.
+- For induced magnetism, say which pole is induced: the near end becomes the **opposite** pole.`,
+  "4.2.1": `## What you need to know
+
+- That there are **positive** and **negative** charges, and that **like charges repel** and **unlike charges attract**.
+- Simple experiments to show **charging by friction**, and how to **detect** charge.
+- That charging by friction moves only **negative charge** (electrons).
+- How to tell **conductors** from **insulators**, and the **electron model** that explains the difference.
+- Extended and O Level: the **coulomb**, **electric fields** and their **field patterns**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Charge | A property of particles that makes them push or pull on each other. Electrons are negative; protons are positive |
+| Electron | A tiny negative particle outside the nucleus of an atom. Electrons can move from one object to another |
+| Electrostatic charge | Charge that builds up on an object and stays there (static) |
+| Conductor | A material that lets charge (electrons) flow through it easily |
+| Insulator | A material that does not let charge flow through it easily |
+| Electric field | A region where a charge feels a force |
+
+## Two kinds of charge
+
+| Charges | Force |
+|---|---|
+| Positive and positive, or negative and negative (like charges) | **Repel** |
+| Positive and negative (unlike charges) | **Attract** |
+
+## Charging by friction
+
+![A polythene rod rubbed with a cloth: electrons move from the cloth to the rod, so the rod becomes negative and the cloth becomes positive](/images/physics/4-2-1-rubbing.svg)
+
+1. Rub a **polythene** rod with a cloth. **Electrons** move from the cloth onto the rod.
+2. The rod gains electrons, so it becomes **negatively** charged.
+3. The cloth loses electrons, so it is left **positively** charged.
+4. Rub an **acetate** rod with a cloth and electrons move the other way: the rod becomes **positive**.
+
+> Only **electrons** (negative charge) move when solids are charged by friction. Positive charges stay where they are, in the nuclei of the atoms. An object becomes positive by **losing** electrons, never by gaining positive charge.
+
+### Experiments to show and detect charge
+
+1. **Repel and attract:** hang a charged polythene rod on a thread so it can turn. Bring another charged polythene rod near: it **repels**. Bring a charged acetate rod near: it **attracts**.
+2. **Picking up paper:** a charged comb or rod picks up small bits of paper.
+3. **Bending water:** a charged rod held near a thin stream of tap water makes the stream bend towards it.
+4. **Gold-leaf electroscope:** touch the cap with a charged rod. The thin gold leaf rises, because the leaf and its metal support get the same charge and **repel**.
+
+**Real-life examples:**
+
+- A balloon rubbed on your hair sticks to the wall.
+- You get a small shock from a car door or a metal handle after walking on a carpet.
+- Dust sticks to a TV screen.
+
+## Conductors and insulators
+
+| Conductors | Insulators |
+|---|---|
+| Metals: copper, silver, aluminium | Plastic, rubber, glass, dry wood |
+| Graphite (carbon) | Air (dry) |
+
+### The electron model
+
+1. In a **metal**, some electrons are **free**: they are not tied to one atom and can move through the whole metal. So charge can flow, and metals are **conductors**.
+2. In an **insulator**, all the electrons are held tightly by their atoms. There are no free electrons, so charge cannot flow.
+
+> A plastic rod can be charged by rubbing because the charge cannot flow away. A metal rod held in your hand cannot: the charge flows straight through it and through you to the ground.
+
+### Experiment: conductor or insulator?
+
+1. Build a circuit with a cell, a lamp and two crocodile clips with a gap between them.
+2. Clip the material to be tested across the gap.
+3. If the lamp **lights**, the material is a **conductor**. If it stays off, it is an **insulator**.
+
+## Extended and O Level: the coulomb and electric fields
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### The unit of charge
+
+Charge is measured in **coulombs (C)**. One electron has a tiny charge, so 1 C is the charge of about 6 million million million electrons.
+
+### Electric fields
+
+An **electric field** is a region where an electric charge feels a force.
+
+1. The **direction** of the field at a point is the direction of the force on a **positive** charge placed there.
+2. So field lines go **away from positive** charges and **towards negative** charges.
+
+![Electric field patterns: lines going straight out from a positive point charge, lines going straight out from a charged conducting sphere, and parallel evenly spaced lines going from a positive plate to a negative plate](/images/physics/4-2-1-fields.svg)
+
+| Arrangement | Field pattern |
+|---|---|
+| Positive **point charge** | Straight lines pointing **outwards** in all directions (inwards for a negative charge) |
+| Charged **conducting sphere** | Straight lines going out from the surface, at 90° to it, like a point charge at the centre |
+| Two oppositely charged **parallel plates** | Evenly spaced **parallel** lines from the positive plate to the negative plate (a uniform field) |
+
+## Common mistakes
+
+- Saying positive charges move during charging by friction. Only **electrons** move.
+- Saying insulators have no electrons. They have electrons, but none of them are **free** to move.
+- Drawing electric field lines from negative to positive. They go from **positive to negative**.
+
+## Exam tips
+
+- To explain charging by friction, always say which way the **electrons** move and which object gains or loses them.
+- Learn the definition: an electric field is a region where a charge experiences a force.`,
+  "4.2.2": `## What you need to know
+
+- That an electric **current** is a **flow of charge**.
+- How to use **ammeters** (analogue and digital) with different ranges.
+- That current in metals is a flow of **free electrons**.
+- The difference between **direct current (d.c.)** and **alternating current (a.c.)**.
+- Extended and O Level: how to use **I = Q ÷ t**, and the difference between **conventional current** and **electron flow**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Current (I) | The rate of flow of charge. Measured in amperes (A) |
+| Ampere (amp, A) | The unit of current |
+| Ammeter | An instrument that measures current. It is connected in series |
+| Direct current (d.c.) | Current that flows in one direction only, as from a cell or battery |
+| Alternating current (a.c.) | Current that keeps changing direction, as from the mains |
+
+## Current is a flow of charge
+
+In a complete circuit, charge flows round and round. The **current** tells you how much charge passes a point each second. A bigger current means more charge flows each second.
+
+In **metal** wires, the charge is carried by **free electrons** moving through the metal.
+
+> Think of water in a pipe: the current is like the amount of water passing a point each second.
+
+## Measuring current: ammeters
+
+![A simple circuit: a cell, a lamp and an ammeter all in one loop, so the ammeter is in series with the lamp](/images/physics/4-2-2-ammeter.svg)
+
+1. An **ammeter** measures current in **amps (A)**. Small currents may be in **milliamps (mA)**: 1 mA = 0.001 A.
+2. It is connected **in series**: you break the circuit and put the ammeter into the gap, so all the current goes through it.
+3. A **digital** ammeter shows a number. An **analogue** ammeter has a needle moving over a scale.
+4. Choose a **range** bigger than the current you expect. If the reading is very small, switch to a smaller range to read it more precisely.
+
+| Analogue ammeter | Digital ammeter |
+|---|---|
+| Needle and scale: read where the needle points, looking straight at it | Number on a display: easy to read |
+| Can show a changing current smoothly | May flicker if the current is changing |
+
+## Direct and alternating current
+
+![Two graphs of current against time: d.c. is a flat line, always in the same direction; a.c. goes up and down above and below zero, changing direction again and again](/images/physics/4-2-2-ac-dc.svg)
+
+| | Direct current (d.c.) | Alternating current (a.c.) |
+|---|---|---|
+| Direction | Always the **same** direction | Changes direction **many times** a second |
+| Source | Cells, batteries, solar cells | Mains supply, generators |
+| Example | A torch, a phone running on its battery | Lights and sockets at home |
+
+> The mains supply in Saudi Arabia, Pakistan and many other countries is a.c. In Saudi Arabia it changes direction 120 times a second (60 Hz); in Pakistan 100 times a second (50 Hz).
+
+## Extended and O Level: I = Q ÷ t and the direction of current
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### Current, charge and time
+
+> **current = charge ÷ time**, or **I = Q ÷ t**
+
+| Symbol | Means | Unit |
+|---|---|---|
+| I | current | amperes (A) |
+| Q | charge | coulombs (C) |
+| t | time | seconds (s) |
+
+So **1 ampere is 1 coulomb per second**.
+
+**Problem:** 30 C of charge flows through a lamp in 60 s. Find the current.
+
+1. I = Q ÷ t = 30 ÷ 60.
+2. I = 0.50 A.
+
+**Answer:** 0.50 A
+
+**Problem:** A current of 0.25 A flows for 2 minutes. How much charge flows?
+
+1. Change the time to seconds: 2 minutes = 120 s.
+2. Q = I × t = 0.25 × 120 = 30 C.
+
+**Answer:** 30 C
+
+### Conventional current and electron flow
+
+| | Direction |
+|---|---|
+| **Conventional current** | From the **positive** terminal, round the circuit, to the **negative** terminal |
+| **Electron flow** | From the **negative** terminal to the **positive** terminal |
+
+Scientists chose the direction of current before they knew about electrons. They guessed positive to negative. Electrons are negative, so they actually flow the other way. In circuit diagrams, arrows for current always show **conventional current**.
+
+## Common mistakes
+
+- Connecting an ammeter in parallel. It must be in **series**.
+- Saying current is "used up" by a lamp. The current is the **same** on both sides of the lamp; energy is transferred, not current.
+- Forgetting to change minutes into seconds in I = Q ÷ t.
+
+## Exam tips
+
+- Learn: current is the **rate of flow of charge**.
+- Know the units: A for current, C for charge, s for time.`,
+  "4.2.3": `## What you need to know
+
+- What **electromotive force (e.m.f.)** and **potential difference (p.d.)** mean, and that both are measured in **volts (V)**.
+- How to use **voltmeters** (analogue and digital) with different ranges.
+- Extended and O Level: how to use **E = W ÷ Q** and **V = W ÷ Q**.
+- O Level only: the e.m.f. of identical cells connected **in parallel**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Electromotive force (e.m.f.) | The electrical work done by a source in moving a unit charge round a complete circuit |
+| Potential difference (p.d.) | The work done by a unit charge passing through a component |
+| Volt (V) | The unit of e.m.f. and p.d. |
+| Voltmeter | An instrument that measures p.d. It is connected in parallel |
+
+## e.m.f.: what a source gives
+
+A cell, a battery or a power supply pushes charge round a circuit. The **e.m.f.** tells you how much energy the source gives to each unit of charge (each coulomb) that it moves round the circuit.
+
+**Real-life example:** a 1.5 V cell gives 1.5 joules of energy to each coulomb of charge. A 9 V battery gives 9 joules to each coulomb.
+
+## p.d.: what a component uses
+
+As charge passes through a component (like a lamp), it transfers energy to it. The **potential difference** across the component tells you how much energy each unit of charge transfers there.
+
+| | e.m.f. | p.d. |
+|---|---|---|
+| Where | Across a **source** (cell, battery, power supply) | Across a **component** (lamp, resistor, motor) |
+| Energy | **Given to** each unit of charge | **Transferred by** each unit of charge |
+| Unit | volt (V) | volt (V) |
+
+## Measuring p.d.: voltmeters
+
+![A circuit with a cell and a lamp, and a voltmeter connected across the lamp, in parallel with it](/images/physics/4-2-3-voltmeter.svg)
+
+1. A **voltmeter** measures p.d. in **volts (V)**.
+2. It is connected **in parallel**: across the component, one lead on each side. You do not break the circuit.
+3. As with ammeters, there are **analogue** and **digital** voltmeters. Choose a range bigger than the p.d. you expect, then a smaller range for a more precise reading.
+
+> Remember: **ammeter in series, voltmeter in parallel.**
+
+## Extended and O Level: E = W ÷ Q and V = W ÷ Q
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+> **e.m.f. = work done ÷ charge**, or **E = W ÷ Q**
+
+> **p.d. = work done ÷ charge**, or **V = W ÷ Q**
+
+| Symbol | Means | Unit |
+|---|---|---|
+| E | e.m.f. | volts (V) |
+| V | p.d. | volts (V) |
+| W | work done (energy transferred) | joules (J) |
+| Q | charge | coulombs (C) |
+
+So **1 volt is 1 joule per coulomb**.
+
+**Problem:** A battery does 18 J of work moving 2.0 C of charge round a circuit. Find its e.m.f.
+
+1. E = W ÷ Q = 18 ÷ 2.0.
+2. E = 9.0 V.
+
+**Answer:** 9.0 V
+
+**Problem:** 3.0 C of charge passes through a lamp and transfers 36 J of energy. Find the p.d. across the lamp.
+
+1. V = W ÷ Q = 36 ÷ 3.0.
+2. V = 12 V.
+
+**Answer:** 12 V
+
+## O Level only: cells in parallel
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+When **identical** cells are connected **in parallel** (side by side, all positive terminals joined together), the combined e.m.f. is the **same as one cell**.
+
+**Example:** two 1.5 V cells in parallel give 1.5 V, not 3.0 V. The benefit is that they last longer, because each one supplies only part of the current.
+
+(Cells in **series** add up: see topic 4.3.2.)
+
+## Common mistakes
+
+- Connecting a voltmeter in series. It must go **across** (in parallel with) the component.
+- Mixing up e.m.f. and p.d. e.m.f. is for the **source**; p.d. is for a **component**.
+- Saying a voltmeter measures current. It measures **p.d.** in volts.
+
+## Exam tips
+
+- Learn the definitions carefully: e.m.f. is work done **by the source** per unit charge round a **complete circuit**; p.d. is work done per unit charge passing **through a component**.
+- 1 V = 1 J/C. This helps you check your units.`,
+  "4.2.4": `## What you need to know
+
+- How to use **R = V ÷ I**.
+- How to find a resistance with a **voltmeter** and an **ammeter**.
+- How the resistance of a wire depends on its **length** and **thickness** (cross-sectional area).
+- Extended and O Level: **current-voltage (I-V) graphs** for a resistor, a filament lamp and a diode, and **resistance ∝ length**, **∝ 1 ÷ area**.
+- O Level only: **Ohm's law**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Resistance (R) | How hard it is for current to flow through a component. Measured in ohms (Ω) |
+| Ohm (Ω) | The unit of resistance |
+| Resistor | A component with a fixed resistance |
+| Cross-sectional area | The area of the end of a wire: a measure of how thick it is |
+| Filament lamp | A lamp with a thin, very hot wire inside |
+| Diode | A component that lets current flow in one direction only |
+
+## Resistance
+
+Every component resists the flow of current a little. A bigger **resistance** means a smaller current for the same p.d.
+
+> **resistance = p.d. ÷ current**, or **R = V ÷ I**
+
+| Symbol | Means | Unit |
+|---|---|---|
+| R | resistance | ohms (Ω) |
+| V | potential difference | volts (V) |
+| I | current | amperes (A) |
+
+**Problem:** A p.d. of 6.0 V gives a current of 0.30 A through a resistor. Find its resistance.
+
+1. R = V ÷ I = 6.0 ÷ 0.30.
+2. R = 20 Ω.
+
+**Answer:** 20 Ω
+
+**Problem:** A 12 Ω resistor has a p.d. of 3.0 V across it. Find the current.
+
+1. I = V ÷ R = 3.0 ÷ 12.
+2. I = 0.25 A.
+
+**Answer:** 0.25 A
+
+## Experiment: measuring resistance
+
+![A circuit to measure resistance: a power supply, an ammeter and a resistor in series, with a voltmeter connected across the resistor](/images/physics/4-2-4-circuit.svg)
+
+1. Connect the resistor in series with an **ammeter** and a power supply (or cell).
+2. Connect a **voltmeter in parallel** across the resistor.
+3. Switch on. Record the p.d. (V) and the current (I).
+4. Work out R = V ÷ I.
+5. Change the p.d. with a variable resistor, take more readings and find the average resistance.
+
+> Switch off between readings, so the resistor does not heat up. Heating changes the resistance.
+
+## Resistance of a wire
+
+| Change to the wire | Effect on resistance | Why |
+|---|---|---|
+| **Longer** | **Bigger** resistance | Electrons have further to go, colliding with more atoms |
+| **Thicker** (bigger cross-sectional area) | **Smaller** resistance | More room for electrons to flow |
+
+**Real-life example:** the thick cable to an electric cooker has a low resistance, so it does not get hot even with a large current.
+
+## Extended and O Level: I-V graphs and wire calculations
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### Current-voltage (I-V) graphs
+
+![Three current against voltage graphs: a straight line through the origin for a fixed resistor; a curve that gets less steep for a filament lamp; and a diode with zero current for negative voltages and a steep rise in current above a small positive voltage](/images/physics/4-2-4-iv-graphs.svg)
+
+| Component | Shape of the graph | What it means |
+|---|---|---|
+| **Fixed resistor** (at constant temperature) | **Straight line** through the origin | Current is proportional to p.d.: the resistance stays **constant** |
+| **Filament lamp** | **Curve** that gets **less steep** | As the current rises, the filament gets **hotter** and its resistance **increases** |
+| **Diode** | Almost no current one way; current rises steeply the other way above a small p.d. | Current flows in **one direction only**: very high resistance in the reverse direction |
+
+> Metals have a bigger resistance when they are **hotter**: their atoms vibrate more, so electrons collide with them more often. That is why the lamp's graph curves.
+
+### Length and area: the numbers
+
+For a metal wire (at constant temperature):
+
+1. Resistance is **directly proportional to length**: double the length, double the resistance.
+2. Resistance is **inversely proportional to cross-sectional area**: double the area, half the resistance.
+
+**Problem:** A 50 cm length of wire has a resistance of 4.0 Ω. Find the resistance of (a) 100 cm of the same wire, and (b) 50 cm of wire with twice the cross-sectional area.
+
+1. (a) Length doubles, so resistance doubles: 2 × 4.0 = 8.0 Ω.
+2. (b) Area doubles, so resistance halves: 4.0 ÷ 2 = 2.0 Ω.
+
+**Answer:** (a) 8.0 Ω, (b) 2.0 Ω
+
+## O Level only: Ohm's law
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+**Ohm's law:** the current through a metallic conductor is **directly proportional** to the p.d. across it, **provided the temperature stays constant**.
+
+1. A fixed resistor obeys Ohm's law: its I-V graph is a straight line through the origin.
+2. A filament lamp does **not**: its temperature rises, so its resistance changes.
+
+## Common mistakes
+
+- Writing R = I ÷ V. It is **R = V ÷ I**.
+- Saying a thicker wire has a bigger resistance. Thicker means **smaller** resistance.
+- Drawing the filament lamp graph curving upwards. It **flattens off**, because the resistance increases.
+
+## Exam tips
+
+- In the experiment, draw the ammeter in series and the voltmeter in parallel, and use the correct symbols.
+- For I-V graph questions, link the shape to resistance: straight line means constant resistance, flattening curve means increasing resistance.`,
+  "4.2.5": `## What you need to know
+
+- That electric circuits **transfer energy** from a source (a cell or the mains) to components, and then to the surroundings.
+- How to use **P = I × V** and **E = I × V × t**.
+- What a **kilowatt-hour (kWh)** is, and how to work out the **cost** of using electrical appliances.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Power (P) | The energy transferred each second. Measured in watts (W) |
+| Kilowatt (kW) | 1000 W |
+| Kilowatt-hour (kWh) | The energy transferred by a 1 kW appliance in 1 hour. Used by electricity companies to charge for energy |
+
+## Electric circuits transfer energy
+
+A circuit carries energy from the **source** to the **components**, which pass it to the **surroundings**.
+
+| Appliance | Energy from the source becomes... |
+|---|---|
+| Kettle, heater, iron | Internal (thermal) energy of the water or the surroundings |
+| Lamp | Light, plus some wasted heating |
+| Motor (fan, drill) | Kinetic energy, plus some wasted heating and sound |
+| Phone charger | Chemical energy in the battery |
+| Loudspeaker | Sound |
+
+Common uses of electricity include **heating**, **lighting**, **charging batteries**, driving **motors** and running **electronic** devices.
+
+## Electrical power
+
+> **power = current × p.d.**, or **P = I × V**
+
+| Symbol | Means | Unit |
+|---|---|---|
+| P | power | watts (W) |
+| I | current | amperes (A) |
+| V | p.d. | volts (V) |
+
+**Problem:** A kettle draws a current of 10 A from a 230 V supply. Find its power.
+
+1. P = I × V = 10 × 230.
+2. P = 2300 W (2.3 kW).
+
+**Answer:** 2300 W
+
+**Problem:** A 60 W lamp runs on a 230 V supply. Find the current.
+
+1. I = P ÷ V = 60 ÷ 230.
+2. I = 0.26 A (to 2 s.f.).
+
+**Answer:** 0.26 A
+
+## Electrical energy
+
+> **energy = current × p.d. × time**, or **E = I × V × t**
+
+Time must be in **seconds** for the answer in joules.
+
+**Problem:** A 12 V lamp draws 0.50 A for 1 minute. How much energy does it transfer?
+
+1. t = 1 minute = 60 s.
+2. E = I × V × t = 0.50 × 12 × 60.
+3. E = 360 J.
+
+**Answer:** 360 J
+
+## The kilowatt-hour and paying for electricity
+
+A joule is a tiny amount of energy. Electricity companies use a bigger unit: the **kilowatt-hour (kWh)**.
+
+> **1 kWh** is the energy transferred by a **1 kW** appliance in **1 hour**.
+
+> **energy (kWh) = power (kW) × time (h)**
+
+> **cost = number of kWh × cost of 1 kWh**
+
+**Problem:** A 2.0 kW heater is used for 3 hours. Electricity costs 20 cents per kWh. Find the cost.
+
+1. Energy = 2.0 kW × 3 h = 6.0 kWh.
+2. Cost = 6.0 × 20 = 120 cents.
+
+**Answer:** 120 cents ($1.20)
+
+**Problem:** A 100 W TV is on for 5 hours a day for 30 days. How many kWh does it use?
+
+1. Change watts to kilowatts: 100 W = 0.1 kW.
+2. Total time = 5 × 30 = 150 hours.
+3. Energy = 0.1 × 150 = 15 kWh.
+
+**Answer:** 15 kWh
+
+> 1 kWh = 1000 W × 3600 s = 3 600 000 J. That is why we do not pay for electricity in joules.
+
+## Common mistakes
+
+- Using watts and minutes in kWh calculations. Use **kW** and **hours**.
+- Using minutes in E = IVt. Use **seconds**.
+- Thinking the kWh is a unit of power. It is a unit of **energy**.
+
+## Exam tips
+
+- Write the unit next to every number. It stops you mixing W with kW, and s with h.
+- For cost questions, find the kWh first, then multiply by the price.`,
+  "4.3.1": `## What you need to know
+
+- How to draw and read **circuit diagrams**, using the standard **symbols**.
+- What each component **does** in a circuit.
+- Extended and O Level: the symbols and action of **diodes** and **light-emitting diodes (LEDs)**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Circuit diagram | A drawing of a circuit using standard symbols and straight lines for wires |
+| Component | A part of a circuit, such as a lamp, resistor or switch |
+| Thermistor (NTC) | A resistor whose resistance goes **down** when it gets **hotter** |
+| LDR (light-dependent resistor) | A resistor whose resistance goes **down** when **more light** falls on it |
+| Relay | A switch worked by an electromagnet, so a small current can switch a big one |
+
+## Circuit symbols
+
+![A chart of circuit symbols: cell, battery, d.c. power supply, a.c. power supply, generator, switch, lamp, fixed resistor, variable resistor, heater, NTC thermistor, light-dependent resistor, ammeter, voltmeter, motor, bell, fuse, magnetising coil, relay, transformer, diode and light-emitting diode](/images/physics/4-3-1-symbols.svg)
+
+## What each component does
+
+| Component | What it does |
+|---|---|
+| Cell | A source of e.m.f. One long thin line (positive) and one short thick line (negative) |
+| Battery | Two or more cells joined together, giving a bigger e.m.f. |
+| Power supply | Gives a steady d.c. (or a.c.) e.m.f. from the mains |
+| Generator | Produces an e.m.f. when it is turned |
+| Switch | Opens (breaks) or closes (completes) the circuit |
+| Lamp | Gives out light when current flows |
+| Fixed resistor | Has a fixed resistance. Used to limit the current |
+| Variable resistor | Resistance can be changed, to change the current (for example a dimmer switch) |
+| Potential divider | Two resistors (or one variable resistor) that share the p.d., to give a chosen output p.d. (see topic 4.3.3) |
+| Heater | Transfers energy to the surroundings by heating |
+| NTC thermistor | Resistance **decreases** as **temperature increases**. Used in fire alarms and thermostats |
+| Light-dependent resistor (LDR) | Resistance **decreases** as **light gets brighter**. Used in automatic street lights |
+| Ammeter | Measures current. Connected in series |
+| Voltmeter | Measures p.d. Connected in parallel |
+| Motor | Turns electrical energy into kinetic energy |
+| Bell | Rings when current flows |
+| Fuse | A thin wire that melts if the current is too big, breaking the circuit |
+| Magnetising coil | A coil that becomes an electromagnet when current flows |
+| Relay | Uses a small current in a coil to switch on a separate circuit with a bigger current |
+| Transformer | Changes the size of an alternating voltage (see topic 4.5.6) |
+
+> In circuit diagrams, draw wires as **straight lines** with square corners, and join them with a **dot** where wires connect.
+
+### Real-life example: thermistors and LDRs
+
+| Condition | Thermistor resistance | LDR resistance |
+|---|---|---|
+| Cold | High | |
+| Hot | **Low** | |
+| Dark | | High |
+| Bright light | | **Low** |
+
+A memory aid: for both, more energy in (more heat or more light) means **less resistance**.
+
+## Extended and O Level: diodes and LEDs
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+| Component | What it does |
+|---|---|
+| **Diode** | Lets current flow in **one direction only**: the direction of the triangle's arrow. In the other direction its resistance is very high |
+| **Light-emitting diode (LED)** | A diode that **gives out light** when current flows through it the right way |
+
+1. A diode is used to protect circuits if a battery is put in the wrong way round, and to change a.c. into d.c. (rectification).
+2. LEDs are used in indicator lights, displays, torches and modern room lighting, because they waste very little energy.
+
+> O Level also includes the **oscilloscope** as a circuit component (see topic 4.6).
+
+## Common mistakes
+
+- Drawing the cell the wrong way: the **long** line is **positive**.
+- Saying a thermistor's resistance goes up when hot. For an NTC thermistor it goes **down**.
+- Leaving gaps in wires or drawing curved wires.
+- Drawing the diode symbol facing the wrong way: current flows in the direction the triangle points.
+
+## Exam tips
+
+- Practise drawing every symbol from memory. One wrong symbol can lose the mark for the whole diagram.
+- Use a ruler for wires, and put a dot at every junction.`,
+  "4.3.2": `## What you need to know
+
+- That the **current is the same** at every point in a **series** circuit.
+- How to build and use **series** and **parallel** circuits.
+- How to add up the **e.m.f.** of cells in series and the **resistance** of resistors in series.
+- That in **parallel**, the current from the source is **bigger** than the current in each branch.
+- That two resistors in parallel have a combined resistance **less than either one** alone.
+- The **advantages** of connecting lamps in **parallel** in a lighting circuit.
+- Extended and O Level: the rules for **current at junctions** and **p.d.** in series and parallel, and how to **calculate** the combined resistance of two resistors in parallel.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Series circuit | Components joined one after another in a single loop |
+| Parallel circuit | Components on separate branches, each connected across the same two points |
+| Branch | One path in a parallel circuit |
+| Junction | A point where wires join and the current splits or comes together |
+| Combined resistance | The single resistance that would have the same effect as several resistors together |
+
+## Series and parallel circuits
+
+![Two circuits. Series: a battery and two lamps in one loop, with ammeters before and after the lamps all reading 0.2 A. Parallel: a battery with two lamps on separate branches, branch ammeters reading 0.3 A and 0.2 A and the main ammeter reading 0.5 A](/images/physics/4-3-2-circuits.svg)
+
+| | Series | Parallel |
+|---|---|---|
+| Current | **Same** everywhere in the loop | **Splits** at junctions; the source current is bigger than each branch current |
+| If one lamp breaks | **All** the lamps go out (the loop is broken) | The **others stay on** (their branches are still complete) |
+| Adding more lamps | Each lamp gets **dimmer** | Each lamp stays **as bright** |
+
+## Cells in series
+
+The total e.m.f. of cells in series is the **sum** of their e.m.f.s (when they all face the same way).
+
+**Example:** four 1.5 V cells in series give 4 × 1.5 = **6.0 V**.
+
+## Resistors in series
+
+> **R = R₁ + R₂ + ...**
+
+**Problem:** A 6.0 Ω and a 4.0 Ω resistor are connected in series to a 6.0 V battery. Find the total resistance and the current.
+
+1. R = 6.0 + 4.0 = 10 Ω.
+2. I = V ÷ R = 6.0 ÷ 10 = 0.60 A.
+
+**Answer:** 10 Ω and 0.60 A (the same current through both resistors)
+
+## Resistors in parallel
+
+Two resistors in parallel have a combined resistance that is **less than either resistor on its own**. There are now two paths for the current, so it is easier for it to flow.
+
+## Lamps in parallel at home
+
+House lighting circuits connect lamps in **parallel** because:
+
+1. Each lamp gets the **full mains p.d.**, so it lights at full brightness.
+2. Each lamp can be **switched on and off on its own**.
+3. If one lamp **breaks**, the others **stay on**.
+
+## Extended and O Level: the rules and calculations
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### The rules
+
+| Rule | In words |
+|---|---|
+| Current at a junction | The current **into** a junction = the current **out** of it. Charge is not lost |
+| p.d. in series | The p.d.s across the components **add up** to the total p.d. of the source |
+| p.d. in parallel | The p.d. across each branch is the **same** as the p.d. across the whole parallel arrangement |
+
+**Problem:** In the series circuit above (6.0 Ω and 4.0 Ω, 0.60 A), find the p.d. across each resistor.
+
+1. V₁ = I × R₁ = 0.60 × 6.0 = 3.6 V.
+2. V₂ = I × R₂ = 0.60 × 4.0 = 2.4 V.
+3. Check: 3.6 + 2.4 = 6.0 V, the battery p.d.
+
+**Answer:** 3.6 V and 2.4 V
+
+### Combined resistance of two resistors in parallel
+
+> **1 ÷ R = 1 ÷ R₁ + 1 ÷ R₂**, which for two resistors gives **R = (R₁ × R₂) ÷ (R₁ + R₂)**
+
+**Problem:** A 6.0 Ω and a 3.0 Ω resistor are in parallel across a 6.0 V battery. Find the combined resistance, the current in each branch and the total current.
+
+1. R = (6.0 × 3.0) ÷ (6.0 + 3.0) = 18 ÷ 9.0 = 2.0 Ω.
+2. Each branch has the full 6.0 V across it.
+3. Current in the 6.0 Ω branch = 6.0 ÷ 6.0 = 1.0 A.
+4. Current in the 3.0 Ω branch = 6.0 ÷ 3.0 = 2.0 A.
+5. Total current = 1.0 + 2.0 = 3.0 A. Check: 6.0 V ÷ 2.0 Ω = 3.0 A.
+
+**Answer:** 2.0 Ω; 1.0 A and 2.0 A; 3.0 A in total
+
+> The combined resistance (2.0 Ω) is smaller than the smaller resistor (3.0 Ω). Use this as a quick check.
+
+## Common mistakes
+
+- Saying current is used up in a series circuit. It is the **same** all the way round.
+- Adding parallel resistances like series ones. In parallel, the total is **smaller** than either.
+- Forgetting that each parallel branch has the **full** source p.d.
+
+## Exam tips
+
+- Label every ammeter and voltmeter reading on the diagram as you work them out.
+- Check your answer: series currents are all equal; parallel branch currents add up to the main current.`,
+  "4.3.3": `## What you need to know
+
+- That for a **constant current**, the p.d. across a component **increases** as its **resistance increases**.
+- Extended and O Level: how a **potential divider** works, how to use **R₁ ÷ R₂ = V₁ ÷ V₂**, and how **thermistors** and **LDRs** are used as **sensors** in potential divider circuits.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Potential divider | Two resistors in series that share (divide) the p.d. of the supply |
+| Output p.d. | The p.d. taken from across one of the resistors |
+| Sensor | A component that responds to a change in its surroundings, such as temperature or light |
+
+## Bigger resistance, bigger p.d.
+
+When the **same current** flows through two components in series, the one with the **bigger resistance** has the **bigger p.d.** across it.
+
+This follows from V = I × R: with I the same, a bigger R gives a bigger V.
+
+**Example:** in a series circuit with a current of 0.5 A, a 2 Ω resistor has 0.5 × 2 = 1 V across it, and an 8 Ω resistor has 0.5 × 8 = 4 V across it.
+
+## Extended and O Level: potential dividers and sensors
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### How a potential divider works
+
+![A potential divider: a 9.0 V supply across a 2 kilo-ohm resistor and a 1 kilo-ohm resistor in series. A voltmeter across the 1 kilo-ohm resistor reads 3.0 V and the other resistor has 6.0 V](/images/physics/4-3-3-divider.svg)
+
+Two resistors in series **share** the supply p.d. in the **same ratio** as their resistances.
+
+> **R₁ ÷ R₂ = V₁ ÷ V₂**
+
+**Problem:** A 9.0 V supply is connected across a 2.0 kΩ resistor and a 1.0 kΩ resistor in series. Find the p.d. across each.
+
+1. The resistance ratio is 2.0 : 1.0, so the p.d.s are in the ratio 2 : 1.
+2. There are 3 equal parts in total, so each part is 9.0 ÷ 3 = 3.0 V.
+3. V across 2.0 kΩ = 2 × 3.0 = 6.0 V.
+4. V across 1.0 kΩ = 1 × 3.0 = 3.0 V.
+
+**Answer:** 6.0 V and 3.0 V (check: 6.0 + 3.0 = 9.0 V)
+
+### A variable potential divider
+
+If one of the resistors is **variable** (or a single resistor has a sliding contact), you can change the output p.d. smoothly from 0 V up to the full supply p.d. This is how a volume control works.
+
+### Sensors in potential dividers
+
+Replace one resistor with a **thermistor** or an **LDR**. Its resistance changes with the surroundings, so the output p.d. changes too.
+
+![Two sensor circuits. A thermistor in series with a fixed resistor, with the output taken across the fixed resistor: as it gets hotter, the output p.d. rises. An LDR in series with a fixed resistor, with the output taken across the LDR: as it gets darker, the output p.d. rises](/images/physics/4-3-3-sensors.svg)
+
+| Sensor circuit | What happens | Use |
+|---|---|---|
+| Thermistor with a fixed resistor; output across the **fixed resistor** | Hotter: thermistor resistance **falls**, so it takes a **smaller** share of the p.d. The fixed resistor's p.d. **rises** | Fire alarm: switches on when hot |
+| LDR with a fixed resistor; output across the **LDR** | Darker: LDR resistance **rises**, so it takes a **bigger** share. The output p.d. **rises** | Street light: switches on when dark |
+
+**Real-life example:** an automatic street light. In daylight the LDR's resistance is low, so the output p.d. is low and the light stays off. At dusk the LDR's resistance rises, the output p.d. rises, and a relay switches the lamp on.
+
+## Common mistakes
+
+- Saying the bigger resistor gets the smaller p.d. In series, the **bigger** resistance gets the **bigger** share.
+- Forgetting that the two p.d.s must add up to the supply p.d.
+- Mixing up which component the output is taken across. Always check the diagram.
+
+## Exam tips
+
+- Use the ratio method: add the resistances, find what fraction each one is, and give it that fraction of the supply p.d.
+- For sensor questions, go step by step: condition changes, resistance changes, share of p.d. changes, output changes.`,
+  "4.4": `## What you need to know
+
+- The dangers of **damaged insulation**, **overheating cables**, **damp conditions** and **overloading** plugs, extension leads and sockets.
+- The **live**, **neutral** and **earth** wires in a mains circuit, and why switches and fuses go in the **live** wire.
+- How **fuses** and **trip switches** (circuit breakers) work, and how to choose the right **fuse rating**.
+- Why metal appliances must be **earthed**, or be **double insulated**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Live wire | Carries the alternating p.d. from the supply. Dangerous to touch |
+| Neutral wire | Completes the circuit back to the supply. Close to 0 V |
+| Earth wire | A safety wire connected to the ground. It normally carries no current |
+| Fuse | A thin wire that melts and breaks the circuit if the current is too big |
+| Trip switch (circuit breaker) | A switch that opens automatically if the current is too big. It can be reset |
+| Double insulated | An appliance with a plastic case and no exposed metal, so it needs no earth wire |
+| Overloading | Taking too much current from one socket, for example by plugging in many appliances with an adaptor |
+
+## Hazards
+
+| Hazard | Why it is dangerous |
+|---|---|
+| **Damaged insulation** | Bare live wires can be touched, giving an electric shock, or can touch each other, causing a fire |
+| **Overheating cables** | Too much current makes cables hot. The insulation can melt and catch fire |
+| **Damp conditions** | Water conducts electricity. Wet hands or wet appliances can give a shock. That is why there are no ordinary sockets in bathrooms |
+| **Overloading** plugs, extension leads and sockets | Too many appliances on one socket draw too much current, so the cables overheat and may start a fire |
+
+## Live, neutral and earth
+
+![The inside of a three-pin plug: the brown live wire goes to the fuse and the right-hand pin, the blue neutral wire to the left-hand pin, the green and yellow earth wire to the top pin, and a cable grip holds the cable](/images/physics/4-4-plug.svg)
+
+| Wire | Colour (in many countries) | Job |
+|---|---|---|
+| **Live** | Brown | Carries the alternating p.d. from the supply |
+| **Neutral** | Blue | Completes the circuit |
+| **Earth** | Green and yellow stripes | Safety wire, connected to the metal case |
+
+### Why switches and fuses go in the live wire
+
+1. When a switch is **off**, or a fuse has **blown**, the appliance must be cut off from the **live** wire.
+2. If the switch were in the neutral wire, switching off would stop the current, but the appliance would **still be connected to the live wire**. Touching a fault inside it could still give a shock.
+3. So switches, fuses and circuit breakers always go in the **live** wire.
+
+## Fuses and trip switches
+
+1. A **fuse** contains a thin wire. If the current gets bigger than the fuse rating, the wire **heats up and melts**, breaking the circuit.
+2. A **trip switch** (circuit breaker) detects a current that is too big and **switches off** automatically. It can be **reset** with a switch, instead of being replaced.
+
+### Choosing a fuse
+
+Common fuse ratings are **3 A, 5 A and 13 A**. Choose the fuse with a rating **just above** the normal current of the appliance.
+
+**Problem:** A hair dryer is rated 1380 W on a 230 V supply. Which fuse should it have: 3 A, 5 A or 13 A?
+
+1. Normal current I = P ÷ V = 1380 ÷ 230 = 6.0 A.
+2. A 3 A or 5 A fuse would melt during normal use.
+3. The next one up is 13 A.
+
+**Answer:** 13 A
+
+**Problem:** A 60 W lamp runs on 230 V. Which fuse?
+
+1. I = 60 ÷ 230 = 0.26 A.
+2. The smallest fuse above this is 3 A.
+
+**Answer:** 3 A
+
+> Using a fuse with too **high** a rating is dangerous: the cable could overheat before the fuse melts.
+
+## Earthing and double insulation
+
+![An appliance with a metal case. A fault makes the live wire touch the case. Current flows through the earth wire to the ground, which is a very low resistance path, so a large current blows the fuse](/images/physics/4-4-earthing.svg)
+
+### Earthing
+
+1. The metal case of an appliance (like a kettle or washing machine) is connected to the **earth wire**.
+2. If a fault makes the **live wire touch the case**, a large current flows straight through the earth wire to the ground, because it has a very **low resistance**.
+3. This large current **blows the fuse** (or trips the circuit breaker), cutting off the live supply.
+4. The case is never left live, so nobody gets a shock.
+
+### Double insulation
+
+Some appliances (like hair dryers and phone chargers) have a **plastic case** and no metal parts that can be touched. They are **double insulated** and need no earth wire. They show this symbol: a square inside a square.
+
+> A **fuse** is still needed for a double-insulated appliance. Even without an earth wire, the fuse protects the **circuit and the cables** from too much current.
+
+## Common mistakes
+
+- Saying a fuse protects people from shocks. A fuse protects the **wiring** from overheating; earthing plus the fuse protects people.
+- Choosing a fuse much bigger than needed "to be safe". The right fuse is **just above** the normal current.
+- Putting the switch in the neutral wire.
+
+## Exam tips
+
+- To explain earthing, use the full chain: **fault, live touches case, large current to earth, fuse melts, live cut off**.
+- Show your working when choosing a fuse: work out the current with I = P ÷ V first.`,
+  "4.5.1": `## What you need to know
+
+- That an **e.m.f. is induced** in a conductor when it **moves across a magnetic field**, or when a **changing magnetic field** links with it.
+- An **experiment** to show electromagnetic induction.
+- The **factors** that affect the size of the induced e.m.f.
+- Extended and O Level: that the induced e.m.f. (and current) **opposes the change** that causes it (**Lenz's law**).
+- Extended only: the **relative directions** of force, field and induced current.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Electromagnetic induction | Making an e.m.f. in a conductor by moving it through a magnetic field, or by changing the field near it |
+| Induced e.m.f. | The e.m.f. produced by electromagnetic induction |
+| Induced current | The current that flows if the conductor is part of a complete circuit |
+| Galvanometer | A very sensitive meter that shows small currents in either direction (centre-zero) |
+| Cutting field lines | Moving a wire across a magnetic field, so it crosses the field lines |
+
+## Electromagnetic induction
+
+A motor uses electricity to make movement. **Electromagnetic induction** does the opposite: it uses **movement** and **magnetism** to make **electricity**.
+
+An e.m.f. is **induced** in a conductor when:
+
+1. The conductor **moves across** a magnetic field (it **cuts** the field lines), or
+2. The magnetic field **linking** the conductor **changes** (for example, a magnet moves in or out of a coil).
+
+If the conductor is part of a complete circuit, the induced e.m.f. makes a **current** flow.
+
+> No movement and no change means **no** induced e.m.f. A magnet sitting still inside a coil induces nothing.
+
+## Experiment: a magnet and a coil
+
+![A bar magnet being pushed into a coil of wire connected to a centre-zero galvanometer. The needle flicks one way as the magnet goes in, back to zero while the magnet is still, and the other way as it is pulled out](/images/physics/4-5-1-magnet-coil.svg)
+
+1. Connect a coil of wire to a sensitive **centre-zero galvanometer**.
+2. Push a bar magnet **into** the coil. The needle **flicks one way**.
+3. Hold the magnet **still** inside the coil. The needle reads **zero**.
+4. Pull the magnet **out**. The needle flicks the **other way**.
+5. Push the S pole in instead of the N pole. The directions **reverse**.
+
+### Experiment: a wire between two magnets
+
+Move a straight wire **up and down** between the poles of a U-shaped magnet, with the wire connected to a galvanometer. The needle moves while the wire moves, and changes direction when the wire changes direction. Moving the wire **along** the field lines (from pole to pole) gives no reading, because it does not cut them.
+
+## What makes the induced e.m.f. bigger
+
+| Change | Effect |
+|---|---|
+| Move the magnet (or the wire) **faster** | Bigger e.m.f.: the field lines are cut more quickly |
+| Use a **stronger** magnet | Bigger e.m.f. |
+| Use a coil with **more turns** | Bigger e.m.f.: each turn adds its own e.m.f. |
+
+**Real-life examples:** generators in power stations, bicycle dynamos, induction hobs, the microphone in your phone.
+
+## Extended and O Level: Lenz's law
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+**Lenz's law:** the direction of an induced e.m.f. (and current) is always such that it **opposes the change** that produces it.
+
+1. Push the **N pole** of a magnet **into** a coil. The induced current makes the near end of the coil an **N pole**, which **repels** the magnet, opposing it going in.
+2. Pull the N pole **out**. The induced current reverses, making the near end an **S pole**, which **attracts** the magnet, opposing it coming out.
+3. Either way, you have to **do work** pushing or pulling against this force. That work is where the electrical energy comes from: energy is conserved.
+
+**Demonstrating it:** connect the coil to a galvanometer and use a compass to find which end of the coil becomes N while the magnet moves in. It always matches the pole being pushed in.
+
+## Extended only: the directions of force, field and induced current
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+When a wire moves across a magnetic field, the **motion**, the **field** and the **induced current** are all at **right angles** to each other. You can find the direction of the induced current with the **right-hand rule** (Fleming's right-hand rule):
+
+| Finger (right hand) | Points along |
+|---|---|
+| **Thumb** | The **motion** of the wire (the force moving it) |
+| **First finger** | The **field** (from N to S) |
+| **Second finger** | The induced **current** (conventional) |
+
+> The right hand is for **generators** (induced current). The left hand is for **motors** (topic 4.5.4).
+
+## Common mistakes
+
+- Saying a still magnet in a coil induces a current. It only does while it is **moving** (or the field is **changing**).
+- Saying more turns make the e.m.f. smaller. More turns make it **bigger**.
+- Saying the induced current helps the magnet move. It always **opposes** the change.
+
+## Exam tips
+
+- List the three factors clearly: **speed** of movement, **strength** of the field, **number of turns**.
+- For Lenz's law questions, name the pole made at the end of the coil and say whether it **repels** or **attracts** the magnet.`,
+  "4.5.2": `## What you need to know
+
+- How a simple **a.c. generator** works, with a **rotating coil** (and **slip rings** and **brushes**) or a **rotating magnet**.
+- How to sketch and read the **e.m.f.-time graph** of a generator, and link the **position of the coil** to the peaks, troughs and zeros.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| a.c. generator (alternator) | A machine that turns kinetic energy into electrical energy, making alternating current |
+| Coil | Many turns of wire wound together |
+| Slip rings | Two metal rings fixed to the coil that turn with it, so the coil stays connected to the outside circuit |
+| Brushes | Carbon blocks that press against the slip rings and carry the current to the outside circuit |
+
+## The rotating-coil generator
+
+> **Extended and O Level only.** This whole topic is for IGCSE Extended and O Level. IGCSE Core students do not need it.
+
+![A simple a.c. generator: a rectangular coil turning between the north and south poles of a magnet. Each end of the coil is fixed to its own slip ring, and two carbon brushes press on the rings and connect to a lamp](/images/physics/4-5-2-generator.svg)
+
+1. A **coil** of wire is turned between the poles of a **magnet**.
+2. As it turns, its sides **cut through the magnetic field lines**, so an **e.m.f. is induced** (topic 4.5.1).
+3. Each side of the coil moves **up** through the field, then **down**. So the e.m.f. keeps **changing direction**: it is **alternating**.
+4. Each end of the coil is joined to its own **slip ring**. The rings turn with the coil.
+5. **Brushes** press against the slip rings, so the current can flow to the outside circuit without the wires getting twisted.
+
+### The rotating-magnet generator
+
+Instead of turning the coil, you can turn a **magnet inside a fixed coil**. The changing field induces an alternating e.m.f. in the coil. No slip rings are needed, because the coil does not move. A **bicycle dynamo** works this way: the wheel turns a small magnet inside a coil.
+
+## The e.m.f.-time graph
+
+![The e.m.f. of a generator against time: a wave going up to a peak, down through zero to a trough, and back. Small pictures of the coil show it horizontal (cutting the field fastest) at the peaks and troughs, and vertical (moving along the field) at the zeros](/images/physics/4-5-2-emf-graph.svg)
+
+| Position of the coil | What the sides are doing | e.m.f. |
+|---|---|---|
+| Coil **horizontal** (parallel to the field) | Moving straight **across** the field lines, cutting them **fastest** | **Maximum** (a peak or a trough) |
+| Coil **vertical** (at 90° to the field) | Moving **along** the field lines, not cutting them | **Zero** |
+
+1. One full turn of the coil gives **one complete wave**: up to a peak, down through zero to a trough, and back to zero.
+2. The e.m.f. is **positive** for half a turn and **negative** for the other half, because each side of the coil moves up, then down.
+
+### What changes the graph
+
+| Change | Effect on the graph |
+|---|---|
+| Turn the coil **faster** | The peaks get **higher** (bigger e.m.f.) and the waves get **closer together** (higher frequency) |
+| Stronger magnet or more turns | The peaks get **higher**; the frequency stays the same |
+
+**Real-life example:** power station generators turn **50 times a second** in Pakistan (50 Hz) and **60 times a second** in Saudi Arabia (60 Hz). That sets the frequency of the mains supply.
+
+## Common mistakes
+
+- Saying the e.m.f. is biggest when the coil is vertical. It is **zero** then: the sides move along the field lines.
+- Confusing slip rings (a.c. generator) with a split-ring commutator (d.c. motor, topic 4.5.5).
+- Saying the brushes turn with the coil. The brushes stay **still**; the slip rings turn.
+
+## Exam tips
+
+- On an e.m.f.-time graph, mark one peak with "coil horizontal" and one zero with "coil vertical".
+- For "how do you get a bigger e.m.f.", give: **turn faster**, **stronger magnet**, **more turns**.`,
+  "4.5.3": `## What you need to know
+
+- The **pattern** and **direction** of the magnetic field round a **straight wire** and a **solenoid** carrying a current.
+- An **experiment** to find these field patterns.
+- How the magnetic effect of a current is used in **relays** and **loudspeakers**.
+- Extended and O Level: how the **strength** of the field varies, and how changing the **size** and **direction** of the current changes the field.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Solenoid | A long coil of wire |
+| Electromagnet | A solenoid, usually with a soft iron core, that is magnetic only while a current flows |
+| Relay | A switch worked by an electromagnet |
+| Right-hand grip rule | A way to find the direction of the field round a current |
+
+## The field round a straight wire
+
+![The magnetic field round a straight wire, seen from above with the current coming up out of the page: circles centred on the wire, getting further apart further away, with arrows going anticlockwise](/images/physics/4-5-3-wire.svg)
+
+1. The field lines are **circles** centred on the wire.
+2. The **direction** comes from the **right-hand grip rule**: grip the wire with your right hand, with your **thumb** pointing along the **current**. Your **fingers curl** the way the field goes.
+
+### Experiment: plotting the field round a wire
+
+1. Pass a thick vertical wire through a hole in a horizontal card.
+2. Turn on a large current.
+3. Sprinkle **iron filings** on the card and tap it: they form **circles** round the wire.
+4. Put **plotting compasses** on the card. They point **round** the circles, showing the direction.
+5. Reverse the current: the compasses all **turn round**.
+
+## The field of a solenoid
+
+![The magnetic field of a solenoid: field lines run straight and close together through the inside of the coil, and loop round outside from one end to the other, like the field of a bar magnet. The end where the field lines come out is the north pole](/images/physics/4-5-3-solenoid.svg)
+
+1. Outside, the field looks like the field of a **bar magnet**.
+2. **Inside**, the field lines are **straight**, **parallel** and **close together**: the field is strong and the same all through.
+3. The end the field lines come **out of** is the **north pole**.
+4. To find which end is N, use the **right-hand grip rule** on the coil: **fingers** curl the way the **current** goes round, and the **thumb** points to the **N pole**.
+
+The experiment is the same as for the wire: use iron filings and plotting compasses on a card through which the solenoid passes.
+
+## Uses: relays and loudspeakers
+
+### The relay
+
+![A relay: a small current in the coil makes the soft iron core magnetic. It attracts a pivoted iron armature, which pushes two contacts together and switches on a second circuit with a large current](/images/physics/4-5-3-relay.svg)
+
+1. A **small current** flows through the coil, which becomes an **electromagnet**.
+2. It attracts a pivoted soft iron **armature**.
+3. The armature pushes two **contacts** together, closing a **second circuit**.
+4. A small, safe current can switch on a **large current**: for example, starting a car's motor, or a street light switched by an LDR circuit.
+
+### The loudspeaker
+
+1. An **alternating current** flows through a coil attached to a paper or plastic **cone**.
+2. The coil sits in the field of a **permanent magnet**.
+3. As the current changes direction, the coil is pushed **in and out**, and the cone vibrates.
+4. The vibrating cone makes **sound waves** with the same frequency as the current.
+
+## Extended and O Level: field strength and changing the current
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### Where the field is strongest
+
+| Arrangement | Strongest | Weaker |
+|---|---|---|
+| Straight wire | **Close to the wire** (circles close together) | Further from the wire (circles spread out) |
+| Solenoid | **Inside** the coil (uniform) | Outside, further from the ends |
+
+### Changing the current
+
+| Change | Effect on the field |
+|---|---|
+| **Bigger** current | **Stronger** field (field lines closer together) |
+| **Reverse** the current | Field **reverses direction**: a solenoid's N and S poles swap |
+
+A solenoid's field is also made stronger by **more turns** per metre and by adding a **soft iron core**.
+
+## Common mistakes
+
+- Drawing the field round a wire as straight lines. It is **circles**.
+- Using the left hand for the grip rule. Use the **right** hand.
+- Saying the field inside a solenoid is weak. It is **strongest** and most uniform inside.
+
+## Exam tips
+
+- When drawing circles round a wire, space them **further apart** as you move outwards, and add arrows.
+- For a relay, describe the chain: **small current, electromagnet, armature attracted, contacts close, large current**.`,
+  "4.5.4": `## What you need to know
+
+- An **experiment** to show that a **force** acts on a current-carrying conductor in a magnetic field, and what happens when you **reverse** the current or the field.
+- Extended and O Level: the **relative directions** of force, field and current (**Fleming's left-hand rule**).
+- Extended only: the force on **beams of charged particles** in a magnetic field.
+- O Level only: the field between two **parallel wires** and the **forces** between them.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Current-carrying conductor | A wire with a current flowing through it |
+| Motor effect | The force on a current-carrying wire in a magnetic field |
+| Fleming's left-hand rule | A way to find the direction of the force |
+| Beam of charged particles | A stream of moving electrons or other charged particles |
+
+## The motor effect
+
+A wire carrying a current has its own magnetic field (topic 4.5.3). Put it in **another** magnetic field and the two fields interact: the wire feels a **force**. This is the **motor effect**.
+
+### Experiment: the catapult
+
+![A wire between the poles of a magnet, seen end on, with the north pole above and the south pole below so the field points down. The current flows into the page, and the force on the wire points to the left, at right angles to both the field and the current. Reversing the current makes the force point to the right](/images/physics/4-5-4-catapult.svg)
+
+1. Hang a short piece of bare wire (or lay a copper rod on two metal rails) between the poles of a U-shaped magnet.
+2. Connect it to a low-voltage power supply and switch on.
+3. The wire **jumps** sideways: a force acts on it, at **right angles** to both the field and the current.
+
+| Change | Effect on the force |
+|---|---|
+| **Reverse the current** | Force **reverses**: the wire jumps the other way |
+| **Reverse the field** (turn the magnet round) | Force **reverses** |
+| Reverse **both** | Force is in the **original** direction |
+| Bigger current or stronger magnet | **Bigger** force |
+
+> There is **no** force if the wire is **parallel** to the field lines. The force is biggest when the wire is at **90°** to the field.
+
+## Extended and O Level: Fleming's left-hand rule
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+The force, the field and the current are all at **right angles** to each other. Use your **left hand**:
+
+![Fleming's left-hand rule: the thumb, first finger and second finger of the left hand held at right angles. The thumb shows the force (motion), the first finger shows the field, and the second finger shows the current](/images/physics/4-5-4-lhr.svg)
+
+| Finger (left hand) | Points along |
+|---|---|
+| **Thu**mb | **Thrust** (the force, the motion) |
+| **F**irst finger | **F**ield (from N to S) |
+| Se**c**ond finger | **C**urrent (conventional, + to −) |
+
+**Problem:** A wire runs from left to right across a field that points into the page. Which way is the force?
+
+1. First finger into the page (field).
+2. Second finger to the right (current).
+3. Your thumb now points **up** the page.
+
+**Answer:** up the page
+
+## Extended only: beams of charged particles
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+A beam of moving charged particles is a current, so it also feels a force in a magnetic field. The beam **curves**.
+
+1. For a beam of **positive** particles, use the left-hand rule with the second finger along the beam's direction.
+2. For a beam of **electrons** (negative), the conventional current is in the **opposite** direction to their motion. Point your second finger **against** the way the electrons travel.
+3. The force is always at right angles to the motion, so the beam bends into a **curve**.
+
+## O Level only: forces between parallel wires
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+Two long **parallel wires** carrying currents each sit in the other's magnetic field, so each feels a force.
+
+| Currents | Force between the wires |
+|---|---|
+| In the **same** direction | **Attract** |
+| In **opposite** directions | **Repel** |
+
+1. Between two wires with currents in the **same** direction, their fields point in **opposite** directions and partly cancel. The field is **weaker** between the wires than outside, so the wires are pushed **together**.
+2. With currents in **opposite** directions, the fields between the wires point the **same** way and add up. The field is **stronger** between them, so the wires are pushed **apart**.
+
+## Common mistakes
+
+- Using the right hand for the motor effect. Motors use the **left** hand.
+- Forgetting that the electron flow is **opposite** to conventional current.
+- Saying reversing both the current and the field reverses the force. Reversing both gives the **same** direction as before.
+
+## Exam tips
+
+- When using Fleming's left-hand rule, say which finger is which before giving the answer.
+- In the catapult experiment, say what you see (the wire moves) and what each change does to the direction.`,
+  "4.5.5": `## What you need to know
+
+- That a current-carrying **coil** in a magnetic field may feel a **turning effect**.
+- That the turning effect **increases** with **more turns** on the coil, a **bigger current** and a **stronger magnetic field**.
+- Extended and O Level: how an **electric motor** works, including the **split-ring commutator** and the **brushes**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| d.c. motor | A machine that uses direct current to make something turn |
+| Turning effect | The moment (topic 1.5.2) that makes the coil rotate |
+| Split-ring commutator | A ring split into two halves, fixed to the coil, which reverses the current every half turn |
+| Brushes | Carbon blocks that press on the commutator and carry current into the coil |
+
+## The turning effect on a coil
+
+Put a rectangular coil carrying a current in a magnetic field:
+
+1. The two long **sides** of the coil carry current in **opposite directions**.
+2. So the motor effect (topic 4.5.4) pushes one side **up** and the other side **down**.
+3. These two forces make a **turning effect**, and the coil **rotates**.
+
+| Change | Effect on the turning effect |
+|---|---|
+| **More turns** on the coil | **Bigger**: each turn adds its own force |
+| **Bigger current** | **Bigger** |
+| **Stronger** magnetic field | **Bigger** |
+| Reverse the current or the field | Coil turns the **other way** |
+
+**Real-life examples:** electric fans, washing machines, hair dryers, toy cars, electric vehicles, the motor that spins a hard disc.
+
+## Extended and O Level: how a d.c. motor keeps turning
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+![A d.c. motor: a rectangular coil between the north and south poles of a magnet. The ends of the coil are fixed to the two halves of a split-ring commutator. Two carbon brushes press on the commutator and connect it to a d.c. supply. Arrows show the force up on one side of the coil and down on the other](/images/physics/4-5-5-motor.svg)
+
+1. Current flows in through one **brush**, into one half of the **commutator**, round the **coil**, and out through the other half and the other brush.
+2. The forces on the two sides of the coil (one up, one down) make it **turn**.
+3. When the coil reaches the **vertical** position, the gaps in the split ring pass the brushes. Each brush now touches the **other half** of the ring.
+4. This **reverses the current** in the coil every **half turn**.
+5. So the side that was being pushed **up** is now on the other side, and is pushed **down**. The forces keep turning the coil in the **same direction**.
+6. The coil's **momentum** carries it past the vertical position, where the forces have no turning effect.
+
+> Without the commutator, the coil would just rock back and forth and stop in the vertical position.
+
+**Ways to make a motor more powerful and smoother:** more turns, a bigger current, a stronger magnet, winding the coil on a **soft iron core**, and using **several coils** at different angles.
+
+## Common mistakes
+
+- Saying the commutator reverses the current every full turn. It is every **half** turn.
+- Confusing the split-ring commutator (d.c. motor) with slip rings (a.c. generator).
+- Saying the brushes rotate. The **commutator** rotates; the brushes stay still.
+
+## Exam tips
+
+- To explain the commutator, use the words: "reverses the current in the coil every half turn, so the coil keeps turning the same way".
+- List the three ways to increase the turning effect: **more turns, bigger current, stronger field**.`,
+  "4.5.6": `## What you need to know
+
+- What a simple **transformer** is: two coils on a **soft iron core**.
+- The terms **primary**, **secondary**, **step-up** and **step-down**.
+- How to use **Vp ÷ Vs = Np ÷ Ns**.
+- How transformers are used for **high-voltage transmission** of electricity, and the **advantages** of high voltages.
+- Extended and O Level: **how** a transformer works.
+- Extended only: **IpVp = IsVs** for a 100% efficient transformer, and using **P = I²R** to explain why high voltages reduce power losses.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Transformer | A device that changes the size of an **alternating** voltage |
+| Primary coil | The input coil, connected to the a.c. supply |
+| Secondary coil | The output coil |
+| Step-up transformer | Makes the voltage **bigger**: more turns on the secondary |
+| Step-down transformer | Makes the voltage **smaller**: fewer turns on the secondary |
+| National grid | The network of cables that carries electricity from power stations to homes |
+
+## The transformer
+
+![A transformer: a square soft iron core with a primary coil wound on the left side, connected to an a.c. input, and a secondary coil wound on the right side, connected to the output](/images/physics/4-5-6-transformer.svg)
+
+A transformer has:
+
+1. A **primary coil**, connected to the a.c. input.
+2. A **secondary coil**, which gives the output.
+3. A **soft iron core** linking the two coils. Soft iron is easily magnetised and demagnetised.
+
+| Type | Turns | Voltage |
+|---|---|---|
+| **Step-up** | Secondary has **more** turns than primary | Output voltage is **bigger** |
+| **Step-down** | Secondary has **fewer** turns than primary | Output voltage is **smaller** |
+
+## The transformer equation
+
+> **Vp ÷ Vs = Np ÷ Ns**
+
+| Symbol | Means |
+|---|---|
+| Vp, Vs | Voltage across the primary and the secondary |
+| Np, Ns | Number of turns on the primary and the secondary |
+
+**Problem:** A phone charger transformer has 2000 turns on the primary and 100 turns on the secondary. The mains input is 230 V. Find the output voltage.
+
+1. Vp ÷ Vs = Np ÷ Ns, so Vs = Vp × Ns ÷ Np.
+2. Vs = 230 × 100 ÷ 2000.
+3. Vs = 11.5 V.
+
+**Answer:** 11.5 V (a step-down transformer)
+
+**Problem:** A power station generator gives 25 000 V. A transformer steps this up to 400 000 V. If the primary has 500 turns, how many turns does the secondary need?
+
+1. Ns = Np × Vs ÷ Vp = 500 × 400 000 ÷ 25 000.
+2. Ns = 8000 turns.
+
+**Answer:** 8000 turns
+
+## High-voltage transmission
+
+![The national grid: a power station, a step-up transformer raising the voltage to 400 000 V for the long-distance cables on pylons, then a step-down transformer near the town lowering it to 230 V for homes](/images/physics/4-5-6-grid.svg)
+
+1. Power stations produce electricity at about 25 000 V.
+2. A **step-up** transformer raises it to a very **high voltage** (such as 400 000 V) for the long-distance cables.
+3. Near towns, **step-down** transformers lower it in stages to a **safe** voltage for homes (230 V in many countries).
+
+**Advantages of transmitting at high voltage:**
+
+1. For the same power, a high voltage means a **small current**.
+2. A small current wastes **less energy** heating the cables, so **less power is lost**.
+3. Thinner, **cheaper** cables can be used.
+
+## Extended and O Level: how a transformer works
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+1. An **alternating current** in the primary coil makes an **alternating magnetic field** in the soft iron core.
+2. The core carries this **changing** field through the secondary coil.
+3. The changing field **induces an alternating e.m.f.** in the secondary coil (electromagnetic induction, topic 4.5.1).
+
+> A transformer only works with **a.c.** A steady d.c. makes a **steady** field, which does not change, so nothing is induced in the secondary.
+
+## Extended only: power and power losses
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+### Power in and power out
+
+For a transformer that is **100% efficient**, the power going in equals the power coming out:
+
+> **Ip × Vp = Is × Vs**
+
+**Problem:** A 100% efficient transformer steps 230 V down to 11.5 V. The primary current is 0.50 A. Find the secondary current.
+
+1. Ip × Vp = Is × Vs.
+2. 0.50 × 230 = Is × 11.5.
+3. Is = 115 ÷ 11.5 = 10 A.
+
+**Answer:** 10 A. Stepping the voltage **down** steps the current **up**.
+
+### Power lost in cables: P = I²R
+
+The power wasted heating a cable is:
+
+> **P = I² × R**
+
+**Problem:** A power station sends 1 000 000 W (1 MW) along cables with a total resistance of 10 Ω. Compare the power lost at 10 000 V and at 100 000 V.
+
+| Voltage | Current I = P ÷ V | Power lost = I² × R |
+|---|---|---|
+| 10 000 V | 1 000 000 ÷ 10 000 = 100 A | 100² × 10 = 100 000 W (10% wasted) |
+| 100 000 V | 1 000 000 ÷ 100 000 = 10 A | 10² × 10 = 1000 W (0.1% wasted) |
+
+1. Ten times the voltage gives one tenth of the current.
+2. The power lost depends on **current squared**, so it falls to **one hundredth**.
+
+**Answer:** 100 000 W at 10 000 V, but only 1000 W at 100 000 V. That is why the grid uses very high voltages.
+
+## Common mistakes
+
+- Saying a transformer works with d.c. It needs **a.c.**
+- Putting the numbers in the wrong places: keep **p** with **p** and **s** with **s**.
+- Saying a step-up transformer gives more power. It raises the **voltage** but lowers the **current**; the power cannot increase.
+
+## Exam tips
+
+- Learn the advantages of high-voltage transmission as a chain: **high voltage, low current, less heating, less energy lost**.
+- Check your answer: if the secondary has more turns, the output voltage must be bigger.`,
+  "4.6": `## What you need to know
+
+> **O Level only.** This whole topic is for O Level 5054. It is not in the IGCSE 0625 syllabus.
+
+- That an **oscilloscope** displays **waveforms**: it shows how a p.d. changes with time.
+- How to use the **Y-gain** setting to measure a **p.d.**
+- How to use the **timebase** setting to measure **short time intervals**, and so find the **frequency** of a signal.
+- You do **not** need to know how an oscilloscope is built.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Oscilloscope | An instrument that draws a graph of p.d. against time on a screen |
+| Trace | The line drawn on the screen |
+| Division | One square of the grid on the screen (usually 1 cm) |
+| Y-gain | How many volts each division up the screen stands for (V/div) |
+| Timebase | How much time each division across the screen stands for (ms/div) |
+| Period | The time for one complete wave |
+| Peak p.d. | The biggest p.d., measured from the centre line to the top of a wave |
+
+## What an oscilloscope shows
+
+An oscilloscope draws a **graph** on its screen:
+
+1. The **vertical** (Y) direction shows **p.d.**
+2. The **horizontal** (X) direction shows **time**.
+
+So the trace shows the **shape** of a signal: a flat line for a steady d.c. p.d., a wave for a.c., or the shape of a sound wave from a microphone (topic 3.4).
+
+## Measuring p.d. with the Y-gain
+
+![An oscilloscope screen with a grid. An a.c. wave rises 3 divisions above the centre line at its peaks, and one complete wave is 4 divisions wide. The settings show Y-gain 2 V per division and timebase 5 ms per division](/images/physics/4-6-scope.svg)
+
+> **p.d. = number of divisions × Y-gain**
+
+**Problem:** The peak of the wave is 3 divisions above the centre line. The Y-gain is 2 V/div. Find the peak p.d.
+
+1. Peak p.d. = 3 × 2.
+2. Peak p.d. = 6 V.
+
+**Answer:** 6 V
+
+## Measuring time with the timebase
+
+> **time = number of divisions × timebase setting**
+
+**Problem:** One complete wave is 4 divisions wide. The timebase is 5 ms/div. Find the period and the frequency.
+
+1. Period T = 4 × 5 ms = 20 ms = 0.020 s.
+2. Frequency f = 1 ÷ T = 1 ÷ 0.020.
+3. f = 50 Hz.
+
+**Answer:** period 20 ms, frequency 50 Hz
+
+> **frequency = 1 ÷ period**, with the period in **seconds**.
+
+**Real-life uses:** checking the shape of a signal in electronic circuits, comparing sound waves (loudness, pitch and timbre in topic 3.4), and timing very short events such as an echo.
+
+## Common mistakes
+
+- Measuring the peak p.d. from the bottom of a trough to the top of a peak. That gives **twice** the peak p.d. Measure from the **centre line**.
+- Forgetting to change ms to s before using f = 1 ÷ T.
+- Counting the number of peaks instead of measuring the width of **one** complete wave.
+
+## Exam tips
+
+- Write down the setting with its unit (V/div or ms/div) before you calculate.
+- For better accuracy, measure across **several** complete waves and divide by the number of waves.`,
 };
 
 export function getPhysicsNotes(topic: string): string | undefined {

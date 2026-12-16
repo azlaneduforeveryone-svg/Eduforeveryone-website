@@ -2454,6 +2454,1187 @@ export const PHYSICS_REVISION: Record<string, TopicRevision> = {
         "back": "The quality of a sound, shown by the shape of the wave."
       }
     ]
+  },
+  "4.1": {
+    "mindMap": {
+      "centre": "Simple magnetism and magnetic fields",
+      "branches": [
+        {
+          "label": "Poles",
+          "items": [
+            "Like poles repel",
+            "Unlike poles attract",
+            "Repulsion proves a magnet"
+          ]
+        },
+        {
+          "label": "Materials",
+          "items": [
+            "Magnetic: iron, steel, nickel, cobalt",
+            "Soft iron: temporary",
+            "Steel: permanent"
+          ]
+        },
+        {
+          "label": "Fields",
+          "items": [
+            "Region where a pole feels a force",
+            "N to S outside the magnet",
+            "Compass or iron filings"
+          ]
+        },
+        {
+          "label": "Uses",
+          "items": [
+            "Permanent: compasses, speakers",
+            "Electromagnets: cranes, relays"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Close lines: strong field"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "Forces from interacting fields"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What happens when two N poles are brought together?",
+        "back": "They repel."
+      },
+      {
+        "front": "Why is attraction not a test for a magnet?",
+        "back": "Magnets also attract unmagnetised magnetic materials like iron; only repulsion proves a magnet."
+      },
+      {
+        "front": "Name four magnetic materials.",
+        "back": "Iron, steel, nickel, cobalt."
+      },
+      {
+        "front": "What is induced magnetism?",
+        "back": "Magnetism caused in a magnetic material placed near a magnet."
+      },
+      {
+        "front": "Which makes a permanent magnet: soft iron or steel?",
+        "back": "Steel."
+      },
+      {
+        "front": "What is a magnetic field?",
+        "back": "A region where a magnetic pole experiences a force."
+      },
+      {
+        "front": "Which way do field lines point?",
+        "back": "The direction of the force on a north pole: from N to S outside the magnet."
+      },
+      {
+        "front": "How do you plot field lines?",
+        "back": "Move a plotting compass step by step, marking where its needle points; or use iron filings for the pattern."
+      },
+      {
+        "front": "(Extended and O Level) What does the spacing of field lines show?",
+        "back": "Field strength: closer lines mean a stronger field."
+      },
+      {
+        "front": "(Extended only) Where do magnetic forces come from?",
+        "back": "Interactions between magnetic fields."
+      }
+    ]
+  },
+  "4.2.1": {
+    "mindMap": {
+      "centre": "Electric charge",
+      "branches": [
+        {
+          "label": "Charges",
+          "items": [
+            "Positive and negative",
+            "Like repel, unlike attract"
+          ]
+        },
+        {
+          "label": "Friction",
+          "items": [
+            "Only electrons move",
+            "Gain electrons: negative",
+            "Lose electrons: positive"
+          ]
+        },
+        {
+          "label": "Materials",
+          "items": [
+            "Conductors: free electrons",
+            "Insulators: no free electrons"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Charge in coulombs",
+            "Field: force on a charge",
+            "Field lines + to −"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What happens when two negative charges are brought together?",
+        "back": "They repel."
+      },
+      {
+        "front": "A polythene rod is rubbed with a cloth and becomes negative. What moved?",
+        "back": "Electrons moved from the cloth to the rod."
+      },
+      {
+        "front": "Why does the cloth become positive?",
+        "back": "It lost electrons."
+      },
+      {
+        "front": "Why are metals good conductors?",
+        "back": "They have free electrons that can move through the metal."
+      },
+      {
+        "front": "Name two insulators.",
+        "back": "Any two: plastic, rubber, glass, dry wood."
+      },
+      {
+        "front": "How can you test if a material conducts?",
+        "back": "Put it in a circuit with a cell and lamp; the lamp lights if it conducts."
+      },
+      {
+        "front": "(Extended and O Level) What is the unit of charge?",
+        "back": "The coulomb (C)."
+      },
+      {
+        "front": "(Extended and O Level) What is an electric field?",
+        "back": "A region where an electric charge experiences a force."
+      },
+      {
+        "front": "(Extended and O Level) Describe the field between two oppositely charged plates.",
+        "back": "Evenly spaced parallel lines from the positive plate to the negative plate."
+      }
+    ]
+  },
+  "4.2.2": {
+    "mindMap": {
+      "centre": "Electric current",
+      "branches": [
+        {
+          "label": "Current",
+          "items": [
+            "Flow of charge",
+            "Free electrons in metals",
+            "Unit: ampere"
+          ]
+        },
+        {
+          "label": "Ammeter",
+          "items": [
+            "In series",
+            "Choose a suitable range"
+          ]
+        },
+        {
+          "label": "d.c. and a.c.",
+          "items": [
+            "d.c.: one direction (cells)",
+            "a.c.: changes direction (mains)"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "I = Q ÷ t",
+            "1 A = 1 C/s",
+            "Conventional: + to −"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is electric current?",
+        "back": "A flow of charge (the rate of flow of charge)."
+      },
+      {
+        "front": "How is an ammeter connected?",
+        "back": "In series."
+      },
+      {
+        "front": "What carries current in a metal?",
+        "back": "Free electrons."
+      },
+      {
+        "front": "What is the difference between d.c. and a.c.?",
+        "back": "d.c. flows one way only; a.c. keeps changing direction."
+      },
+      {
+        "front": "(Extended and O Level) 30 C flows in 60 s. Current?",
+        "back": "0.50 A"
+      },
+      {
+        "front": "(Extended and O Level) 0.25 A for 2 minutes. Charge?",
+        "back": "30 C"
+      },
+      {
+        "front": "(Extended and O Level) Which way does conventional current flow?",
+        "back": "From positive to negative (electrons flow the other way)."
+      }
+    ]
+  },
+  "4.2.3": {
+    "mindMap": {
+      "centre": "Electromotive force and potential difference",
+      "branches": [
+        {
+          "label": "e.m.f.",
+          "items": [
+            "Work done by source per unit charge",
+            "Complete circuit",
+            "Volts"
+          ]
+        },
+        {
+          "label": "p.d.",
+          "items": [
+            "Work done per unit charge through a component",
+            "Volts"
+          ]
+        },
+        {
+          "label": "Voltmeter",
+          "items": [
+            "In parallel",
+            "Across the component"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "E = W ÷ Q",
+            "V = W ÷ Q",
+            "1 V = 1 J/C"
+          ]
+        },
+        {
+          "label": "O Level only",
+          "items": [
+            "Identical cells in parallel: e.m.f. of one cell"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Define e.m.f.",
+        "back": "The electrical work done by a source in moving a unit charge round a complete circuit."
+      },
+      {
+        "front": "Define p.d.",
+        "back": "The work done by a unit charge passing through a component."
+      },
+      {
+        "front": "What is the unit of e.m.f. and p.d.?",
+        "back": "The volt (V)."
+      },
+      {
+        "front": "How is a voltmeter connected?",
+        "back": "In parallel, across the component."
+      },
+      {
+        "front": "(Extended and O Level) A battery does 18 J moving 2.0 C. e.m.f.?",
+        "back": "9.0 V"
+      },
+      {
+        "front": "(Extended and O Level) 3.0 C transfers 36 J in a lamp. p.d.?",
+        "back": "12 V"
+      },
+      {
+        "front": "(O Level only) Two identical 1.5 V cells in parallel give what e.m.f.?",
+        "back": "1.5 V"
+      }
+    ]
+  },
+  "4.2.4": {
+    "mindMap": {
+      "centre": "Resistance",
+      "branches": [
+        {
+          "label": "R = V ÷ I",
+          "items": [
+            "Unit: ohm (Ω)",
+            "Voltmeter and ammeter"
+          ]
+        },
+        {
+          "label": "Wires",
+          "items": [
+            "Longer: more resistance",
+            "Thicker: less resistance"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Resistor: straight line",
+            "Lamp: curve, R rises",
+            "Diode: one way",
+            "R ∝ L, R ∝ 1/A"
+          ]
+        },
+        {
+          "label": "O Level only",
+          "items": [
+            "Ohm's law: I ∝ V at constant temperature"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Give the equation for resistance.",
+        "back": "R = V ÷ I"
+      },
+      {
+        "front": "6.0 V gives 0.30 A. Resistance?",
+        "back": "20 Ω"
+      },
+      {
+        "front": "What is the unit of resistance?",
+        "back": "The ohm (Ω)."
+      },
+      {
+        "front": "What happens to resistance if a wire is made longer?",
+        "back": "It increases."
+      },
+      {
+        "front": "What happens to resistance if a wire is made thicker?",
+        "back": "It decreases."
+      },
+      {
+        "front": "(Extended and O Level) Describe the I-V graph of a filament lamp.",
+        "back": "A curve that flattens off, because resistance increases as the filament heats up."
+      },
+      {
+        "front": "(Extended and O Level) Describe the I-V graph of a diode.",
+        "back": "Almost no current one way; current rises steeply the other way above a small p.d."
+      },
+      {
+        "front": "(Extended and O Level) A 50 cm wire is 4.0 Ω. What is 100 cm of the same wire?",
+        "back": "8.0 Ω"
+      },
+      {
+        "front": "(O Level only) State Ohm's law.",
+        "back": "Current through a metallic conductor is proportional to the p.d. across it, at constant temperature."
+      }
+    ]
+  },
+  "4.2.5": {
+    "mindMap": {
+      "centre": "Electrical energy and electrical power",
+      "branches": [
+        {
+          "label": "Energy transfer",
+          "items": [
+            "Source to components",
+            "Then to surroundings"
+          ]
+        },
+        {
+          "label": "Equations",
+          "items": [
+            "P = IV",
+            "E = IVt (t in s)"
+          ]
+        },
+        {
+          "label": "kWh",
+          "items": [
+            "1 kW for 1 hour",
+            "kW × hours",
+            "Cost = kWh × price"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Give the equation for electrical power.",
+        "back": "P = I × V"
+      },
+      {
+        "front": "A kettle takes 10 A at 230 V. Power?",
+        "back": "2300 W"
+      },
+      {
+        "front": "Give the equation for electrical energy.",
+        "back": "E = I × V × t"
+      },
+      {
+        "front": "A 12 V lamp takes 0.50 A for 1 minute. Energy?",
+        "back": "360 J"
+      },
+      {
+        "front": "What is a kilowatt-hour?",
+        "back": "The energy transferred by a 1 kW appliance in 1 hour."
+      },
+      {
+        "front": "A 2.0 kW heater runs for 3 hours at 20 cents per kWh. Cost?",
+        "back": "120 cents"
+      },
+      {
+        "front": "How many joules in 1 kWh?",
+        "back": "3 600 000 J"
+      }
+    ]
+  },
+  "4.3.1": {
+    "mindMap": {
+      "centre": "Circuit diagrams and circuit components",
+      "branches": [
+        {
+          "label": "Sources",
+          "items": [
+            "Cell: long line positive",
+            "Battery, power supply, generator"
+          ]
+        },
+        {
+          "label": "Control",
+          "items": [
+            "Switch",
+            "Variable resistor",
+            "Fuse, relay"
+          ]
+        },
+        {
+          "label": "Sensors",
+          "items": [
+            "NTC thermistor: hotter, lower R",
+            "LDR: brighter, lower R"
+          ]
+        },
+        {
+          "label": "Meters",
+          "items": [
+            "Ammeter in series",
+            "Voltmeter in parallel"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Diode: one direction",
+            "LED: diode that gives light"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Which line of a cell symbol is positive?",
+        "back": "The long thin line."
+      },
+      {
+        "front": "What happens to an NTC thermistor's resistance when it gets hotter?",
+        "back": "It decreases."
+      },
+      {
+        "front": "What happens to an LDR's resistance in bright light?",
+        "back": "It decreases."
+      },
+      {
+        "front": "What does a relay do?",
+        "back": "Uses a small current in a coil to switch a separate circuit with a bigger current."
+      },
+      {
+        "front": "What does a fuse do?",
+        "back": "Melts and breaks the circuit if the current is too big."
+      },
+      {
+        "front": "What does a variable resistor do?",
+        "back": "Lets you change the resistance, and so the current."
+      },
+      {
+        "front": "(Extended and O Level) What does a diode do?",
+        "back": "Lets current flow in one direction only."
+      },
+      {
+        "front": "(Extended and O Level) What is an LED?",
+        "back": "A diode that gives out light when current flows the right way."
+      }
+    ]
+  },
+  "4.3.2": {
+    "mindMap": {
+      "centre": "Series and parallel circuits",
+      "branches": [
+        {
+          "label": "Series",
+          "items": [
+            "Same current everywhere",
+            "R = R₁ + R₂",
+            "One breaks: all go out"
+          ]
+        },
+        {
+          "label": "Parallel",
+          "items": [
+            "Source current bigger than each branch",
+            "Combined R less than either",
+            "One breaks: others stay on"
+          ]
+        },
+        {
+          "label": "Cells in series",
+          "items": [
+            "e.m.f.s add up"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Current in = current out",
+            "Series p.d.s add up",
+            "Parallel branches: same p.d.",
+            "R = R₁R₂ ÷ (R₁ + R₂)"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "How does current vary round a series circuit?",
+        "back": "It is the same everywhere."
+      },
+      {
+        "front": "Four 1.5 V cells in series give what e.m.f.?",
+        "back": "6.0 V"
+      },
+      {
+        "front": "6.0 Ω and 4.0 Ω in series. Total resistance?",
+        "back": "10 Ω"
+      },
+      {
+        "front": "Two resistors in parallel: is the total bigger or smaller than each?",
+        "back": "Smaller than either."
+      },
+      {
+        "front": "Give two advantages of lamps in parallel at home.",
+        "back": "Each gets full p.d.; each can be switched separately; if one breaks the others stay on."
+      },
+      {
+        "front": "(Extended and O Level) State the junction rule.",
+        "back": "Current into a junction equals current out of it."
+      },
+      {
+        "front": "(Extended and O Level) What is the p.d. across each parallel branch?",
+        "back": "The same as across the whole parallel arrangement."
+      },
+      {
+        "front": "(Extended and O Level) 6.0 Ω and 3.0 Ω in parallel. Combined resistance?",
+        "back": "2.0 Ω"
+      }
+    ]
+  },
+  "4.3.3": {
+    "mindMap": {
+      "centre": "Action and use of circuit components",
+      "branches": [
+        {
+          "label": "Same current",
+          "items": [
+            "Bigger R, bigger p.d."
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Potential divider shares p.d.",
+            "R₁ ÷ R₂ = V₁ ÷ V₂",
+            "Thermistor and LDR sensors"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "For a constant current, what happens to p.d. as resistance increases?",
+        "back": "It increases."
+      },
+      {
+        "front": "(Extended and O Level) What is a potential divider?",
+        "back": "Two resistors in series that share the supply p.d."
+      },
+      {
+        "front": "(Extended and O Level) 9.0 V across 2.0 kΩ and 1.0 kΩ in series. p.d. across each?",
+        "back": "6.0 V and 3.0 V"
+      },
+      {
+        "front": "(Extended and O Level) In a street light sensor, why does the output rise at dusk?",
+        "back": "The LDR's resistance rises in the dark, so it takes a bigger share of the p.d."
+      },
+      {
+        "front": "(Extended and O Level) How can you make the output p.d. of a divider adjustable?",
+        "back": "Use a variable resistor."
+      }
+    ]
+  },
+  "4.4": {
+    "mindMap": {
+      "centre": "Electrical safety",
+      "branches": [
+        {
+          "label": "Hazards",
+          "items": [
+            "Damaged insulation",
+            "Overheating cables",
+            "Damp conditions",
+            "Overloaded sockets"
+          ]
+        },
+        {
+          "label": "Wires",
+          "items": [
+            "Live: brown",
+            "Neutral: blue",
+            "Earth: green and yellow"
+          ]
+        },
+        {
+          "label": "Fuses",
+          "items": [
+            "Melt if current too big",
+            "Rating just above normal current",
+            "In the live wire"
+          ]
+        },
+        {
+          "label": "Earthing",
+          "items": [
+            "Live touches case",
+            "Large current to earth",
+            "Fuse melts"
+          ]
+        },
+        {
+          "label": "Double insulation",
+          "items": [
+            "Plastic case",
+            "No earth needed",
+            "Still needs a fuse"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Why is damaged insulation dangerous?",
+        "back": "Bare live wires can give a shock or cause a fire."
+      },
+      {
+        "front": "Why is overloading a socket dangerous?",
+        "back": "Too much current makes the cables overheat and can cause a fire."
+      },
+      {
+        "front": "Why must the switch be in the live wire?",
+        "back": "So that when it is off, the appliance is disconnected from the live supply."
+      },
+      {
+        "front": "How does a fuse work?",
+        "back": "Too big a current heats the thin wire so it melts, breaking the circuit."
+      },
+      {
+        "front": "An appliance takes 6.0 A. Choose a fuse: 3 A, 5 A or 13 A.",
+        "back": "13 A"
+      },
+      {
+        "front": "How does earthing protect you?",
+        "back": "If live touches the metal case, a large current flows to earth and blows the fuse, cutting off the live supply."
+      },
+      {
+        "front": "What is a double-insulated appliance?",
+        "back": "One with a plastic case and no exposed metal, so it needs no earth wire."
+      },
+      {
+        "front": "Why does a double-insulated appliance still need a fuse?",
+        "back": "To protect the circuit and cables from too much current."
+      }
+    ]
+  },
+  "4.5.1": {
+    "mindMap": {
+      "centre": "Electromagnetic induction",
+      "branches": [
+        {
+          "label": "Induction",
+          "items": [
+            "Wire cuts field lines",
+            "Or field changes in a coil",
+            "Induced e.m.f."
+          ]
+        },
+        {
+          "label": "Experiment",
+          "items": [
+            "Magnet into coil: flick",
+            "Still: no reading",
+            "Out: other way"
+          ]
+        },
+        {
+          "label": "Bigger e.m.f.",
+          "items": [
+            "Faster movement",
+            "Stronger magnet",
+            "More turns"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Lenz's law: opposes the change"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "Right-hand rule for generators"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "When is an e.m.f. induced in a conductor?",
+        "back": "When it moves across a magnetic field, or when the field linking it changes."
+      },
+      {
+        "front": "A magnet is held still inside a coil. Is a current induced?",
+        "back": "No; there must be movement or a changing field."
+      },
+      {
+        "front": "What happens to the galvanometer when the magnet is pulled out instead of pushed in?",
+        "back": "It deflects the opposite way."
+      },
+      {
+        "front": "Name three ways to increase the induced e.m.f.",
+        "back": "Move faster, use a stronger magnet, use more turns."
+      },
+      {
+        "front": "(Extended and O Level) State Lenz's law.",
+        "back": "The induced e.m.f. (and current) opposes the change that produces it."
+      },
+      {
+        "front": "(Extended and O Level) An N pole is pushed into a coil. What pole forms at the near end?",
+        "back": "An N pole, which repels the magnet."
+      },
+      {
+        "front": "(Extended only) Which hand rule gives the direction of induced current?",
+        "back": "Fleming's right-hand rule."
+      }
+    ]
+  },
+  "4.5.2": {
+    "mindMap": {
+      "centre": "The a.c. generator",
+      "branches": [
+        {
+          "label": "Rotating coil",
+          "items": [
+            "Coil turns in a field",
+            "Slip rings and brushes",
+            "Alternating e.m.f."
+          ]
+        },
+        {
+          "label": "Rotating magnet",
+          "items": [
+            "Magnet turns in a fixed coil",
+            "No slip rings needed"
+          ]
+        },
+        {
+          "label": "e.m.f.-time graph",
+          "items": [
+            "Coil horizontal: peak",
+            "Coil vertical: zero",
+            "One turn: one wave"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What do slip rings and brushes do in a generator?",
+        "back": "Connect the turning coil to the outside circuit without twisting the wires."
+      },
+      {
+        "front": "Why is the e.m.f. from a generator alternating?",
+        "back": "Each side of the coil moves up then down through the field."
+      },
+      {
+        "front": "Where is the coil when the e.m.f. is biggest?",
+        "back": "Horizontal (parallel to the field), cutting field lines fastest."
+      },
+      {
+        "front": "Where is the coil when the e.m.f. is zero?",
+        "back": "Vertical, moving along the field lines."
+      },
+      {
+        "front": "What happens to the graph if the coil turns faster?",
+        "back": "Higher peaks and more waves per second (higher frequency)."
+      },
+      {
+        "front": "How many waves does one full turn give?",
+        "back": "One complete wave."
+      }
+    ]
+  },
+  "4.5.3": {
+    "mindMap": {
+      "centre": "Magnetic effect of a current",
+      "branches": [
+        {
+          "label": "Straight wire",
+          "items": [
+            "Circles round the wire",
+            "Right-hand grip rule"
+          ]
+        },
+        {
+          "label": "Solenoid",
+          "items": [
+            "Like a bar magnet outside",
+            "Strong, uniform inside"
+          ]
+        },
+        {
+          "label": "Uses",
+          "items": [
+            "Relay: small current switches big one",
+            "Loudspeaker: coil and cone vibrate"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Strongest near wire, inside solenoid",
+            "Bigger current: stronger",
+            "Reverse current: field reverses"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Describe the field round a straight wire.",
+        "back": "Circles centred on the wire."
+      },
+      {
+        "front": "How do you find the direction of the field round a wire?",
+        "back": "Right-hand grip rule: thumb along the current, fingers curl the way of the field."
+      },
+      {
+        "front": "Describe the field of a solenoid.",
+        "back": "Like a bar magnet's outside; straight, parallel and strong inside."
+      },
+      {
+        "front": "How does a relay work?",
+        "back": "A small current magnetises a coil, which attracts an armature that closes contacts in a second circuit."
+      },
+      {
+        "front": "How does a loudspeaker make sound?",
+        "back": "An a.c. in a coil in a magnet's field makes the coil and cone vibrate."
+      },
+      {
+        "front": "(Extended and O Level) Where is the field round a wire strongest?",
+        "back": "Close to the wire."
+      },
+      {
+        "front": "(Extended and O Level) What happens to a solenoid's field if the current is reversed?",
+        "back": "It reverses: N and S swap."
+      }
+    ]
+  },
+  "4.5.4": {
+    "mindMap": {
+      "centre": "Force on a current-carrying conductor",
+      "branches": [
+        {
+          "label": "Motor effect",
+          "items": [
+            "Wire in field feels a force",
+            "At right angles to field and current"
+          ]
+        },
+        {
+          "label": "Reversing",
+          "items": [
+            "Reverse current: force reverses",
+            "Reverse field: force reverses",
+            "Both: same as before"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Fleming's left-hand rule",
+            "Thumb thrust, first field, second current"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "Charged beams curve",
+            "Electrons: opposite to conventional current"
+          ]
+        },
+        {
+          "label": "O Level only",
+          "items": [
+            "Parallel wires: same direction attract",
+            "Opposite directions repel"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What happens to a current-carrying wire in a magnetic field?",
+        "back": "It feels a force at right angles to the field and the current."
+      },
+      {
+        "front": "What happens if the current is reversed?",
+        "back": "The force reverses."
+      },
+      {
+        "front": "What happens if both the current and the field are reversed?",
+        "back": "The force is in the same direction as before."
+      },
+      {
+        "front": "When is there no force on the wire?",
+        "back": "When it is parallel to the field."
+      },
+      {
+        "front": "(Extended and O Level) In Fleming's left-hand rule, what does the first finger show?",
+        "back": "The magnetic field (N to S)."
+      },
+      {
+        "front": "(Extended and O Level) Field into the page, current to the right. Which way is the force?",
+        "back": "Up the page."
+      },
+      {
+        "front": "(Extended only) Why does a beam of electrons curve in a magnetic field?",
+        "back": "Moving charges are a current, so they feel a force at right angles to their motion."
+      },
+      {
+        "front": "(O Level only) Two parallel wires carry currents in the same direction. What happens?",
+        "back": "They attract."
+      }
+    ]
+  },
+  "4.5.5": {
+    "mindMap": {
+      "centre": "The d.c. motor",
+      "branches": [
+        {
+          "label": "Turning effect",
+          "items": [
+            "Forces up and down on the two sides",
+            "Coil rotates"
+          ]
+        },
+        {
+          "label": "Bigger turning effect",
+          "items": [
+            "More turns",
+            "Bigger current",
+            "Stronger field"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Split-ring commutator",
+            "Reverses current every half turn",
+            "Brushes stay still"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Why does a current-carrying coil in a field turn?",
+        "back": "The two sides carry opposite currents, so one is pushed up and the other down."
+      },
+      {
+        "front": "Name three ways to increase the turning effect.",
+        "back": "More turns, bigger current, stronger magnetic field."
+      },
+      {
+        "front": "How can you make the motor turn the other way?",
+        "back": "Reverse the current or the field."
+      },
+      {
+        "front": "(Extended and O Level) What does the split-ring commutator do?",
+        "back": "Reverses the current in the coil every half turn, so it keeps turning the same way."
+      },
+      {
+        "front": "(Extended and O Level) What do the brushes do?",
+        "back": "Carry current into the coil through the commutator; they stay still."
+      },
+      {
+        "front": "(Extended and O Level) Why doesn't the coil stop at the vertical position?",
+        "back": "Its momentum carries it past."
+      }
+    ]
+  },
+  "4.5.6": {
+    "mindMap": {
+      "centre": "The transformer",
+      "branches": [
+        {
+          "label": "Structure",
+          "items": [
+            "Primary coil",
+            "Secondary coil",
+            "Soft iron core"
+          ]
+        },
+        {
+          "label": "Types",
+          "items": [
+            "Step-up: more secondary turns",
+            "Step-down: fewer secondary turns"
+          ]
+        },
+        {
+          "label": "Equation",
+          "items": [
+            "Vp ÷ Vs = Np ÷ Ns"
+          ]
+        },
+        {
+          "label": "Transmission",
+          "items": [
+            "High voltage, low current",
+            "Less heating in cables"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "a.c. makes changing field",
+            "Induces e.m.f. in secondary",
+            "Needs a.c."
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "IpVp = IsVs",
+            "Power loss = I²R"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What does a transformer do?",
+        "back": "Changes the size of an alternating voltage."
+      },
+      {
+        "front": "What is the core made of and why?",
+        "back": "Soft iron, because it is easily magnetised and demagnetised."
+      },
+      {
+        "front": "What is a step-up transformer?",
+        "back": "One with more turns on the secondary, giving a bigger output voltage."
+      },
+      {
+        "front": "230 V input, 2000 primary turns, 100 secondary turns. Output?",
+        "back": "11.5 V"
+      },
+      {
+        "front": "Why is electricity transmitted at high voltage?",
+        "back": "Lower current, so less energy is wasted heating the cables."
+      },
+      {
+        "front": "(Extended and O Level) Why does a transformer need a.c.?",
+        "back": "Only a changing magnetic field induces an e.m.f. in the secondary."
+      },
+      {
+        "front": "(Extended only) A 100% efficient transformer: 0.50 A at 230 V in, 11.5 V out. Output current?",
+        "back": "10 A"
+      },
+      {
+        "front": "(Extended only) Why does ten times the voltage cut cable losses by 100 times?",
+        "back": "Current falls to a tenth, and power loss = I²R depends on current squared."
+      }
+    ]
+  },
+  "4.6": {
+    "mindMap": {
+      "centre": "Uses of an oscilloscope",
+      "branches": [
+        {
+          "label": "What it shows",
+          "items": [
+            "Graph of p.d. against time",
+            "Shape of a signal"
+          ]
+        },
+        {
+          "label": "Y-gain",
+          "items": [
+            "Volts per division",
+            "p.d. = divisions × Y-gain"
+          ]
+        },
+        {
+          "label": "Timebase",
+          "items": [
+            "Time per division",
+            "Period = divisions × timebase",
+            "f = 1 ÷ T"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What does an oscilloscope display?",
+        "back": "A graph of p.d. against time (a waveform)."
+      },
+      {
+        "front": "What does the Y-gain setting tell you?",
+        "back": "How many volts each vertical division stands for."
+      },
+      {
+        "front": "Peak is 3 divisions, Y-gain 2 V/div. Peak p.d.?",
+        "back": "6 V"
+      },
+      {
+        "front": "What does the timebase setting tell you?",
+        "back": "How much time each horizontal division stands for."
+      },
+      {
+        "front": "One wave is 4 divisions at 5 ms/div. Period and frequency?",
+        "back": "20 ms and 50 Hz"
+      },
+      {
+        "front": "How do you measure peak p.d. correctly?",
+        "back": "From the centre line to the top of a peak, not trough to peak."
+      }
+    ]
   }
 };
 
