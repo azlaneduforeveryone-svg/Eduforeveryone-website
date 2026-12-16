@@ -2145,8 +2145,8 @@ Everything around you is a solid, a liquid or a gas. Ice, water and steam are th
 - How the particles in solids, liquids and gases are **arranged**, how far apart they are (**separation**) and how they **move**, with simple particle diagrams.
 - How particle motion is linked to **temperature**, and what **absolute zero** (−273 °C) is.
 - How a gas produces **pressure** by its particles hitting surfaces.
-- Extended and O Level: how the **forces** and **distances** between particles explain the properties of each state, and pressure as **force per unit area**.
 - IGCSE only: **Brownian motion** as evidence for moving particles.
+- Extended and O Level: how the **forces** and **distances** between particles explain the properties of each state, and pressure as **force per unit area**.
 
 ## Key words
 
@@ -2200,6 +2200,29 @@ Gas particles move fast in all directions. When they **hit the walls** of their 
 
 **Real-life example:** when you pump up a bicycle tyre, you push more air particles into it. More particles hit the inside of the tyre every second, so the pressure goes up and the tyre feels hard.
 
+## IGCSE only: Brownian motion
+
+> **IGCSE only (Core and Extended).** O Level students can skip this section.
+
+### What you see
+
+If you look through a microscope at **smoke in air** (or pollen grains in water), you see tiny bright specks **jiggling about at random**. This random movement is called **Brownian motion**.
+
+![A smoke cell under a microscope, and the random zigzag path of one smoke particle as it is hit by air molecules](/images/physics/2-1-2-brownian.svg)
+
+### What it shows
+
+1. The smoke specks are **microscopic particles**: small, but big enough to see with a microscope.
+2. They are being hit, on all sides, by **air molecules** that are far too small to see.
+3. The molecules hit at random, so at any moment more hit one side than the other. The speck gets knocked one way, then another.
+4. This is **evidence for the kinetic particle model**: it shows that the air molecules really are moving fast and at random.
+
+### IGCSE Extended: why the specks move
+
+The air **molecules** are tiny, but they move **very fast**. When a fast molecule hits a much bigger, slower **microscopic particle** (a smoke speck), it gives it a push. Many collisions in random directions make the speck follow a random zigzag path.
+
+> Be careful with words. The **molecules** of air are what you cannot see. The **smoke particles** (microscopic particles) are what you can see moving. Do not say "you can see the air molecules moving".
+
 ## Extended and O Level: forces between particles
 
 > **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
@@ -2221,29 +2244,6 @@ The particles (atoms, molecules, ions and electrons) attract each other. How str
 ### Pressure as force per unit area
 
 When gas particles hit a surface, each collision exerts a force on it. Pressure is this **force per unit area** of the surface (p = F ÷ A from topic 1.8).
-
-## IGCSE only: Brownian motion
-
-> **IGCSE only (Core and Extended).** O Level students can skip from here to Common mistakes.
-
-### What you see
-
-If you look through a microscope at **smoke in air** (or pollen grains in water), you see tiny bright specks **jiggling about at random**. This random movement is called **Brownian motion**.
-
-![A smoke cell under a microscope, and the random zigzag path of one smoke particle as it is hit by air molecules](/images/physics/2-1-2-brownian.svg)
-
-### What it shows
-
-1. The smoke specks are **microscopic particles**: small, but big enough to see with a microscope.
-2. They are being hit, on all sides, by **air molecules** that are far too small to see.
-3. The molecules hit at random, so at any moment more hit one side than the other. The speck gets knocked one way, then another.
-4. This is **evidence for the kinetic particle model**: it shows that the air molecules really are moving fast and at random.
-
-### IGCSE Extended: why the specks move
-
-The air **molecules** are tiny, but they move **very fast**. When a fast molecule hits a much bigger, slower **microscopic particle** (a smoke speck), it gives it a push. Many collisions in random directions make the speck follow a random zigzag path.
-
-> Be careful with words. The **molecules** of air are what you cannot see. The **smoke particles** (microscopic particles) are what you can see moving. Do not say "you can see the air molecules moving".
 
 ## Common mistakes
 
@@ -3046,7 +3046,7 @@ That is why heaters are put **near the floor**. A heater fixed near the ceiling 
 
 ## Extended only: fires and car radiators
 
-> **Extended only.** IGCSE Core and O Level students can skip from here to Common mistakes.
+> **Extended only.** IGCSE Core and O Level students can skip this section.
 
 ### A fire burning wood or coal
 
@@ -3117,6 +3117,876 @@ The same flask keeps cold drinks cold, because it slows energy transfer **in** a
 - Name the transfer **and** explain it: "the vacuum stops conduction and convection between the walls **because** there are no particles there".
 - For room heating, say the heater is **low** and explain the convection current in full.
 - In "how is energy transferred" questions, check whether the energy goes through a solid (conduction), a fluid that moves (convection), or space or air by waves (radiation).`,
+  "3.1": `## What you need to know
+
+- That waves transfer **energy** without transferring **matter**.
+- The words used to describe a wave: **wavefront**, **wavelength**, **frequency**, **crest**, **trough**, **amplitude** and **wave speed**.
+- How to use **v = f × λ**.
+- The difference between **transverse** and **longitudinal** waves, with examples.
+- That waves can be **reflected**, **refracted** and **diffracted**, and how a **ripple tank** shows this.
+- Extended and O Level: how **wavelength** and **gap size** affect diffraction.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Wave | A way of transferring energy without transferring matter |
+| Wavefront | A line joining points on a wave that are in step, such as along one crest |
+| Wavelength (λ) | The distance between two neighbouring crests (or any two matching points), in metres |
+| Frequency (f) | The number of waves passing a point each second, in hertz (Hz) |
+| Amplitude | The biggest distance a point moves from its rest position |
+| Crest (peak) | A top of a transverse wave |
+| Trough | A bottom of a transverse wave |
+| Wave speed (v) | How fast the wave travels, in m/s |
+
+## Waves carry energy, not matter
+
+Drop a stone in a pond. Ripples spread out, but a leaf floating on the water just **bobs up and down**: it does not travel with the ripples. The wave carries **energy** across the pond, but the **water itself stays where it is**.
+
+You can see waves on:
+
+- A **rope** shaken up and down at one end.
+- A long **spring** (a slinky) pushed and pulled.
+- **Water** in a pond, the sea or a ripple tank.
+
+## Describing a wave
+
+![A transverse wave drawn as a curve, with the wavelength marked from crest to crest, the amplitude marked from the rest line to a crest, and a crest and a trough labelled](/images/physics/3-1-transverse.svg)
+
+1. The **wavelength** is from one crest to the next crest (or trough to trough).
+2. The **amplitude** is from the rest position (the middle line) to the top of a crest. It is **not** from crest to trough.
+3. The **frequency** is how many waves pass a point each second. 1 hertz (Hz) = 1 wave per second.
+4. A **wavefront** is a line along a crest. Seen from above, ripples on a pond are circles of wavefronts.
+
+## The wave equation
+
+> **wave speed = frequency × wavelength**, or **v = f × λ**
+
+| Symbol | Means | Unit |
+|---|---|---|
+| v | wave speed | m/s |
+| f | frequency | hertz (Hz) |
+| λ (lambda) | wavelength | m |
+
+**Problem:** Water waves have a frequency of 2.0 Hz and a wavelength of 1.5 m. Find their speed.
+
+1. v = f × λ = 2.0 × 1.5.
+2. v = 3.0 m/s.
+
+**Answer:** 3.0 m/s
+
+**Problem:** A sound wave travels at 340 m/s. Its frequency is 170 Hz. Find its wavelength.
+
+1. λ = v ÷ f = 340 ÷ 170.
+2. λ = 2.0 m.
+
+**Answer:** 2.0 m
+
+> Change kHz to Hz (× 1000) and MHz to Hz (× 1 000 000) before using v = fλ.
+
+## Transverse and longitudinal waves
+
+| | Transverse | Longitudinal |
+|---|---|---|
+| Direction of vibration | At **right angles** to the direction the wave travels | **Along** (parallel to) the direction the wave travels |
+| How to make one on a spring | Move the end from side to side | Push and pull the end back and forth |
+| Examples | Light and all electromagnetic waves, water waves, seismic S-waves | Sound, seismic P-waves |
+
+![A longitudinal wave on a spring: coils bunched together in some places and spread out in others, with arrows showing the coils vibrating back and forth along the direction the wave travels](/images/physics/3-1-longitudinal.svg)
+
+## Reflection, refraction and diffraction
+
+All waves can do these three things:
+
+| What happens | When | Example |
+|---|---|---|
+| **Reflection** | The wave bounces off a surface | An echo; light in a mirror |
+| **Refraction** | The wave changes **speed** (and usually direction) when it goes into a different material | Water waves slow down in shallow water; light bends going into glass |
+| **Diffraction** | The wave **spreads out** after going through a gap or past an edge | You can hear people talking round a corner |
+
+### The ripple tank
+
+A **ripple tank** is a shallow glass tray of water. A vibrating bar makes straight waves, and a light above shows them as bright and dark lines on the floor below.
+
+1. **Reflection:** put a flat metal barrier in the water. The waves bounce off it at the same angle they hit it.
+2. **Refraction:** put a glass sheet in the tank to make one area **shallower**. The waves **slow down** in the shallow water, their wavelength gets **shorter**, and they change direction if they hit the boundary at an angle.
+3. **Diffraction through a gap:** put two barriers in with a gap between them. The waves spread out on the other side.
+4. **Diffraction at an edge:** put a single barrier in. The waves curve round its edge.
+
+> When waves refract, the **frequency does not change**. The speed and the wavelength change together.
+
+## Extended and O Level: how much do waves diffract?
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+![Two ripple tank diagrams: straight waves passing through a narrow gap about one wavelength wide spread out into semicircles; waves passing through a wide gap mostly carry straight on, spreading only a little at the edges](/images/physics/3-1-diffraction.svg)
+
+| Gap size compared with the wavelength | How much the waves spread out |
+|---|---|
+| Gap about the **same size** as the wavelength | **A lot**: the waves spread out into almost semicircles |
+| Gap **much bigger** than the wavelength | **Very little**: the waves mostly go straight through |
+
+1. For the most diffraction, the gap should be about the same size as the wavelength.
+2. **Longer** wavelengths diffract **more**, both through gaps and round **edges**.
+
+**Real-life examples:**
+
+- **Sound** has wavelengths of about a metre, similar to doorways. So sound diffracts round doors and you can hear people in the next room.
+- **Light** has tiny wavelengths (less than a thousandth of a millimetre). So light hardly diffracts through a doorway, and you cannot see round the corner.
+- **Long-wave radio** signals diffract round hills, so they can be received in valleys where short-wave signals cannot reach.
+
+## Common mistakes
+
+- Measuring amplitude from crest to trough. It is from the **middle** (rest position) to a crest.
+- Saying the water moves along with the wave. Only the **energy** travels.
+- Mixing up transverse and longitudinal. Sound is **longitudinal**.
+- Forgetting to change kHz or MHz into Hz.
+
+## Exam tips
+
+- Learn v = fλ and practise rearranging it: f = v ÷ λ and λ = v ÷ f.
+- For ripple tank diagrams, keep the **wavelength the same** after reflection and diffraction, but **shorter** after refraction into shallow water.
+- For diffraction, say "the gap is similar in size to the wavelength, so there is more diffraction".`,
+  "3.2.1": `## What you need to know
+
+- What the **normal**, the **angle of incidence** and the **angle of reflection** are.
+- The **law of reflection**: angle of incidence = angle of reflection.
+- What the **image in a plane mirror** is like: same size, same distance behind the mirror, and virtual.
+- Extended and O Level: how to **construct** (draw) the image in a plane mirror and use reflection in calculations.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Plane mirror | A flat mirror |
+| Incident ray | The ray of light going towards the mirror |
+| Reflected ray | The ray of light coming away from the mirror |
+| Normal | A line drawn at 90° to the mirror where the ray hits it |
+| Angle of incidence (i) | The angle between the incident ray and the normal |
+| Angle of reflection (r) | The angle between the reflected ray and the normal |
+| Virtual image | An image that light only seems to come from. It cannot be put on a screen |
+
+## The law of reflection
+
+![A ray of light hitting a plane mirror: the normal drawn at 90 degrees to the mirror, the angle of incidence between the incoming ray and the normal, and an equal angle of reflection on the other side](/images/physics/3-2-1-reflection.svg)
+
+> **angle of incidence = angle of reflection** (i = r)
+
+Both angles are measured from the **normal**, not from the mirror.
+
+**Problem:** A ray hits a mirror at 30° to the mirror surface. What is the angle of reflection?
+
+1. The angle to the mirror is 30°, so the angle to the normal is 90° − 30° = 60°.
+2. Angle of incidence = 60°.
+3. Angle of reflection = angle of incidence = 60°.
+
+**Answer:** 60° (measured from the normal)
+
+### Experiment: checking the law of reflection
+
+1. Stand a plane mirror upright on a sheet of paper and draw a line along its back.
+2. Draw a **normal** at 90° to the mirror line.
+3. Shine a thin ray from a **ray box** along the paper so it hits the mirror where the normal meets it.
+4. Mark the incident ray and the reflected ray with crosses, then join them up with a ruler.
+5. Measure the angle of incidence and the angle of reflection with a protractor.
+6. Repeat for several angles. Each time, the two angles are equal.
+
+## The image in a plane mirror
+
+When you look in a mirror, you see an **image** of yourself. It is:
+
+| Property | The image is... |
+|---|---|
+| Size | The **same size** as the object |
+| Distance | The **same distance behind** the mirror as the object is in front |
+| Type | **Virtual**: no light really goes behind the mirror, so it cannot be put on a screen |
+| Way up | Upright (the same way up) |
+| Left and right | Laterally inverted (left and right are swapped) |
+
+**Real-life example:** the word AMBULANCE is written backwards on the front of ambulances. In a driver's mirror, the reflection swaps it back, so the driver can read it.
+
+## Extended and O Level: drawing the image
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+![A ray diagram for a plane mirror: an object 3 cm in front of the mirror, its image 3 cm behind, two rays from the object reflecting into the eye, and dashed lines tracing those rays back to the image](/images/physics/3-2-1-image.svg)
+
+1. Draw the object and the mirror.
+2. Mark the image point the **same distance behind** the mirror, on a line at 90° to it.
+3. Draw two straight lines from the image point to the eye. The parts **behind** the mirror are **dashed** (no real light goes there).
+4. Where each line meets the mirror, draw a solid ray from the object to that point. These are the real rays.
+5. Check with a protractor: for each ray, the angle of incidence equals the angle of reflection.
+
+**Problem:** You stand 2.0 m in front of a plane mirror. How far are you from your image? You then walk 0.5 m towards the mirror. How far are you from your image now?
+
+1. The image is 2.0 m behind the mirror, so you are 2.0 + 2.0 = 4.0 m from your image.
+2. After walking: you are 1.5 m from the mirror, and the image is 1.5 m behind it.
+3. Distance = 1.5 + 1.5 = 3.0 m.
+
+**Answer:** 4.0 m, then 3.0 m
+
+## Common mistakes
+
+- Measuring angles from the mirror instead of from the **normal**.
+- Drawing the image closer to the mirror than the object.
+- Drawing the construction lines behind the mirror as solid. They must be **dashed**.
+- Forgetting the arrows on rays.
+
+## Exam tips
+
+- Use a ruler and a sharp pencil. Mark angles clearly with arcs.
+- Learn the image properties: same size, same distance, virtual, upright, laterally inverted.`,
+  "3.2.2": `## What you need to know
+
+- What the **normal**, the **angle of incidence** and the **angle of refraction** are.
+- How light bends when it goes **into** and **out of** a transparent block, and the experiment to show it.
+- What the **critical angle** is, and what **total internal reflection** is, with examples.
+- Extended and O Level: **refractive index**, **n = sin i ÷ sin r**, **n = 1 ÷ sin c**, and **optical fibres**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Refraction | Light changing direction when it goes from one material into another, because its speed changes |
+| Angle of refraction (r) | The angle between the refracted ray and the normal |
+| Optically denser | A material where light travels more slowly, such as glass compared with air |
+| Critical angle (c) | The angle of incidence inside the denser material at which the angle of refraction is 90° |
+| Total internal reflection | All the light reflects back inside the denser material, because the angle of incidence is bigger than the critical angle |
+| Refractive index (n) | A number that shows how much a material slows light and bends it |
+
+## How light refracts
+
+Light travels more **slowly** in glass and water than in air. When light crosses a boundary at an angle, the change of speed makes it change **direction**.
+
+| Light going... | It bends... | Example |
+|---|---|---|
+| From air **into** glass or water (speeds down) | **Towards** the normal | A ray entering a glass block |
+| From glass or water **into** air (speeds up) | **Away from** the normal | A ray leaving a glass block |
+| Along the normal (at 90° to the surface) | Not at all: it goes straight through | |
+
+### Experiment: refraction through a glass block
+
+![A ray of light entering a rectangular glass block: it bends towards the normal as it goes in, and away from the normal as it comes out, leaving parallel to the ray that went in](/images/physics/3-2-2-block.svg)
+
+1. Put a rectangular glass block on paper and draw round it.
+2. Shine a thin ray from a ray box at the block at an angle.
+3. Mark the ray going in and the ray coming out with crosses.
+4. Remove the block. Join the points to show the path through the block.
+5. Draw the **normals** where the ray enters and leaves.
+6. Measure the angle of incidence and the angle of refraction.
+7. Repeat with blocks of other shapes, such as a semicircular block or a triangular prism.
+
+> With a rectangular block, the ray that comes out is **parallel** to the ray that went in, but shifted to one side.
+
+**Real-life examples:**
+
+- A swimming pool looks **shallower** than it really is.
+- A straw in a glass of water looks **bent** where it enters the water.
+
+## Critical angle and total internal reflection
+
+When light goes from glass **into air**, it bends **away from** the normal. Make the angle inside the glass bigger and bigger:
+
+![A semicircular glass block with three rays. At a small angle the ray refracts out and a little reflects. At the critical angle the ray comes out along the flat surface. At a bigger angle all the light reflects back inside the block](/images/physics/3-2-2-tir.svg)
+
+| Angle of incidence inside the glass | What happens |
+|---|---|
+| **Less** than the critical angle | Most light refracts out into the air; a little reflects back inside (internal reflection) |
+| **Equal** to the critical angle | The refracted ray goes along the surface (angle of refraction = 90°) |
+| **More** than the critical angle | **All** the light reflects back inside: **total internal reflection** |
+
+For glass, the critical angle is about **42°**. For water it is about **49°**.
+
+**Total internal reflection only happens when:**
+
+1. Light is going from a **denser** material to a less dense one (such as glass to air).
+2. The angle of incidence is **bigger than the critical angle**.
+
+**Real-life examples:**
+
+- **Optical fibres** carry light signals for the internet and phone calls.
+- **Endoscopes** let doctors see inside the body through a thin bundle of fibres.
+- **Prisms in binoculars** and periscopes reflect light more clearly than mirrors.
+- **Diamonds sparkle** because light is totally internally reflected many times inside them.
+
+## Extended and O Level: refractive index and optical fibres
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### Refractive index
+
+> **n = sin i ÷ sin r**
+
+where i is the angle in air and r is the angle in the material.
+
+IGCSE Extended also defines the refractive index as the ratio of the **speeds** of light: n = speed of light in air (or a vacuum) ÷ speed of light in the material. Glass has n = 1.5, so light travels 1.5 times slower in glass: 3.0 × 10⁸ ÷ 1.5 = 2.0 × 10⁸ m/s.
+
+**Problem:** A ray enters glass with an angle of incidence of 40°. The angle of refraction is 25.4°. Find the refractive index.
+
+1. n = sin i ÷ sin r = sin 40° ÷ sin 25.4°.
+2. n = 0.643 ÷ 0.429.
+3. n = 1.50.
+
+**Answer:** 1.50
+
+### Critical angle and refractive index
+
+> **n = 1 ÷ sin c**, so **sin c = 1 ÷ n**
+
+**Problem:** Glass has a refractive index of 1.5. Find its critical angle.
+
+1. sin c = 1 ÷ 1.5 = 0.667.
+2. c = sin⁻¹ 0.667 = 41.8°.
+
+**Answer:** 41.8°
+
+**Problem:** Water has a refractive index of 1.33. Find its critical angle.
+
+1. sin c = 1 ÷ 1.33 = 0.752.
+2. c = sin⁻¹ 0.752 = 48.8°.
+
+**Answer:** 48.8°
+
+> A **bigger** refractive index gives a **smaller** critical angle. Diamond (n = 2.4) has a critical angle of only about 25°, which is why it sparkles so much.
+
+### Optical fibres
+
+![An optical fibre: a thin glass core with light zigzagging along it by total internal reflection at each side](/images/physics/3-2-2-fibre.svg)
+
+1. An optical fibre is a very thin strand of high-quality glass.
+2. Light enters one end and hits the side of the fibre at an angle **bigger than the critical angle**.
+3. It is **totally internally reflected**, again and again, all the way along, even round gentle bends.
+
+**Uses in telecommunications (phone calls, internet, cable TV):**
+
+| Advantage of optical fibres over copper cables |
+|---|
+| Carry much **more data** at the same time |
+| Signals lose less energy, so they travel **further** before they need boosting |
+| Not affected by electrical interference |
+| Lighter and thinner |
+| Harder to tap into, so more secure |
+
+## Common mistakes
+
+- Measuring angles from the surface instead of from the **normal**.
+- Saying light bends away from the normal going **into** glass. It bends **towards** the normal going in.
+- Saying total internal reflection happens going from air into glass. It only happens going from the **denser** material out.
+- Forgetting to set the calculator to **degrees**.
+
+## Exam tips
+
+- Learn the two conditions for total internal reflection word for word.
+- In ray diagrams, draw the normal as a dashed line at 90° to the surface.
+- For n = sin i ÷ sin r, make sure i is the angle in **air**.`,
+  "3.2.3": `## What you need to know
+
+- What **converging** and **diverging** lenses do to a parallel beam of light.
+- What the **focal length**, **principal axis** and **principal focus** are.
+- How to draw a **ray diagram** for a **real image** made by a converging lens.
+- How to describe an image: **enlarged, same size or diminished**; **upright or inverted**; **real or virtual**.
+- What a **virtual image** is.
+- Extended and O Level: ray diagrams for a **virtual image**, the **magnifying glass**, and how lenses **correct short and long sight**.
+- O Level only: **linear magnification**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Converging lens | A lens that is thicker in the middle. It bends light rays together |
+| Diverging lens | A lens that is thinner in the middle. It spreads light rays apart |
+| Principal axis | The line through the centre of the lens at 90° to it |
+| Principal focus (focal point, F) | The point where rays parallel to the principal axis meet (or seem to come from) after passing through the lens |
+| Focal length (f) | The distance from the centre of the lens to the principal focus |
+| Real image | An image where light rays really meet. It can be put on a screen |
+| Virtual image | An image where rays only seem to come from. It cannot be put on a screen |
+
+## Converging and diverging lenses
+
+![Two lenses: a converging lens bringing parallel rays together at the principal focus, and a diverging lens spreading parallel rays out so they seem to come from a principal focus in front of it](/images/physics/3-2-3-lenses.svg)
+
+| | Converging lens | Diverging lens |
+|---|---|---|
+| Shape | Thicker in the middle | Thinner in the middle |
+| What it does to parallel rays | Brings them together at the principal focus | Spreads them out, so they seem to come from the principal focus |
+| Uses | Cameras, the eye, magnifying glasses, projectors | Correcting short sight, door peepholes |
+
+A **fatter** (more curved) lens has a **shorter** focal length: it bends light more.
+
+## Ray diagrams for a converging lens
+
+Use two easy rays from the **top** of the object:
+
+1. A ray **parallel** to the principal axis. After the lens, it goes **through the principal focus F** on the other side.
+2. A ray through the **centre of the lens**. It goes **straight on** without bending.
+3. Where the two rays meet is the **top of the image**. Draw the image from the axis up (or down) to that point.
+
+![A ray diagram for a converging lens: an object 15 cm from the lens, which has a focal length of 5 cm. Two rays meet on the other side to form a real, inverted, diminished image 7.5 cm from the lens](/images/physics/3-2-3-real-image.svg)
+
+**Problem:** An object is 15 cm from a converging lens of focal length 5 cm. Describe the image.
+
+1. Draw the two rays as above. They meet 7.5 cm from the lens on the other side.
+2. The image is **upside down**, so it is **inverted**.
+3. It is **smaller** than the object, so it is **diminished**.
+4. Light rays really meet there, so it is **real** and can be put on a screen.
+
+**Answer:** real, inverted and diminished, 7.5 cm from the lens
+
+| Object distance | Image | Used in |
+|---|---|---|
+| More than 2f | Real, inverted, diminished | Camera, the eye |
+| Exactly 2f | Real, inverted, same size | Photocopier at 100% |
+| Between f and 2f | Real, inverted, enlarged | Projector |
+| Less than f | Virtual, upright, enlarged | Magnifying glass |
+
+### Virtual images
+
+If rays come out of a lens **spreading apart**, they never meet. But your eye traces them **back** to a point where they **seem** to come from. That point is a **virtual image**. You can see it by looking through the lens, but you cannot put it on a screen.
+
+## Extended and O Level: virtual images, magnifying glasses and eyesight
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### The magnifying glass
+
+When the object is **closer to the lens than the principal focus** (less than f), the rays come out spreading apart. Trace them back with dashed lines to find the image.
+
+![A magnifying glass ray diagram: an object 5 cm from a converging lens with a focal length of 10 cm. The two rays spread out after the lens, and dashed lines traced backwards meet at a larger, upright, virtual image on the same side as the object](/images/physics/3-2-3-magnifier.svg)
+
+1. Draw the parallel ray: after the lens it goes through F on the far side.
+2. Draw the ray through the centre: it goes straight on.
+3. These two rays **spread apart** after the lens. Extend them **backwards** with **dashed** lines.
+4. Where the dashed lines meet is the image: **virtual, upright and enlarged**, on the **same side** of the lens as the object.
+
+### Correcting eyesight
+
+![Short sight: rays from a distant object focus in front of the retina. A diverging lens in front of the eye spreads the rays a little so they focus on the retina. Long sight: rays from a near object would focus behind the retina; a converging lens brings them to focus on it](/images/physics/3-2-3-eye.svg)
+
+| Problem | What goes wrong | Corrected with |
+|---|---|---|
+| **Short sight** (cannot see far things clearly) | The eye focuses light from distant objects **in front of** the retina | A **diverging** lens |
+| **Long sight** (cannot see near things clearly) | The eye focuses light from near objects **behind** the retina | A **converging** lens |
+
+1. A diverging lens spreads the rays a little before they enter the eye, so the eye's lens brings them together further back, **on** the retina.
+2. A converging lens bends the rays together a little before they enter the eye, so they focus sooner, **on** the retina.
+
+## O Level only: linear magnification
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+> **linear magnification = image length ÷ object length**
+
+It has no unit. Bigger than 1 means the image is enlarged; less than 1 means it is diminished.
+
+**Problem:** An object 4.0 cm tall makes an image 2.0 cm tall. Find the linear magnification.
+
+1. Magnification = 2.0 ÷ 4.0.
+2. Magnification = 0.50.
+
+**Answer:** 0.50 (the image is half the size of the object)
+
+**Problem:** A magnifying glass makes a 1.5 cm insect look 4.5 cm long. Find the magnification.
+
+1. Magnification = 4.5 ÷ 1.5 = 3.0.
+
+**Answer:** 3.0
+
+## Common mistakes
+
+- Drawing the ray through the centre of the lens as bending. It goes **straight through**.
+- Calling every image made by a lens "real". When the object is closer than F, the image is **virtual**.
+- Drawing virtual rays as solid lines. Lines traced backwards must be **dashed**.
+- Mixing up the corrections: **diverging** for **short** sight, **converging** for **long** sight.
+
+## Exam tips
+
+- Always use a ruler, and draw the principal axis and both F points first.
+- Describe images with all three words: size (enlarged, same size or diminished), way up (upright or inverted) and type (real or virtual).
+- Real images are always inverted; virtual images from a single lens are always upright.`,
+  "3.2.4": `## What you need to know
+
+- How a glass **prism** splits white light into a **spectrum** of colours: **dispersion**.
+- The seven traditional colours in order of **frequency** and of **wavelength**.
+- Extended only: what **monochromatic** light is.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| White light | Light made of all the colours mixed together, such as sunlight |
+| Prism | A triangular block of glass |
+| Dispersion | White light splitting into its colours, because each colour refracts by a slightly different amount |
+| Spectrum | The band of colours from red to violet |
+| Monochromatic | Light of a single frequency (one colour) |
+
+## Dispersion by a prism
+
+![A ray of white light entering a triangular glass prism. It refracts at both faces and spreads out into a spectrum: red bends least and is at the top; violet bends most and is at the bottom](/images/physics/3-2-4-prism.svg)
+
+1. White light is a mixture of all the colours.
+2. When it enters the glass prism, it slows down and refracts.
+3. Each colour travels at a slightly different speed in glass, so each one bends by a **different amount**.
+4. **Violet bends the most**, and **red bends the least**.
+5. The colours spread out further as they leave the prism, making a **spectrum**.
+
+**Real-life example:** a **rainbow**. Raindrops act like tiny prisms. Sunlight is refracted and dispersed as it goes in and out of each drop, so the colours separate.
+
+## The seven colours
+
+| Colour | Wavelength | Frequency | How much it bends in a prism |
+|---|---|---|---|
+| Red | **Longest** | **Lowest** | Least |
+| Orange | | | |
+| Yellow | | | |
+| Green | | | |
+| Blue | | | |
+| Indigo | | | |
+| Violet | **Shortest** | **Highest** | Most |
+
+> A way to remember the order from red to violet: **R**ichard **O**f **Y**ork **G**ave **B**attle **I**n **V**ain (ROYGBIV).
+
+From red to violet, the **wavelength decreases** and the **frequency increases**.
+
+## Extended only: monochromatic light
+
+> **Extended only.** IGCSE Core and O Level students can skip from here to Common mistakes.
+
+Light of **one single frequency** is called **monochromatic** ("mono" means one, "chromatic" means colour).
+
+1. White light is **not** monochromatic: it has many frequencies.
+2. Light from a **laser** is very close to monochromatic.
+3. If monochromatic light goes through a prism, it bends but does **not** split up, because there is only one colour to bend.
+
+## Common mistakes
+
+- Saying red bends the most. **Violet** bends the most.
+- Saying the prism adds colour to the light. The colours were already in the white light; the prism only separates them.
+- Getting the order of frequency backwards. Red has the **lowest** frequency and the **longest** wavelength.
+
+## Exam tips
+
+- Learn ROYGBIV and which end has the higher frequency (violet).
+- In a prism diagram, bend the ray at **both** faces, and spread the colours more as they leave.`,
+  "3.3": `## What you need to know
+
+- The main regions of the **electromagnetic spectrum** in order of **frequency** and of **wavelength**.
+- That all electromagnetic waves travel at the **same high speed in a vacuum**.
+- Typical **uses** of each region, and the **harmful effects** of too much exposure.
+- IGCSE only: how **satellites** use microwaves.
+- Extended and O Level: the speed of electromagnetic waves, **3.0 × 10⁸ m/s**.
+- Extended only: how **mobile phones**, **Bluetooth** and **optical fibres** carry signals, and the difference between **digital** and **analogue** signals.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Electromagnetic (EM) wave | A transverse wave that can travel through a vacuum, such as light, radio or X-rays |
+| Electromagnetic spectrum | The whole family of EM waves, in order of frequency or wavelength |
+| Vacuum | Completely empty space, with no particles |
+| Ionising | Able to knock electrons out of atoms, which can damage cells |
+
+## The electromagnetic spectrum
+
+![The electromagnetic spectrum as a long bar: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays. An arrow shows frequency increasing from radio to gamma, and another shows wavelength increasing from gamma to radio](/images/physics/3-3-spectrum.svg)
+
+| Region | Wavelength | Frequency |
+|---|---|---|
+| Radio waves | **Longest** (metres to kilometres) | **Lowest** |
+| Microwaves | | |
+| Infrared | | |
+| Visible light | | |
+| Ultraviolet | | |
+| X-rays | | |
+| Gamma rays | **Shortest** (smaller than an atom) | **Highest** |
+
+> A way to remember the order: **R**abbits **M**ate **I**n **V**ery **U**nusual e**X**pensive **G**ardens (Radio, Microwaves, Infrared, Visible, Ultraviolet, X-rays, Gamma).
+
+All electromagnetic waves:
+
+1. Are **transverse** waves.
+2. Can travel through a **vacuum**.
+3. Travel at the **same speed** in a vacuum: the speed of light.
+
+## Uses of each region
+
+| Region | Typical uses |
+|---|---|
+| Radio waves | Radio and television broadcasting, astronomy (radio telescopes), RFID tags (contactless cards, shop security tags) |
+| Microwaves | Satellite television, mobile phones, microwave ovens |
+| Infrared | Electric grills and toasters, TV remote controls, intruder alarms, thermal imaging, optical fibres |
+| Visible light | Seeing, photography, lighting |
+| Ultraviolet | Security marking (invisible ink that glows under UV), detecting fake bank notes, sterilising water |
+| X-rays | Medical scanning (seeing broken bones), airport security scanners |
+| Gamma rays | Sterilising food and medical equipment, detecting and treating cancer |
+
+> O Level also lists **X-rays** and **gamma rays** for **detecting cracks in metal**, and **X-rays** for **killing cancer cells**.
+
+## Harmful effects of too much exposure
+
+| Region | Harmful effect |
+|---|---|
+| Microwaves | Internal heating of body cells (and soft tissue) |
+| Infrared | Skin burns |
+| Ultraviolet | Damage to surface cells and eyes, which can lead to **skin cancer** and eye conditions such as cataracts |
+| X-rays and gamma rays | **Mutation** or damage to cells in the body, which can lead to cancer |
+
+> The **higher the frequency**, the more energy the radiation carries, and the more dangerous it is. Ultraviolet, X-rays and gamma rays are **ionising**.
+
+**Real-life examples of staying safe:**
+
+- **Sunscreen** and sunglasses block ultraviolet.
+- Radiographers stand behind a **lead screen** when taking X-rays.
+- Microwave ovens have a **metal mesh** in the door to keep the microwaves in.
+
+## IGCSE only: satellites
+
+> **IGCSE only (Core and Extended).** O Level students can skip this section.
+
+Communication with satellites is mainly by **microwaves**, because they pass easily through the atmosphere.
+
+| Type of satellite | Used for |
+|---|---|
+| **Low orbit** satellites (close to Earth, moving across the sky) | Some satellite phones |
+| **Geostationary** satellites (high up, staying above the same point on Earth) | Some satellite phones, and direct broadcast satellite TV |
+
+A geostationary satellite takes exactly **24 hours** to orbit, the same time as the Earth takes to spin. So it always stays above the same place, and a satellite dish can point at it without moving.
+
+## Extended and O Level: the speed of electromagnetic waves
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+> Electromagnetic waves travel at **3.0 × 10⁸ m/s** in a vacuum, and at **approximately the same speed in air**.
+
+That is 300 000 km every second: light could go round the Earth more than 7 times in one second.
+
+**Problem:** A mobile phone uses microwaves with a frequency of 2.4 GHz. Find their wavelength.
+
+1. Change GHz to Hz: 2.4 GHz = 2.4 × 10⁹ Hz.
+2. λ = v ÷ f = (3.0 × 10⁸) ÷ (2.4 × 10⁹).
+3. λ = 0.125 m (12.5 cm).
+
+**Answer:** 0.125 m
+
+**Problem:** A radio station broadcasts at 100 MHz. Find the wavelength.
+
+1. 100 MHz = 1.0 × 10⁸ Hz.
+2. λ = (3.0 × 10⁸) ÷ (1.0 × 10⁸) = 3.0 m.
+
+**Answer:** 3.0 m
+
+## Extended only: communication and digital signals
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+### How each system sends signals
+
+| System | Wave used | Why |
+|---|---|---|
+| Mobile phones and wireless internet (wifi) | Microwaves | They can pass through some walls, and need only a **short aerial** to send and receive |
+| Bluetooth | Radio waves | They pass through walls, but are **weakened** by them, so the range is short |
+| Cable TV and high-speed broadband | Visible light or infrared in **optical fibres** | Glass is transparent to visible light and some infrared. These short wavelengths can carry data at a very **high rate** |
+
+> O Level lists Bluetooth under **microwaves**. In an exam, give the answer your own syllabus uses.
+
+### Digital and analogue signals
+
+![Two signals against time: an analogue signal that varies smoothly and can take any value, and a digital signal that switches between only two values, on and off](/images/physics/3-3-signals.svg)
+
+| | Analogue signal | Digital signal |
+|---|---|---|
+| Values | Can take **any** value, varying smoothly | Only **two** values: on and off (1 and 0) |
+| Example | The sound wave from your voice | Data in a computer or phone |
+
+**Sound** can be sent either way. A microphone gives an **analogue** signal; it can be changed into a **digital** signal (a stream of 1s and 0s) to send.
+
+**Benefits of digital signals:**
+
+1. A **higher rate** of data transmission: much more information per second.
+2. A **greater range**. Every signal picks up noise and gets weaker as it travels. A digital signal can be **regenerated** accurately (cleaned up and boosted) at points along the way, because it only needs to tell 1s from 0s. An analogue signal cannot be cleaned up, so the noise is boosted too.
+
+## Common mistakes
+
+- Getting the order wrong. Learn it from radio (lowest frequency) to gamma (highest frequency).
+- Saying different EM waves travel at different speeds in a vacuum. They all travel at the **same** speed.
+- Saying microwaves cause cancer. Too much microwave radiation causes **heating**; it is UV, X-rays and gamma rays that can cause cancer.
+- Forgetting to change MHz or GHz into Hz.
+
+## Exam tips
+
+- When asked for a use, give a **specific** one: "sterilising medical equipment", not just "medicine".
+- When asked for a danger, link it to the right region: UV and skin cancer, X-rays and gamma rays and cell mutation.
+- Remember: as frequency goes up, wavelength goes down, because the speed stays the same (v = fλ).`,
+  "3.4": `## What you need to know
+
+- That sound is made by **vibrating** objects, and that sound waves are **longitudinal**.
+- The range of human hearing: **20 Hz to 20 000 Hz**.
+- That sound needs a **medium** (a solid, liquid or gas) and cannot travel through a vacuum.
+- The speed of sound in air, about **330 to 350 m/s**, and how to **measure** it.
+- How **amplitude** affects **loudness**, and **frequency** affects **pitch**.
+- That an **echo** is reflected sound, and that **ultrasound** is sound above 20 kHz.
+- Extended and O Level: **compressions** and **rarefactions**, the speed of sound in solids, liquids and gases, and **uses of ultrasound**, including working out depths by **sonar**.
+- O Level only: **timbre** (sound quality) shown by oscilloscope traces.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Vibration | Moving quickly back and forth |
+| Medium | A material that sound can travel through: a solid, liquid or gas |
+| Pitch | How high or low a sound is |
+| Loudness | How loud or quiet a sound is |
+| Echo | A reflected sound wave |
+| Ultrasound | Sound with a frequency above 20 000 Hz (20 kHz), too high for humans to hear |
+| Compression | A region where the particles are squashed close together |
+| Rarefaction | A region where the particles are spread out |
+
+## How sound is made and travels
+
+All sounds come from something **vibrating**: a guitar string, a loudspeaker cone, your vocal cords.
+
+1. The vibrating object pushes and pulls on the air particles next to it.
+2. These particles push and pull on their neighbours, and so on.
+3. The vibration travels through the air as a **longitudinal** wave: the particles vibrate **back and forth** along the direction the sound travels.
+4. When the wave reaches your ear, it makes your eardrum vibrate, and you hear the sound.
+
+### Sound needs a medium
+
+![An electric bell ringing inside a glass jar on a vacuum pump. As the air is pumped out, the sound gets quieter and quieter, though you can still see the hammer hitting the bell](/images/physics/3-4-bell-jar.svg)
+
+1. An electric bell rings inside a sealed glass jar. You can hear it.
+2. A vacuum pump slowly removes the air from the jar.
+3. The sound gets **quieter and quieter**, even though you can still **see** the hammer hitting the bell.
+4. With almost no air left, you hear almost nothing.
+
+This shows that sound needs a **medium** to travel through and **cannot travel through a vacuum**. Light can, which is why you still see the bell.
+
+> In space there is no air, so astronauts cannot talk to each other directly. They use radios, which send electromagnetic waves.
+
+## Hearing range
+
+Humans can hear frequencies from about **20 Hz to 20 000 Hz** (20 kHz).
+
+1. Below 20 Hz is too low to hear (elephants use these low sounds).
+2. Above 20 000 Hz is **ultrasound**: too high for us to hear. Dogs and bats can hear some ultrasound.
+3. The upper limit falls as people get older.
+
+## Loudness and pitch
+
+![Oscilloscope traces of sound waves: a loud sound has a bigger amplitude than a quiet sound; a high-pitched sound has more waves on the screen (higher frequency) than a low-pitched sound](/images/physics/3-4-traces.svg)
+
+| Change | What you hear |
+|---|---|
+| Bigger **amplitude** | **Louder** sound |
+| Smaller amplitude | Quieter sound |
+| Higher **frequency** | **Higher pitch** |
+| Lower frequency | Lower pitch |
+
+**Real-life examples:** pluck a guitar string harder and it is louder (bigger amplitude). Press the string against a fret to make it shorter, and it vibrates faster, giving a higher note (higher frequency).
+
+## The speed of sound
+
+Sound travels at about **330 to 350 m/s** in air. That is much slower than light (3 × 10⁸ m/s). This is why you see lightning before you hear thunder, and see a firework burst before you hear the bang.
+
+### Experiment: measuring the speed of sound in air
+
+1. Two students stand a long, measured distance apart on a field, for example **500 m**, measured with a trundle wheel.
+2. One student bangs two blocks of wood together (or fires a starting pistol) above their head.
+3. The other student starts a stopwatch when they **see** the blocks hit, and stops it when they **hear** the bang.
+4. Light arrives almost instantly, so the time measured is how long the sound took.
+5. Speed = distance ÷ time.
+6. Repeat several times and take an **average**, to reduce the effect of reaction time.
+
+**Problem:** The students are 500 m apart. The average time is 1.5 s. Find the speed of sound.
+
+1. Speed = 500 ÷ 1.5.
+2. Speed = 333 m/s (to 3 s.f.).
+
+**Answer:** 333 m/s
+
+## Echoes
+
+An **echo** is a **reflected sound wave**. Hard, flat surfaces like walls and cliffs reflect sound well. Soft materials like curtains absorb it.
+
+**Problem:** A student stands 85 m from a tall wall and claps. The echo comes back 0.50 s later. Find the speed of sound.
+
+1. The sound goes **to** the wall and **back**: distance = 2 × 85 = 170 m.
+2. Speed = 170 ÷ 0.50 = 340 m/s.
+
+**Answer:** 340 m/s
+
+> With echoes, always **double** the distance to the wall. The sound makes a return trip.
+
+## Extended and O Level: compressions, speed in materials and ultrasound
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### Compressions and rarefactions
+
+![Air particles in a sound wave: bunched together at compressions and spread apart at rarefactions, with one wavelength marked from one compression to the next](/images/physics/3-4-compressions.svg)
+
+| Region | What the particles are doing | Pressure |
+|---|---|---|
+| **Compression** | Squashed close together | Higher than normal |
+| **Rarefaction** | Spread further apart | Lower than normal |
+
+One wavelength is the distance from one compression to the next.
+
+### Speed of sound in different materials
+
+| Material | Typical speed of sound |
+|---|---|
+| Air (gas) | About 340 m/s |
+| Water (liquid) | About 1500 m/s |
+| Steel (solid) | About 5000 m/s |
+
+Sound generally travels **fastest in solids**, slower in **liquids** and **slowest in gases**. The particles in solids are close together and strongly linked, so they pass on vibrations quickly.
+
+**Real-life example:** put your ear to a long metal railing while a friend taps the far end. You hear the tap twice: first through the metal, then a moment later through the air.
+
+### Uses of ultrasound
+
+| Use | How it works |
+|---|---|
+| **Medical scanning** (including scanning unborn babies) | Ultrasound pulses reflect from boundaries between soft tissues. The echoes build up a picture. It is safe, unlike X-rays |
+| **Non-destructive testing** | Ultrasound sent into metal reflects from hidden cracks, so faults are found without cutting the metal open |
+| **Sonar** | Ships send ultrasound pulses down and time the echoes from the seabed or from shoals of fish |
+| **Cleaning** (O Level) | Ultrasound vibrations shake dirt off delicate objects such as jewellery |
+
+### Sonar: working out a depth
+
+![A ship sending an ultrasound pulse down to the seabed and receiving the echo. The pulse travels down and back, so the depth is half the total distance](/images/physics/3-4-sonar.svg)
+
+> **depth = (speed × time) ÷ 2**
+
+**Problem:** A ship sends an ultrasound pulse to the seabed. The echo returns after 0.40 s. Sound travels at 1500 m/s in sea water. How deep is the sea?
+
+1. Total distance travelled = speed × time = 1500 × 0.40 = 600 m.
+2. The pulse went down **and back**, so depth = 600 ÷ 2 = 300 m.
+
+**Answer:** 300 m
+
+## O Level only: timbre
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+**Timbre** (said "tam-ber") is the **quality** of a sound. It is why a piano and a guitar playing the **same note** at the **same loudness** still sound different.
+
+1. On an oscilloscope, both notes have the **same frequency** (same number of waves on the screen) and the **same amplitude**.
+2. But the **shape** of the wave is different. A tuning fork gives a smooth, simple wave; a piano or a violin gives a more complicated shape.
+3. The different shapes come from extra, higher frequencies mixed in with the main note.
+
+## Common mistakes
+
+- Saying sound is transverse. Sound is **longitudinal**.
+- Forgetting to halve (or double) the distance in echo and sonar questions.
+- Saying sound travels through a vacuum. It needs a **medium**.
+- Mixing up loudness and pitch: **amplitude** sets loudness, **frequency** sets pitch.
+
+## Exam tips
+
+- Learn the numbers: 20 Hz to 20 000 Hz for hearing, 330 to 350 m/s in air, ultrasound above 20 kHz.
+- In the speed of sound experiment, say how you would make it accurate: large distance, repeat and average, measured with a trundle wheel.
+- For oscilloscope traces, count the waves on the screen to compare frequency, and compare the heights to compare amplitude.`,
 };
 
 export function getPhysicsNotes(topic: string): string | undefined {

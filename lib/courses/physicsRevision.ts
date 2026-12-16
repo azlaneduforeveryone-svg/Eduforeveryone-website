@@ -1871,6 +1871,589 @@ export const PHYSICS_REVISION: Record<string, TopicRevision> = {
         "back": "It traps air, a poor conductor, which cannot form convection currents."
       }
     ]
+  },
+  "3.1": {
+    "mindMap": {
+      "centre": "General properties of waves",
+      "branches": [
+        {
+          "label": "Waves",
+          "items": [
+            "Carry energy, not matter",
+            "Ropes, springs, water"
+          ]
+        },
+        {
+          "label": "Words",
+          "items": [
+            "Wavelength: crest to crest",
+            "Amplitude: rest to crest",
+            "Frequency: waves per second (Hz)"
+          ]
+        },
+        {
+          "label": "v = fλ",
+          "items": [
+            "Speed in m/s",
+            "f in Hz, λ in m"
+          ]
+        },
+        {
+          "label": "Types",
+          "items": [
+            "Transverse: light, water, S-waves",
+            "Longitudinal: sound, P-waves"
+          ]
+        },
+        {
+          "label": "Behaviour",
+          "items": [
+            "Reflection",
+            "Refraction: speed changes",
+            "Diffraction: spreads through gaps"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Gap about one wavelength: most diffraction",
+            "Longer wavelength diffracts more"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What do waves transfer?",
+        "back": "Energy, without transferring matter."
+      },
+      {
+        "front": "What is wavelength?",
+        "back": "The distance between two neighbouring crests (or matching points)."
+      },
+      {
+        "front": "What is amplitude?",
+        "back": "The biggest distance a point moves from its rest position."
+      },
+      {
+        "front": "What is frequency?",
+        "back": "The number of waves passing a point each second, in hertz."
+      },
+      {
+        "front": "Waves of 2.0 Hz have a wavelength of 1.5 m. Speed?",
+        "back": "3.0 m/s"
+      },
+      {
+        "front": "Sound at 340 m/s has a frequency of 170 Hz. Wavelength?",
+        "back": "2.0 m"
+      },
+      {
+        "front": "Describe a transverse wave and give an example.",
+        "back": "Vibrations at right angles to the direction of travel, such as light or water waves."
+      },
+      {
+        "front": "Describe a longitudinal wave and give an example.",
+        "back": "Vibrations along the direction of travel, such as sound."
+      },
+      {
+        "front": "What happens to water waves going into shallower water?",
+        "back": "They slow down and their wavelength gets shorter (they refract)."
+      },
+      {
+        "front": "(Extended and O Level) When is diffraction greatest?",
+        "back": "When the gap is about the same size as the wavelength."
+      },
+      {
+        "front": "(Extended and O Level) Why can you hear round a door but not see round it?",
+        "back": "Sound has a wavelength similar to the doorway, so it diffracts a lot; light's wavelength is tiny."
+      }
+    ]
+  },
+  "3.2.1": {
+    "mindMap": {
+      "centre": "Reflection of light",
+      "branches": [
+        {
+          "label": "Law",
+          "items": [
+            "Angle of incidence = angle of reflection",
+            "Measure from the normal"
+          ]
+        },
+        {
+          "label": "Plane mirror image",
+          "items": [
+            "Same size",
+            "Same distance behind",
+            "Virtual, upright",
+            "Left and right swapped"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Construct image behind mirror",
+            "Dashed lines behind mirror"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is the normal?",
+        "back": "A line at 90° to the surface where the ray hits it."
+      },
+      {
+        "front": "State the law of reflection.",
+        "back": "Angle of incidence = angle of reflection."
+      },
+      {
+        "front": "A ray hits a mirror at 30° to its surface. Angle of reflection?",
+        "back": "60°, measured from the normal."
+      },
+      {
+        "front": "Describe the image in a plane mirror.",
+        "back": "Same size, same distance behind the mirror, virtual, upright, laterally inverted."
+      },
+      {
+        "front": "Why is the image in a plane mirror virtual?",
+        "back": "No light really goes behind the mirror; it cannot be put on a screen."
+      },
+      {
+        "front": "(Extended and O Level) You stand 2.0 m from a mirror. How far are you from your image?",
+        "back": "4.0 m"
+      }
+    ]
+  },
+  "3.2.2": {
+    "mindMap": {
+      "centre": "Refraction of light",
+      "branches": [
+        {
+          "label": "Refraction",
+          "items": [
+            "Speed changes at a boundary",
+            "Into glass: towards normal",
+            "Out of glass: away from normal"
+          ]
+        },
+        {
+          "label": "Critical angle",
+          "items": [
+            "Refracted ray at 90°",
+            "Glass about 42°"
+          ]
+        },
+        {
+          "label": "Total internal reflection",
+          "items": [
+            "Denser to less dense",
+            "Angle bigger than critical angle"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "n = sin i ÷ sin r",
+            "n = 1 ÷ sin c",
+            "Optical fibres"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Why does light refract?",
+        "back": "Its speed changes when it goes into a different material."
+      },
+      {
+        "front": "Which way does light bend going from air into glass?",
+        "back": "Towards the normal."
+      },
+      {
+        "front": "What is the critical angle?",
+        "back": "The angle of incidence in the denser material where the angle of refraction is 90°."
+      },
+      {
+        "front": "Give the two conditions for total internal reflection.",
+        "back": "Light going from denser to less dense material, and angle of incidence bigger than the critical angle."
+      },
+      {
+        "front": "Give two uses of total internal reflection.",
+        "back": "Any two: optical fibres, endoscopes, prisms in binoculars or periscopes."
+      },
+      {
+        "front": "(Extended and O Level) i = 40°, r = 25.4°. Refractive index?",
+        "back": "1.50"
+      },
+      {
+        "front": "(Extended and O Level) Critical angle of glass with n = 1.5?",
+        "back": "41.8°"
+      },
+      {
+        "front": "(Extended and O Level) Give two advantages of optical fibres over copper cables.",
+        "back": "Any two: more data, less signal loss, no electrical interference, lighter, more secure."
+      }
+    ]
+  },
+  "3.2.3": {
+    "mindMap": {
+      "centre": "Thin lenses",
+      "branches": [
+        {
+          "label": "Lenses",
+          "items": [
+            "Converging: thicker middle",
+            "Diverging: thinner middle"
+          ]
+        },
+        {
+          "label": "Words",
+          "items": [
+            "Principal axis",
+            "Principal focus F",
+            "Focal length f"
+          ]
+        },
+        {
+          "label": "Ray diagram",
+          "items": [
+            "Parallel ray then through F",
+            "Centre ray goes straight"
+          ]
+        },
+        {
+          "label": "Images",
+          "items": [
+            "Real: rays meet, on a screen",
+            "Virtual: rays seem to come from"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Magnifying glass: object inside F",
+            "Short sight: diverging lens",
+            "Long sight: converging lens"
+          ]
+        },
+        {
+          "label": "O Level only",
+          "items": [
+            "Magnification = image ÷ object length"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What does a converging lens do to parallel rays?",
+        "back": "Brings them together at the principal focus."
+      },
+      {
+        "front": "What is the focal length?",
+        "back": "The distance from the centre of the lens to the principal focus."
+      },
+      {
+        "front": "Which two rays do you draw in a ray diagram?",
+        "back": "One parallel to the axis then through F, and one through the centre that goes straight on."
+      },
+      {
+        "front": "An object is beyond 2F of a converging lens. Describe the image.",
+        "back": "Real, inverted, diminished."
+      },
+      {
+        "front": "What is a virtual image?",
+        "back": "An image where rays only seem to come from; it cannot be put on a screen."
+      },
+      {
+        "front": "(Extended and O Level) Where must the object be for a magnifying glass?",
+        "back": "Closer to the lens than the principal focus."
+      },
+      {
+        "front": "(Extended and O Level) Which lens corrects short sight?",
+        "back": "A diverging lens."
+      },
+      {
+        "front": "(Extended and O Level) Which lens corrects long sight?",
+        "back": "A converging lens."
+      },
+      {
+        "front": "(O Level only) A 4.0 cm object gives a 2.0 cm image. Magnification?",
+        "back": "0.50"
+      }
+    ]
+  },
+  "3.2.4": {
+    "mindMap": {
+      "centre": "Dispersion of light",
+      "branches": [
+        {
+          "label": "Dispersion",
+          "items": [
+            "Prism splits white light",
+            "Each colour bends differently"
+          ]
+        },
+        {
+          "label": "Order",
+          "items": [
+            "ROYGBIV",
+            "Red: longest wavelength, lowest frequency",
+            "Violet: bends most"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "Monochromatic: one frequency",
+            "Lasers"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is dispersion?",
+        "back": "White light splitting into colours because each colour refracts by a different amount."
+      },
+      {
+        "front": "List the seven colours from red.",
+        "back": "Red, orange, yellow, green, blue, indigo, violet."
+      },
+      {
+        "front": "Which colour bends the most in a prism?",
+        "back": "Violet."
+      },
+      {
+        "front": "Which colour has the longest wavelength?",
+        "back": "Red."
+      },
+      {
+        "front": "Which colour has the highest frequency?",
+        "back": "Violet."
+      },
+      {
+        "front": "(Extended only) What is monochromatic light?",
+        "back": "Light of a single frequency."
+      }
+    ]
+  },
+  "3.3": {
+    "mindMap": {
+      "centre": "Electromagnetic spectrum",
+      "branches": [
+        {
+          "label": "Order",
+          "items": [
+            "Radio, micro, IR, visible",
+            "UV, X-rays, gamma",
+            "Frequency up, wavelength down"
+          ]
+        },
+        {
+          "label": "All EM waves",
+          "items": [
+            "Transverse",
+            "Travel through a vacuum",
+            "Same speed in a vacuum"
+          ]
+        },
+        {
+          "label": "Uses",
+          "items": [
+            "Radio: broadcasting",
+            "Microwaves: phones, satellite TV",
+            "UV: fake notes",
+            "Gamma: sterilising"
+          ]
+        },
+        {
+          "label": "Dangers",
+          "items": [
+            "Microwaves: internal heating",
+            "IR: burns",
+            "UV: skin cancer",
+            "X-rays, gamma: mutation"
+          ]
+        },
+        {
+          "label": "IGCSE only",
+          "items": [
+            "Satellites use microwaves",
+            "Geostationary: TV"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "3.0 × 10⁸ m/s"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "Digital: two values",
+            "Higher data rate, regenerated"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "List the EM spectrum from lowest frequency.",
+        "back": "Radio, microwaves, infrared, visible, ultraviolet, X-rays, gamma rays."
+      },
+      {
+        "front": "Which EM wave has the longest wavelength?",
+        "back": "Radio waves."
+      },
+      {
+        "front": "What do all EM waves have in common?",
+        "back": "Transverse, travel through a vacuum, same speed in a vacuum."
+      },
+      {
+        "front": "Give a use of ultraviolet.",
+        "back": "Any one: security marking, detecting fake bank notes, sterilising water."
+      },
+      {
+        "front": "Give a use of gamma rays.",
+        "back": "Sterilising food or medical equipment, or detecting and treating cancer."
+      },
+      {
+        "front": "What harm can too much ultraviolet do?",
+        "back": "Damage skin cells and eyes, leading to skin cancer and eye conditions."
+      },
+      {
+        "front": "What harm can X-rays and gamma rays do?",
+        "back": "Mutation or damage to body cells."
+      },
+      {
+        "front": "(IGCSE only) Which waves are used to talk to satellites?",
+        "back": "Microwaves."
+      },
+      {
+        "front": "(Extended and O Level) Speed of EM waves in a vacuum?",
+        "back": "3.0 × 10⁸ m/s"
+      },
+      {
+        "front": "(Extended and O Level) Wavelength of 2.4 GHz microwaves?",
+        "back": "0.125 m"
+      },
+      {
+        "front": "(Extended only) What is a digital signal?",
+        "back": "A signal with only two values, on and off (1 and 0)."
+      },
+      {
+        "front": "(Extended only) Give two benefits of digital signals.",
+        "back": "Higher data rate, and greater range because they can be regenerated accurately."
+      }
+    ]
+  },
+  "3.4": {
+    "mindMap": {
+      "centre": "Sound",
+      "branches": [
+        {
+          "label": "Sound",
+          "items": [
+            "From vibrations",
+            "Longitudinal",
+            "Needs a medium"
+          ]
+        },
+        {
+          "label": "Numbers",
+          "items": [
+            "Hearing: 20 to 20 000 Hz",
+            "Air: 330 to 350 m/s",
+            "Ultrasound above 20 kHz"
+          ]
+        },
+        {
+          "label": "Loudness and pitch",
+          "items": [
+            "Amplitude: loudness",
+            "Frequency: pitch"
+          ]
+        },
+        {
+          "label": "Echo",
+          "items": [
+            "Reflected sound",
+            "Double the distance"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Compressions and rarefactions",
+            "Solids fastest, gases slowest",
+            "Sonar: depth = vt ÷ 2"
+          ]
+        },
+        {
+          "label": "O Level only",
+          "items": [
+            "Timbre: wave shape"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "How is sound produced?",
+        "back": "By vibrating objects."
+      },
+      {
+        "front": "Is sound transverse or longitudinal?",
+        "back": "Longitudinal."
+      },
+      {
+        "front": "What is the range of human hearing?",
+        "back": "20 Hz to 20 000 Hz."
+      },
+      {
+        "front": "Why can sound not travel through space?",
+        "back": "It needs a medium; space is a vacuum."
+      },
+      {
+        "front": "What is the speed of sound in air?",
+        "back": "About 330 to 350 m/s."
+      },
+      {
+        "front": "What changes the loudness and the pitch of a sound?",
+        "back": "Amplitude changes loudness; frequency changes pitch."
+      },
+      {
+        "front": "What is an echo?",
+        "back": "A reflected sound wave."
+      },
+      {
+        "front": "A clap echoes off a wall 85 m away after 0.50 s. Speed of sound?",
+        "back": "340 m/s"
+      },
+      {
+        "front": "What is ultrasound?",
+        "back": "Sound above 20 kHz."
+      },
+      {
+        "front": "(Extended and O Level) What is a compression?",
+        "back": "A region where the particles are close together."
+      },
+      {
+        "front": "(Extended and O Level) Where does sound travel fastest: solid, liquid or gas?",
+        "back": "Solids."
+      },
+      {
+        "front": "(Extended and O Level) An echo returns after 0.40 s in water at 1500 m/s. Depth?",
+        "back": "300 m"
+      },
+      {
+        "front": "(O Level only) What is timbre?",
+        "back": "The quality of a sound, shown by the shape of the wave."
+      }
+    ]
   }
 };
 
