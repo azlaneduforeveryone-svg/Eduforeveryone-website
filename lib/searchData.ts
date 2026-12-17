@@ -1,3 +1,5 @@
+import { COURSE_STATS } from "@/lib/courses/courseStats";
+
 // Hand-written search entries (pages, tools, quizzes). The full site index,
 // with every course topic, surah and IELTS passage, is built in lib/search/buildIndex.ts.
 export interface SearchItem {
@@ -11,10 +13,10 @@ export interface SearchItem {
 
 export const SEARCH_DATA: SearchItem[] = [
   // ── Courses ───────────────────────────────────────────────────────────────
-  { title:"O Level and IGCSE Accounting", description:"Cambridge O Level Accounting 7707 and IGCSE Accounting 0452: all 28 syllabus topics with notes, flashcards and practice questions.", href:"/courses/accounting", category:"Course", emoji:"📊", tags:["accounting","o level","igcse","7707","0452","cambridge","double entry","ledger","financial statements"] },
-  { title:"O Level and IGCSE Biology", description:"Cambridge O Level Biology 5090 and IGCSE Biology 0610 (Core and Extended): 52 topics for 2026 to 2028 exams.", href:"/courses/biology", category:"Course",   emoji:"🧬", tags:["science","biology","o level","igcse","5090","0610","cambridge","cells","genetics"] },
-  { title:"O Level and IGCSE Mathematics", description:"Cambridge O Level Mathematics 4024 and IGCSE Mathematics 0580, Core and Extended.", href:"/courses/mathematics", category:"Course", emoji:"🧮", tags:["maths","math","mathematics","o level","igcse","4024","0580","cambridge","algebra","geometry"] },
-  { title:"O Level and IGCSE Physics", description:"Cambridge O Level Physics 5054 and IGCSE Physics 0625, Core and Extended. Notes are being added topic by topic.", href:"/courses/physics", category:"Course", emoji:"⚛️", tags:["physics","science","o level","igcse","5054","0625","cambridge","forces","electricity","waves","mechanics"] },
+  { title:"O Level and IGCSE Accounting", description:`Cambridge O Level Accounting 7707 and IGCSE Accounting 0452: all ${COURSE_STATS.accounting.topics} syllabus topics with notes, flashcards and ${COURSE_STATS.accounting.mcqs} practice questions.`, href:"/courses/accounting", category:"Course", emoji:"📊", tags:["accounting","o level","igcse","7707","0452","cambridge","double entry","ledger","financial statements"] },
+  { title:"O Level and IGCSE Biology", description:`Cambridge O Level Biology 5090 and IGCSE Biology 0610 (Core and Extended): ${COURSE_STATS.biology.topics} topics and ${COURSE_STATS.biology.mcqs} practice questions for 2026 to 2028 exams.`, href:"/courses/biology", category:"Course",   emoji:"🧬", tags:["science","biology","o level","igcse","5090","0610","cambridge","cells","genetics"] },
+  { title:"O Level and IGCSE Mathematics", description:`Cambridge O Level Mathematics 4024 (${COURSE_STATS.mathematics.oLevelTopics} topics) and IGCSE Mathematics 0580 (${COURSE_STATS.mathematics.topics} Extended topics), with ${COURSE_STATS.mathematics.mcqs} practice questions.`, href:"/courses/mathematics", category:"Course", emoji:"🧮", tags:["maths","math","mathematics","o level","igcse","4024","0580","cambridge","algebra","geometry"] },
+  { title:"O Level and IGCSE Physics", description:`Cambridge O Level Physics 5054 (${COURSE_STATS.physics.oLevelTopics} topics) and IGCSE Physics 0625 (${COURSE_STATS.physics.coreTopics} Core, ${COURSE_STATS.physics.extendedTopics} Extended topics).`, href:"/courses/physics", category:"Course", emoji:"⚛️", tags:["physics","science","o level","igcse","5054","0625","cambridge","forces","electricity","waves","mechanics"] },
   { title:"World War II",         description:"Causes, key events and lasting impact of World War 2.",                        href:"/courses/history-world-war-2",   category:"Course",   emoji:"🌍", tags:["history","ww2","world war","war","europe"] },
 
   // ── Notes ─────────────────────────────────────────────────────────────────

@@ -8,15 +8,14 @@ import HomeSearch from "@/components/home/HomeSearch";
 import HeroLogo from "@/components/home/HeroLogo";
 import { SURAH_META } from "@/lib/quranSurahMeta";
 import { PASSAGES } from "@/lib/ielts/readingData";
-import { ALL_O_LEVEL_TOPICS } from "@/lib/courses/accountingSyllabus";
-import { ALL_O_LEVEL_BIOLOGY_TOPICS } from "@/lib/courses/biologySyllabus";
+import { TOTAL_CAMBRIDGE_TOPICS } from "@/lib/courses/courseStats";
 import { QUANT_BANK } from "@/lib/gmat/quant";
 import { VERBAL_BANK } from "@/lib/gmat/verbal";
 import { DATA_INSIGHTS_BANK } from "@/lib/gmat/data-insights";
 
 export const metadata: Metadata = {
   title: "EduForEveryone: Free Courses, Exam Practice & Study Tools",
-  description: "Free courses and exam practice: Cambridge O Level, IELTS, GMAT, Quran and Islamic studies, plus study tools and quizzes. No fees, no sign-up.",
+  description: "Free courses and exam practice: Cambridge O Level and IGCSE, IELTS, GMAT, Quran and Islamic studies, plus study tools and quizzes. Studying needs no sign-up; free sign-in unlocks the AI tutor and progress across devices.",
   alternates: { canonical: "https://eduforeveryone.com" },
   openGraph: {
     title: "EduForEveryone: Free Courses, Exam Practice & Study Tools",
@@ -35,7 +34,7 @@ export const metadata: Metadata = {
 export default function HomePage() {
   const surahCount = SURAH_META.length;
   const passageCount = PASSAGES.length;
-  const oLevelTopicCount = ALL_O_LEVEL_TOPICS.length + ALL_O_LEVEL_BIOLOGY_TOPICS.length;
+  const oLevelTopicCount = TOTAL_CAMBRIDGE_TOPICS;
   const rawGmatCount = QUANT_BANK.items.length + VERBAL_BANK.items.length + DATA_INSIGHTS_BANK.items.length;
   const gmatDisplay = `${Math.floor(rawGmatCount / 100) * 100}+`;
 

@@ -144,7 +144,7 @@ export default function MathsHubClient({ sections }: MathsHubClientProps) {
                   {levelInfo.label} progress
                 </h2>
                 <p className="text-sm text-efe-muted">
-                  Showing the {totalTopics} topics in your syllabus. Topics are being added section by section, starting with Number.
+                  Showing the {totalTopics} topics in your syllabus. {allTopics.every((t) => t.hasNotes && t.hasQuiz) ? "Notes, flashcards and practice questions are ready for all topics." : "Missing steps are marked below."}
                 </p>
               </div>
               <div className="text-right">
@@ -304,7 +304,12 @@ function TopicRowCard({
             )}
             {!topic.hasNotes && (
               <span className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-efe-bg border border-efe-line text-efe-muted">
-                Coming soon
+                Notes (coming soon)
+              </span>
+            )}
+            {!topic.hasQuiz && (
+              <span className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-efe-bg border border-efe-line text-efe-muted">
+                MCQs (coming soon)
               </span>
             )}
           </div>
@@ -349,7 +354,7 @@ function ProgressCircle({
   if (status === "studied") {
     return (
       <span
-        title="Studied (video + notes done)"
+        title="Studied (notes done)"
         aria-label="Studied"
         className="w-6 h-6 rounded-full border-2 border-efe-accent bg-efe-accent-soft flex items-center justify-center flex-shrink-0"
       >

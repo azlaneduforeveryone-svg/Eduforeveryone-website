@@ -239,7 +239,11 @@ export default function TopicPageClient({
       <PageHeader
         eyebrow={`Accounting 7707 / 0452 · Section ${topicMeta.section} · Topic ${topicMeta.topic}`}
         title={`${topicMeta.topic} ${topicMeta.topicTitle}`}
-        description="Practice questions are available for every topic now. Notes and videos are being added."
+        description={
+          hasNotes
+            ? undefined
+            : "Practice questions are available for every topic now. Notes are being added."
+        }
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Courses", href: "/courses" },
@@ -347,7 +351,7 @@ export default function TopicPageClient({
                 What you will learn in {topicMeta.topic}
               </h2>
               <p className="text-sm text-efe-muted mt-1">
-                Read these goals and key words first, then watch the lesson.
+                Read these goals and key words first, then {hasVideo ? "watch the lesson." : "continue to the lesson."}
               </p>
             </div>
             <div className="max-w-none bg-efe-bg p-5 rounded-xl border border-efe-line">

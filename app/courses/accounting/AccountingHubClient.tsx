@@ -6,10 +6,7 @@ import PageHeader from "@/components/ui/PageHeader";
 import SectionHeader from "@/components/ui/SectionHeader";
 import HowItWorks, { type HowItWorksStep } from "@/components/courses/HowItWorks";
 import { useAuth } from "@/contexts/AuthContext";
-import {
-  type AccountingSectionMeta,
-  type AccountingTopicMeta,
-} from "@/lib/courses/accountingSyllabus";
+import type { AccountingHubSection, AccountingHubTopic } from "./page";
 import {
   type TopicProgress,
   computeTopicStatus,
@@ -30,7 +27,7 @@ const STEPS: HowItWorksStep[] = [
 ];
 
 interface AccountingHubClientProps {
-  sections: AccountingSectionMeta[];
+  sections: AccountingHubSection[];
 }
 
 export default function AccountingHubClient({ sections }: AccountingHubClientProps) {
@@ -140,7 +137,9 @@ export default function AccountingHubClient({ sections }: AccountingHubClientPro
                   Accounting Progress
                 </h2>
                 <p className="text-sm text-efe-muted">
-                  Practice questions are available for every topic now. Notes and videos are being added.
+                  {allTopics.every((t) => Boolean(t.notes))
+                    ? "Notes, mind maps, flashcards and practice questions are ready for all topics."
+                    : "Practice questions are available for every topic now. Notes are being added."}
                 </p>
               </div>
               <div className="text-right">
@@ -262,7 +261,7 @@ function TopicRowCard({
   topic,
   circleStatus,
 }: {
-  topic: AccountingTopicMeta;
+  topic: AccountingHubTopic;
   circleStatus: "not-started" | "studied" | "mastered";
 }) {
   const statusLabel =
@@ -280,11 +279,21 @@ function TopicRowCard({
       <div className="flex items-center gap-3.5 min-w-0">
         <ProgressCircle status={circleStatus} />
         <div className="min-w-0">
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <span className="text-xs font-bold px-2 py-0.5 rounded-md bg-efe-accent-soft text-efe-accent-ink">
               {topic.topic}
             </span>
             <span className="text-xs text-efe-muted">{statusLabel}</span>
+            {!topic.notes && (
+              <span className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-efe-bg border border-efe-line text-efe-muted">
+                Notes (coming soon)
+              </span>
+            )}
+            {!topic.hasQuiz && (
+              <span className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-efe-bg border border-efe-line text-efe-muted">
+                MCQs (coming soon)
+              </span>
+            )}
           </div>
           <h4 className="font-semibold text-sm sm:text-base text-efe-fg group-hover:text-efe-accent-ink transition-colors truncate mt-1">
             {topic.topicTitle}
@@ -327,7 +336,7 @@ function ProgressCircle({
   if (status === "studied") {
     return (
       <span
-        title="Studied (video + notes done)"
+        title="Studied (notes done)"
         aria-label="Studied"
         className="w-6 h-6 rounded-full border-2 border-efe-accent bg-efe-accent-soft flex items-center justify-center flex-shrink-0"
       >

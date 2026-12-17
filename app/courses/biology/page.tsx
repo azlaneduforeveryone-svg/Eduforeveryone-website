@@ -6,6 +6,7 @@ import {
 } from "@/lib/courses/biologySyllabus";
 import { getBiologyNotes } from "@/lib/courses/oLevelBiologyNotes";
 import { biologyMcqsByTopic } from "@/lib/courses/oLevelBiologyMcqs";
+import { COURSE_STATS } from "@/lib/courses/courseStats";
 import BiologyHubClient from "./BiologyHubClient";
 
 export interface BiologyHubTopic extends BiologyTopicMeta {
@@ -19,8 +20,7 @@ export interface BiologyHubSection extends Omit<BiologySectionMeta, "topics"> {
 
 export const metadata: Metadata = {
   title: "Cambridge O Level and IGCSE Biology (5090, 0610): Free Course | EduForEveryone",
-  description:
-    "One free course for Cambridge O Level Biology 5090 and IGCSE Biology 0610 (Core and Extended), exams 2026 to 2028: 52 topics with notes, mind maps, flashcards and practice questions for your syllabus.",
+  description: `One free course for Cambridge O Level Biology 5090 and IGCSE Biology 0610 (Core and Extended), exams 2026 to 2028: ${COURSE_STATS.biology.topics} topics with notes, mind maps, flashcards and ${COURSE_STATS.biology.mcqs} practice questions for your syllabus.`,
   alternates: {
     canonical: "https://eduforeveryone.com/courses/biology",
   },

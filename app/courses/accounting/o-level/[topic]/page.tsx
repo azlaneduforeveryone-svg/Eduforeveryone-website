@@ -33,7 +33,7 @@ export async function generateMetadata({
 
   return {
     title: `${meta.topic} ${topicTitle} | O Level and IGCSE Accounting | EduForEveryone`,
-    description: `Study Cambridge O Level Accounting 7707 and IGCSE Accounting 0452 Topic ${meta.topic}: ${topicTitle}. Watch the lesson, read concise syllabus notes, and test yourself with practice MCQs.`,
+    description: `Study Cambridge O Level Accounting 7707 and IGCSE Accounting 0452 Topic ${meta.topic}: ${topicTitle}. Read concise syllabus notes, study flashcards, and test yourself with practice MCQs.`,
     alternates: {
       canonical: `https://eduforeveryone.com/courses/accounting/o-level/${meta.slug}`,
     },

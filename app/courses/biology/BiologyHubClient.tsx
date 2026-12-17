@@ -135,7 +135,10 @@ export default function BiologyHubClient({ sections }: BiologyHubClientProps) {
         {/* Progress Bar */}
         <section id="o-level-5090" className="scroll-mt-20" aria-label="Course progress">
           <div className="efe-card p-6">
-            <LevelSwitch level={level} onChange={setLevel} className="mb-5 pb-5 border-b border-efe-line" />
+            <LevelSwitch level={level} onChange={setLevel} className="mb-3" />
+            <p className="text-xs text-efe-muted mb-5 pb-5 border-b border-efe-line">
+              Skip the boxes marked IGCSE only or IGCSE Extended only. Everything else is in your syllabus.
+            </p>
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 mb-3">
               <div>
                 <h2 className="text-lg font-bold font-display text-efe-fg">
@@ -143,8 +146,8 @@ export default function BiologyHubClient({ sections }: BiologyHubClientProps) {
                 </h2>
                 <p className="text-sm text-efe-muted">
                   {level === "olevel"
-                    ? "Notes, mind maps, flashcards and practice questions are ready for all topics. Videos and 3D models are coming soon."
-                    : "Notes mark the parts that are not in your syllabus, and quizzes only ask about your syllabus. Videos and 3D models are coming soon."}
+                    ? "Notes, mind maps, flashcards and practice questions are ready for all topics. 3D models are coming soon."
+                    : "Notes mark the parts that are not in your syllabus, and quizzes only ask about your syllabus. 3D models are coming soon."}
                 </p>
               </div>
               <div className="text-right">
@@ -315,7 +318,12 @@ function TopicRowCard({
             )}
             {!topic.hasNotes && (
               <span className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-efe-bg border border-efe-line text-efe-muted">
-                Coming soon
+                Notes (coming soon)
+              </span>
+            )}
+            {!topic.hasQuiz && (
+              <span className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-efe-bg border border-efe-line text-efe-muted">
+                MCQs (coming soon)
               </span>
             )}
           </div>
@@ -360,7 +368,7 @@ function ProgressCircle({
   if (status === "studied") {
     return (
       <span
-        title="Studied (video + notes done)"
+        title="Studied (notes done)"
         aria-label="Studied"
         className="w-6 h-6 rounded-full border-2 border-efe-accent bg-efe-accent-soft flex items-center justify-center flex-shrink-0"
       >

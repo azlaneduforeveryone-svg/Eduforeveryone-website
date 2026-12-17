@@ -3,6 +3,7 @@ import { getAllCourses, getAllSubjects } from '@/lib/data';
 import AdminCoursesSection from "@/components/AdminCoursesSection";
 import CoursesFilter from './CoursesFilter';
 import Link from 'next/link';
+import { COURSE_STATS } from "@/lib/courses/courseStats";
 import PageHeader from "@/components/ui/PageHeader";
 import SectionHeader from "@/components/ui/SectionHeader";
 
@@ -48,7 +49,7 @@ export default function CoursesPage() {
             </div>
             <h2 className="text-xl font-bold text-white mb-1">Cambridge O Level and IGCSE Accounting</h2>
             <p className="text-white/85 text-sm leading-relaxed">
-              One course for O Level 7707 and IGCSE 0452 (same syllabus content, exams from 2027). 28 topics across all 7 sections, with notes, mind maps, flashcards and 336 practice multiple-choice questions with option-by-option feedback.
+              One course for O Level 7707 and IGCSE 0452 (same syllabus content, exams from 2027). {COURSE_STATS.accounting.topics} topics across all {COURSE_STATS.accounting.sections} sections, with notes, mind maps, flashcards and {COURSE_STATS.accounting.mcqs} practice multiple-choice questions with option-by-option feedback.
             </p>
           </div>
           <div className="flex-shrink-0">
@@ -73,7 +74,7 @@ export default function CoursesPage() {
             </div>
             <h2 className="text-xl font-bold text-white mb-1">Cambridge O Level and IGCSE Biology</h2>
             <p className="text-white/85 text-sm leading-relaxed">
-              One course for O Level 5090 and IGCSE 0610 (Core and Extended), exams 2026 to 2028. 52 topics with notes, labelled diagrams, mind maps, flashcards and 641 exam-style practice questions, each tagged to your syllabus.
+              One course for O Level 5090 and IGCSE 0610 (Core and Extended), exams 2026 to 2028. {COURSE_STATS.biology.topics} topics with notes, labelled diagrams, mind maps, flashcards and {COURSE_STATS.biology.mcqs} exam-style practice questions, each tagged to your syllabus.
             </p>
           </div>
           <div className="flex-shrink-0">
@@ -98,7 +99,7 @@ export default function CoursesPage() {
             </div>
             <h2 className="text-xl font-bold text-white mb-1">Cambridge O Level and IGCSE Mathematics</h2>
             <p className="text-white/85 text-sm leading-relaxed">
-              One course for O Level 4024 and IGCSE 0580 (Core and Extended). 72 topics with plain English notes, real-life examples solved step by step, diagrams, mind maps, flashcards and 654 exam-style practice questions, each tagged to your syllabus.
+              One course for O Level 4024 ({COURSE_STATS.mathematics.oLevelTopics} topics) and IGCSE 0580 ({COURSE_STATS.mathematics.coreTopics} Core, {COURSE_STATS.mathematics.extendedTopics} Extended topics). Plain English notes, real-life examples solved step by step, diagrams, mind maps, flashcards and {COURSE_STATS.mathematics.mcqs} exam-style practice questions, each tagged to your syllabus.
             </p>
           </div>
           <div className="flex-shrink-0">
@@ -123,7 +124,7 @@ export default function CoursesPage() {
             </div>
             <h2 className="text-xl font-bold text-white mb-1">Cambridge O Level and IGCSE Physics</h2>
             <p className="text-white/85 text-sm leading-relaxed">
-              One course for O Level 5054 and IGCSE 0625 (Core and Extended). Plain English notes with labelled diagrams and real-life examples solved step by step. Sections 1 to 3 (motion, forces and energy, thermal physics, and waves) are ready. The other sections are being added.
+              One course for O Level 5054 ({COURSE_STATS.physics.oLevelTopics} topics) and IGCSE 0625 ({COURSE_STATS.physics.coreTopics} Core, {COURSE_STATS.physics.extendedTopics} Extended topics). Plain English notes with labelled diagrams and real-life examples solved step by step. Sections 1 to 3 (motion, forces and energy, thermal physics, and waves) are ready. The other sections are being added.
             </p>
           </div>
           <div className="flex-shrink-0">
