@@ -36,12 +36,13 @@ export default function CoursesPage() {
         {/* Cambridge O Level and IGCSE: every subject in one block */}
         <CambridgeCoursesSection />
 
-        {/* Other Courses */}
-        <SectionHeader
-          title="Other Courses"
-          description="Science, English, History and more."
-        />
-        <CoursesFilter courses={courses} subjects={subjects} />
+        {/* Other Courses: shown only when data/courses.json has courses */}
+        {courses.length > 0 && (
+          <>
+            <SectionHeader title="Other Courses" description="More free courses." />
+            <CoursesFilter courses={courses} subjects={subjects} />
+          </>
+        )}
       </div>
     </div>
   );

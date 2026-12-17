@@ -26,6 +26,17 @@ const nextConfig = {
         destination: "/courses/mathematics",
         permanent: true,
       },
+      // Old sample courses from the first build (removed Dec 2026).
+      {
+        source: "/courses/:old(english-essay-writing|history-world-war-1|history-world-war-2)",
+        destination: "/courses",
+        permanent: true,
+      },
+      {
+        source: "/courses/:old(english-essay-writing|history-world-war-1|history-world-war-2)/:path*",
+        destination: "/courses",
+        permanent: true,
+      },
       {
         source: "/courses/science-biology-cells",
         destination: "/courses/biology",
