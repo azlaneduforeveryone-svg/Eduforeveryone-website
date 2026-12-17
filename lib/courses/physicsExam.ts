@@ -1,6 +1,7 @@
 // Builds an exam-style multiple-choice paper from the Physics topic questions.
 // Pure functions, no React, so the paper logic can be tested on its own.
 import type { PhysicsMcq } from "./physicsMcqs";
+import { isFigureLabelOption } from "./accountingSyllabus";
 import {
   ALL_PHYSICS_TOPICS,
   inLevel,
@@ -50,6 +51,7 @@ const REFERS_TO_OTHER_OPTIONS =
 
 /** True when the options can be put in a new order without changing the meaning of the question. */
 export function canShuffleOptions(q: PhysicsMcq): boolean {
+  if (q.options.every(isFigureLabelOption)) return false; // "Graph 1" to "Graph 4" stay in order
   return !q.options.some((o) => REFERS_TO_OTHER_OPTIONS.test(o));
 }
 

@@ -143,8 +143,12 @@ import type { PhysicsMcq } from "./physicsMcqs";
 
 export type CourseMcq = AccountingMcq | BiologyMcq | MathsMcq | PhysicsMcq;
 
+// Options that only name parts of a figure ("Graph 1", "Diagram 3", "P") stay in order, as in printed papers.
+export const isFigureLabelOption = (s: string) => /^((Graph|Diagram|Symbol|Part|Point) \d+|[A-Z])$/.test(s.trim());
+
 export const shuffleQuestionOptions = <T extends CourseMcq>(q: T): T => {
   if (q.options.every(isNumericOption)) return q;
+  if (q.options.every(isFigureLabelOption)) return q;
   const order = shuffle([0, 1, 2, 3]);
   return {
     ...q,

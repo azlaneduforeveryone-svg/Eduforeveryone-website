@@ -13,6 +13,7 @@ import {
   type PhysicsTopicMeta,
 } from "@/lib/courses/physicsSyllabus";
 import { usePhysicsLevel } from "@/lib/courses/usePhysicsLevel";
+import McqFigure from "@/components/courses/physics/McqFigure";
 import LevelSwitch from "@/components/courses/physics/LevelSwitch";
 import { drawQuizFromPool } from "@/lib/courses/accountingSyllabus";
 import type { PhysicsMcq } from "@/lib/courses/physicsMcqs";
@@ -640,6 +641,7 @@ export default function TopicPageClient({
                         {q.question}
                       </p>
 
+                      <McqFigure figure={q.figure} />
                       {q.table && (
                         <div className="overflow-x-auto my-3 rounded-xl border border-efe-line">
                           <table className="w-full text-sm text-left border-collapse">

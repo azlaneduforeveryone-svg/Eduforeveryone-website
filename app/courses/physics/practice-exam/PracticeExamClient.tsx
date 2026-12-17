@@ -5,6 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import PageHeader from "@/components/ui/PageHeader";
 import LevelSwitch from "@/components/courses/physics/LevelSwitch";
+import McqFigure from "@/components/courses/physics/McqFigure";
 import { usePhysicsLevel } from "@/lib/courses/usePhysicsLevel";
 import { PHYSICS_LEVELS, PHYSICS_SECTIONS, numberFor } from "@/lib/courses/physicsSyllabus";
 import type { PhysicsMcq } from "@/lib/courses/physicsMcqs";
@@ -231,6 +232,8 @@ export default function PracticeExamClient() {
 
                 <p className="text-base font-semibold text-efe-fg leading-relaxed whitespace-pre-line">{x.q.question}</p>
 
+                <McqFigure figure={x.q.figure} />
+
                 {x.q.table && (
                   <div className="overflow-x-auto rounded-xl border border-efe-line">
                     <table className="w-full text-sm text-left border-collapse">
@@ -445,6 +448,7 @@ export default function PracticeExamClient() {
                       </span>
                     </div>
                     <p className="font-semibold text-efe-fg whitespace-pre-line">{x.q.question}</p>
+                    <McqFigure figure={x.q.figure} />
                     <ul className="space-y-2">
                       {x.q.options.map((opt, j) => {
                         const isAns = j === x.q.answer;

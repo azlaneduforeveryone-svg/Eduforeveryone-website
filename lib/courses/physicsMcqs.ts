@@ -11,6 +11,8 @@ export interface PhysicsMcq {
   /** Which syllabuses this question is for: O Level 5054, IGCSE 0625 Core, IGCSE 0625 Extended. */
   levels: ("olevel" | "core" | "extended")[];
   question: string;
+  /** A figure the student must read to answer (graph, diagram or circuit symbols). */
+  figure?: { src: string; alt: string };
   table?: McqTable;
   options: [string, string, string, string];
   optionFeedback: [string, string, string, string];
@@ -376,21 +378,25 @@ export const physicsMcqs: PhysicsMcq[] = [
       "core",
       "extended"
     ],
-    "question": "On a distance-time graph, what does a horizontal (flat) line show?",
+    "question": "The distance-time graph shows a cyclist's journey in three parts, P, Q and R. In which part is the cyclist not moving?",
+    "figure": {
+      "src": "/images/physics/mcq/q-1-2-dt.svg",
+      "alt": "Distance against time. Part P rises steeply from 0 to 300 m in the first 20 s. Part Q is flat at 300 m from 20 s to 35 s. Part R rises more gently from 300 m to 500 m between 35 s and 60 s."
+    },
     "options": [
-      "The object is moving at a steady speed.",
-      "The object is speeding up.",
-      "The object is falling.",
-      "The object is not moving."
+      "Part P",
+      "Part Q",
+      "Part R",
+      "None of the parts"
     ],
     "optionFeedback": [
-      "A steady speed gives a straight sloping line.",
-      "Speeding up gives a curve that gets steeper.",
-      "The graph shows distance, not height.",
-      "Correct. The distance does not change, so the object is at rest."
+      "P is the steepest part, so the cyclist is moving fastest there.",
+      "Correct. The line is flat, so the distance is not changing.",
+      "R slopes upwards, so the cyclist is still moving (more slowly than in P).",
+      "Part Q is flat, so the cyclist is stopped there."
     ],
-    "answer": 3,
-    "explanation": "On a distance-time graph, a flat line means the distance is not changing: the object is stationary. The steeper the line, the faster the object.",
+    "answer": 1,
+    "explanation": "A flat line on a distance-time graph means the distance is not changing, so the object is at rest. The steeper the line, the faster the object.",
     "difficulty": "easy",
     "type": "diagram"
   },
@@ -403,21 +409,25 @@ export const physicsMcqs: PhysicsMcq[] = [
       "core",
       "extended"
     ],
-    "question": "How do you find the distance travelled from a speed-time graph?",
+    "question": "The speed-time graph shows a car's motion for 10 s. How far does the car travel in the 10 s?",
+    "figure": {
+      "src": "/images/physics/mcq/q-1-2-vt.svg",
+      "alt": "Speed against time. The speed rises steadily from 0 to 10 m/s in the first 4 s, then stays at 10 m/s until 10 s."
+    },
     "options": [
-      "Read the speed at the end of the journey.",
-      "Find the area under the graph.",
-      "Find the gradient of the graph.",
-      "Divide the final speed by the time."
+      "100 m",
+      "60 m",
+      "80 m",
+      "20 m"
     ],
     "optionFeedback": [
-      "The final speed does not give the distance.",
-      "Correct. Area under a speed-time graph equals distance travelled.",
-      "The gradient of a speed-time graph gives the acceleration.",
-      "This gives the average acceleration from rest, not the distance."
+      "This is the area of the whole 10 × 10 rectangle. For the first 4 s the area is a triangle.",
+      "This is only the steady part, from 4 s to 10 s.",
+      "Correct. Triangle ½ × 4 × 10 = 20 m, plus rectangle 6 × 10 = 60 m.",
+      "This is only the first 4 s."
     ],
-    "answer": 1,
-    "explanation": "The area under a speed-time graph is the distance travelled. For a rectangle or triangle, use the usual area formulas.",
+    "answer": 2,
+    "explanation": "Distance travelled = area under a speed-time graph. First 4 s: triangle ½ × 4 × 10 = 20 m. From 4 s to 10 s: rectangle 6 × 10 = 60 m. Total = 80 m.",
     "difficulty": "medium",
     "type": "diagram"
   },
@@ -2391,21 +2401,25 @@ export const physicsMcqs: PhysicsMcq[] = [
       "olevel",
       "extended"
     ],
-    "question": "A Sankey diagram for a lamp shows 100 J of electrical energy in, 20 J of light out and the rest as heat. How much energy goes to heat?",
+    "question": "The Sankey diagram shows the energy transfers in a lamp. How much energy is transferred to the surroundings by heating?",
+    "figure": {
+      "src": "/images/physics/mcq/q-1-7-1-sankey.svg",
+      "alt": "A Sankey diagram. 100 J of electrical energy goes in on the left. A narrow arrow labelled light, 20 J, goes off to the right. A wide arrow labelled heat, with the amount shown as a question mark, bends downwards."
+    },
     "options": [
-      "80 J",
       "20 J",
       "120 J",
-      "100 J"
+      "100 J",
+      "80 J"
     ],
     "optionFeedback": [
-      "Correct. 100 − 20 = 80 J, because energy is conserved.",
       "20 J is the light output.",
       "The outputs cannot add up to more than the input.",
-      "The light output must be taken away."
+      "The light output must be taken away from the input.",
+      "Correct. 100 − 20 = 80 J, because energy is conserved."
     ],
-    "answer": 0,
-    "explanation": "In a Sankey diagram, the widths of the output arrows add up to the input. Heat = 100 − 20 = 80 J.",
+    "answer": 3,
+    "explanation": "In a Sankey diagram, the output arrows add up to the input. Heat = 100 − 20 = 80 J. The heat arrow is also drawn much wider than the light arrow.",
     "difficulty": "medium",
     "type": "diagram"
   },
@@ -4207,21 +4221,25 @@ export const physicsMcqs: PhysicsMcq[] = [
       "olevel",
       "extended"
     ],
-    "question": "For a fixed mass of gas at constant temperature, what does a graph of pressure p against volume V look like?",
+    "question": "Which graph shows how the pressure p of a fixed mass of gas changes with its volume V at constant temperature?",
+    "figure": {
+      "src": "/images/physics/mcq/q-2-1-3-pv.svg",
+      "alt": "Graph 1: a straight line rising from the origin. Graph 2: a horizontal line. Graph 3: a curve that falls steeply at first and then levels off. Graph 4: a straight line falling to the V axis."
+    },
     "options": [
-      "A straight line through the origin",
-      "A horizontal line",
-      "A curve where p falls as V increases, with pV the same at every point",
-      "A straight line sloping upwards"
+      "Graph 1",
+      "Graph 2",
+      "Graph 3",
+      "Graph 4"
     ],
     "optionFeedback": [
-      "That would mean p increases with V.",
-      "That would mean p does not change with V.",
-      "Correct.",
-      "p falls as V increases."
+      "This shows p increasing with V. Squashing a gas into a smaller volume increases its pressure.",
+      "This shows p not changing with V.",
+      "Correct. pV is constant, so p falls as V rises, steeply at first.",
+      "A straight falling line would reach p = 0 at a certain volume; pV = constant gives a curve."
     ],
     "answer": 2,
-    "explanation": "pV = constant, so as V doubles, p halves. The graph is a curve that falls steeply at first and then levels off.",
+    "explanation": "At constant temperature pV = constant: doubling V halves p. The graph is a curve that falls steeply at first and then levels off.",
     "difficulty": "medium",
     "type": "diagram"
   },
@@ -6671,21 +6689,25 @@ export const physicsMcqs: PhysicsMcq[] = [
       "olevel",
       "extended"
     ],
-    "question": "To construct the image of a point in a plane mirror, where do you draw the image?",
+    "question": "An object O is in front of a plane mirror, as shown. At which point is its image formed?",
+    "figure": {
+      "src": "/images/physics/mcq/q-3-2-1-mirror.svg",
+      "alt": "A square grid with a vertical plane mirror. An object O is 3 squares in front of the mirror. Points are marked on the same line: W is 1.5 squares in front of the mirror, X is on the mirror, Y is 3 squares behind it and Z is 6 squares behind it."
+    },
     "options": [
-      "Behind the mirror, on the normal through the object, at the same distance as the object",
-      "On the mirror surface",
-      "In front of the mirror, nearer to it",
-      "Twice as far behind the mirror as the object is in front"
+      "W",
+      "X",
+      "Y",
+      "Z"
     ],
     "optionFeedback": [
-      "Correct.",
-      "The image is behind the mirror.",
-      "The image is behind the mirror.",
-      "It is the same distance, not twice."
+      "W is in front of the mirror. The image in a plane mirror is behind the mirror.",
+      "The image is not on the mirror surface: it is as far behind as O is in front.",
+      "Correct. O is 3 cm in front, so the image is 3 cm behind, on the same normal.",
+      "Z is 6 cm behind: twice the object distance."
     ],
-    "answer": 0,
-    "explanation": "The image lies on the line through the object at right angles to the mirror, the same distance behind as the object is in front. Reflected rays traced back meet there.",
+    "answer": 2,
+    "explanation": "The image in a plane mirror lies on the normal through the object, the same distance behind the mirror as the object is in front. O is 3 cm in front, so the image is at Y, 3 cm behind.",
     "difficulty": "medium",
     "type": "diagram"
   },
@@ -6966,18 +6988,18 @@ export const physicsMcqs: PhysicsMcq[] = [
     ],
     "question": "What does a converging lens do to a beam of light parallel to its principal axis?",
     "options": [
-      "Brings it to a focus at the principal focus",
+      "Leaves it parallel",
       "Spreads it out",
       "Reflects it back",
-      "Leaves it parallel"
+      "Brings it to a focus at the principal focus"
     ],
     "optionFeedback": [
-      "Correct.",
+      "A converging lens bends it to a point.",
       "A diverging lens does that.",
       "Lenses refract light.",
-      "A converging lens bends it to a point."
+      "Correct."
     ],
-    "answer": 0,
+    "answer": 3,
     "explanation": "A converging lens refracts a parallel beam so that it meets at the principal focus, on the other side of the lens.",
     "difficulty": "easy",
     "type": "concept"
@@ -7074,18 +7096,18 @@ export const physicsMcqs: PhysicsMcq[] = [
     ],
     "question": "What is a real image?",
     "options": [
-      "One that can be formed on a screen, because light rays actually meet there",
       "One that is always upright",
+      "One that can be formed on a screen, because light rays actually meet there",
       "One that is always larger than the object",
       "One seen in a plane mirror"
     ],
     "optionFeedback": [
-      "Correct.",
       "Real images from lenses are inverted.",
+      "Correct.",
       "Real images can be any size.",
       "That image is virtual."
     ],
-    "answer": 0,
+    "answer": 1,
     "explanation": "A real image is formed where rays actually meet, so it can be caught on a screen. A virtual image is where rays only appear to come from.",
     "difficulty": "medium",
     "type": "concept"
@@ -7099,21 +7121,25 @@ export const physicsMcqs: PhysicsMcq[] = [
       "core",
       "extended"
     ],
-    "question": "In a ray diagram for a converging lens, a ray from the top of the object travels parallel to the principal axis. Where does it go after the lens?",
+    "question": "A ray from the top of an object travels parallel to the principal axis towards a converging lens. Which dashed line shows its path after the lens?",
+    "figure": {
+      "src": "/images/physics/mcq/q-3-2-3-lens.svg",
+      "alt": "A converging lens on a principal axis, with a principal focus F marked on each side at the same distance. A ray from the top of an object travels parallel to the axis to the lens. Four dashed lines labelled P, Q, R and S show possible paths after the lens: P passes through the principal focus on the far side, Q carries straight on parallel to the axis, R bends upwards away from the axis, and S bends down gently and crosses the axis well beyond the principal focus."
+    },
     "options": [
-      "Through the centre of the lens without bending",
-      "Back towards the object",
-      "Parallel to the axis",
-      "Through the principal focus on the other side"
+      "P",
+      "Q",
+      "R",
+      "S"
     ],
     "optionFeedback": [
-      "That is the ray aimed at the centre.",
-      "Lenses do not reflect it back.",
-      "It is bent by the lens.",
-      "Correct."
+      "Correct. A ray parallel to the principal axis is refracted through the principal focus F on the far side.",
+      "A converging lens bends the ray; it does not carry straight on.",
+      "A converging lens bends rays towards the axis, not away from it.",
+      "S bends towards the axis but does not pass through the principal focus."
     ],
-    "answer": 3,
-    "explanation": "A ray parallel to the principal axis is refracted through the principal focus on the far side. A ray through the centre of the lens goes straight on.",
+    "answer": 0,
+    "explanation": "A ray parallel to the principal axis is refracted by a converging lens so that it passes through the principal focus on the other side of the lens.",
     "difficulty": "medium",
     "type": "diagram"
   },
@@ -8502,21 +8528,25 @@ export const physicsMcqs: PhysicsMcq[] = [
       "olevel",
       "extended"
     ],
-    "question": "Which way do electric field lines point around a single positive point charge?",
+    "question": "Which diagram shows the electric field around a positive point charge?",
+    "figure": {
+      "src": "/images/physics/mcq/q-4-2-1-charge.svg",
+      "alt": "Four diagrams, each with a positive charge in the middle. Diagram 1: straight lines with arrows pointing inwards towards the charge. Diagram 2: circles around the charge. Diagram 3: straight lines with arrows pointing outwards away from the charge. Diagram 4: parallel horizontal lines passing the charge."
+    },
     "options": [
-      "Inwards, towards the charge",
-      "In circles round the charge",
-      "Outwards, away from the charge",
-      "There are no field lines."
+      "Diagram 1",
+      "Diagram 2",
+      "Diagram 3",
+      "Diagram 4"
     ],
     "optionFeedback": [
-      "That is for a negative charge.",
-      "That is the magnetic field round a wire.",
-      "Correct.",
-      "A charge has an electric field."
+      "The lines point inwards. That is the field of a negative charge.",
+      "Circles are the shape of the magnetic field round a current-carrying wire.",
+      "Correct. The field lines point outwards, away from a positive charge.",
+      "Parallel lines show a uniform field, like the field between charged plates."
     ],
     "answer": 2,
-    "explanation": "The direction of an electric field is the direction of the force on a positive charge. Round a positive charge the lines point outwards; round a negative charge they point inwards.",
+    "explanation": "The direction of an electric field is the direction of the force on a positive charge. A positive charge pushes a positive charge away, so the lines point outwards.",
     "difficulty": "medium",
     "type": "diagram"
   },
@@ -8528,21 +8558,25 @@ export const physicsMcqs: PhysicsMcq[] = [
       "olevel",
       "extended"
     ],
-    "question": "What does the electric field between two parallel plates, one positive and one negative, look like?",
+    "question": "The diagram shows the field lines between two charged parallel plates, drawn without arrows. Which statement about the field is correct?",
+    "figure": {
+      "src": "/images/physics/mcq/q-4-2-1-plates.svg",
+      "alt": "A positively charged plate at the top and a negatively charged plate at the bottom. Straight, parallel, evenly spaced field lines run between them, drawn without arrows."
+    },
     "options": [
-      "Curved lines from the middle of one plate",
-      "Parallel, evenly spaced lines from the positive plate to the negative plate",
-      "Lines going from negative to positive",
-      "Circles between the plates"
+      "It points from the negative plate to the positive plate.",
+      "It points from the positive plate to the negative plate and has the same strength everywhere between them.",
+      "It is strongest next to the positive plate and weakest next to the negative plate.",
+      "It points along the plates, from left to right."
     ],
     "optionFeedback": [
-      "The field between the plates is uniform.",
-      "Correct.",
-      "Field lines go from positive to negative.",
-      "The lines go straight across."
+      "Field lines point the way a positive charge would be pushed: away from + and towards −.",
+      "Correct. Parallel, evenly spaced lines show a uniform field.",
+      "The lines are evenly spaced, so the field is the same strength everywhere.",
+      "The lines go across the gap, from one plate to the other."
     ],
     "answer": 1,
-    "explanation": "Between oppositely charged parallel plates the field is uniform: straight, parallel, evenly spaced lines from + to −.",
+    "explanation": "Between oppositely charged parallel plates the field is uniform: straight, parallel, evenly spaced lines pointing from the positive plate to the negative plate.",
     "difficulty": "medium",
     "type": "diagram"
   },
@@ -9218,20 +9252,24 @@ export const physicsMcqs: PhysicsMcq[] = [
       "olevel",
       "extended"
     ],
-    "question": "What does the I-V graph of a fixed resistor (at constant temperature) look like?",
+    "question": "Which I-V graph is for a fixed resistor at constant temperature?",
+    "figure": {
+      "src": "/images/physics/mcq/q-4-2-4-iv.svg",
+      "alt": "Graph 1: a curve through the origin that gets flatter as V increases. Graph 2: zero current until about 6 on the V axis, then rising steeply. Graph 3: a straight line through the origin. Graph 4: a horizontal line."
+    },
     "options": [
-      "A curve that gets flatter",
-      "Zero current for one direction, then rising steeply",
-      "A horizontal line",
-      "A straight line through the origin"
+      "Graph 1",
+      "Graph 2",
+      "Graph 3",
+      "Graph 4"
     ],
     "optionFeedback": [
-      "That is a filament lamp.",
-      "That is a diode.",
-      "That would mean no change in current.",
-      "Correct. Current is proportional to p.d."
+      "This curve gets flatter: a filament lamp, whose resistance rises as it heats up.",
+      "No current until a certain p.d., then a steep rise: a diode.",
+      "Correct. A straight line through the origin: the current is proportional to the p.d.",
+      "The same current whatever the p.d. does not describe a resistor."
     ],
-    "answer": 3,
+    "answer": 2,
     "explanation": "For a fixed resistor at constant temperature, current is proportional to p.d., so the I-V graph is a straight line through the origin.",
     "difficulty": "medium",
     "type": "diagram"
@@ -9618,21 +9656,25 @@ export const physicsMcqs: PhysicsMcq[] = [
       "core",
       "extended"
     ],
-    "question": "What does a circle with a cross inside it represent on a circuit diagram?",
+    "question": "Which symbol represents a lamp?",
+    "figure": {
+      "src": "/images/physics/mcq/q-4-3-1-symbols.svg",
+      "alt": "Symbol 1: a plain rectangle. Symbol 2: a long thin line and a short thick line side by side. Symbol 3: a rectangle with a line through its middle. Symbol 4: a circle with a cross inside."
+    },
     "options": [
-      "A cell",
-      "A resistor",
-      "A lamp",
-      "A switch"
+      "Symbol 1",
+      "Symbol 2",
+      "Symbol 3",
+      "Symbol 4"
     ],
     "optionFeedback": [
-      "A cell is a long and a short line.",
-      "A resistor is a rectangle.",
-      "Correct.",
-      "A switch is a break with a lever."
+      "This plain rectangle is a resistor.",
+      "A long line and a short thick line is a cell.",
+      "A rectangle with a line through it is a fuse.",
+      "Correct. A circle with a cross inside is a lamp."
     ],
-    "answer": 2,
-    "explanation": "A circle with a cross inside is the symbol for a lamp.",
+    "answer": 3,
+    "explanation": "A lamp is a circle with a cross inside. A resistor is a rectangle, a fuse is a rectangle with a line through it, and a cell is a long line and a short line.",
     "difficulty": "easy",
     "type": "diagram"
   },
@@ -9753,21 +9795,25 @@ export const physicsMcqs: PhysicsMcq[] = [
       "core",
       "extended"
     ],
-    "question": "Which component is drawn as a long line and a short line side by side?",
+    "question": "Which symbol represents a cell?",
+    "figure": {
+      "src": "/images/physics/mcq/q-4-3-1-symbols.svg",
+      "alt": "Symbol 1: a plain rectangle. Symbol 2: a long thin line and a short thick line side by side. Symbol 3: a rectangle with a line through its middle. Symbol 4: a circle with a cross inside."
+    },
     "options": [
-      "A lamp",
-      "A cell",
-      "A resistor",
-      "An ammeter"
+      "Symbol 1",
+      "Symbol 2",
+      "Symbol 3",
+      "Symbol 4"
     ],
     "optionFeedback": [
-      "A lamp is a circle with a cross.",
-      "Correct. The long line is the positive terminal.",
-      "A resistor is a rectangle.",
-      "An ammeter is a circle with A inside."
+      "This plain rectangle is a resistor.",
+      "Correct. A long thin line (positive) and a short thick line (negative).",
+      "A rectangle with a line through it is a fuse.",
+      "A circle with a cross inside is a lamp."
     ],
     "answer": 1,
-    "explanation": "A cell is a long thin line (positive) and a short thick line (negative). Several cells together make a battery.",
+    "explanation": "A cell is a long thin line (the positive terminal) next to a short thick line (the negative terminal). Several cells joined together make a battery.",
     "difficulty": "easy",
     "type": "diagram"
   },
@@ -11001,21 +11047,25 @@ export const physicsMcqs: PhysicsMcq[] = [
       "olevel",
       "extended"
     ],
-    "question": "When is the e.m.f. of a rotating-coil generator at its maximum?",
+    "question": "The graph shows the e.m.f. of an a.c. generator during one turn of its coil. At which points is the coil cutting the magnetic field lines fastest?",
+    "figure": {
+      "src": "/images/physics/mcq/q-4-5-2-emf.svg",
+      "alt": "The e.m.f. of an a.c. generator against time for one turn of the coil: a sine wave starting at zero. P is at the positive peak, Q is where it crosses zero halfway, R is at the negative peak and S is where it returns to zero at the end."
+    },
     "options": [
-      "When the plane of the coil is perpendicular to the field",
-      "When the plane of the coil is parallel to the field lines",
-      "When the coil stops",
-      "At every position equally"
+      "Q and S",
+      "P and R",
+      "P only",
+      "S only"
     ],
     "optionFeedback": [
-      "Then the sides move along the field lines and the e.m.f. is zero.",
-      "Correct. The sides cut field lines fastest.",
-      "A stopped coil gives no e.m.f.",
-      "The e.m.f. changes as it turns."
+      "The e.m.f. is zero there: the plane of the coil is at right angles to the field.",
+      "Correct. The e.m.f. is largest (positive or negative) when the plane of the coil is parallel to the field.",
+      "R is also a peak; the negative value only shows the e.m.f. has reversed direction.",
+      "The e.m.f. is zero at S."
     ],
     "answer": 1,
-    "explanation": "The e.m.f. is biggest when the coil's plane is parallel to the field, because its sides are cutting across field lines fastest. It is zero when the plane is perpendicular to the field.",
+    "explanation": "The e.m.f. is biggest when the sides of the coil cut field lines fastest, which is when the plane of the coil is parallel to the field: at the peaks P and R. It is zero at Q and S.",
     "difficulty": "medium",
     "type": "diagram"
   },
@@ -11027,21 +11077,25 @@ export const physicsMcqs: PhysicsMcq[] = [
       "olevel",
       "extended"
     ],
-    "question": "How many times does the e.m.f. of a simple a.c. generator become zero in one complete turn of the coil?",
+    "question": "The graph shows the output of an a.c. generator. Each complete cycle is one turn of the coil. How many turns does the coil make each second?",
+    "figure": {
+      "src": "/images/physics/mcq/q-4-5-2-period.svg",
+      "alt": "The e.m.f. of a generator against time from 0 to 40 ms. The wave starts at zero and completes one full cycle every 20 ms, so two complete cycles are shown."
+    },
     "options": [
-      "Once",
-      "Four times",
-      "Never",
-      "Twice"
+      "20",
+      "100",
+      "25",
+      "50"
     ],
     "optionFeedback": [
-      "It is zero twice per turn.",
-      "It is zero twice per turn.",
-      "It passes through zero as it reverses.",
-      "Correct."
+      "20 ms is the time for one turn (the period), not the number of turns.",
+      "This counts each half cycle as a turn.",
+      "One cycle takes 20 ms, not 40 ms.",
+      "Correct. Period = 20 ms = 0.020 s, so there are 1 ÷ 0.020 = 50 turns per second."
     ],
     "answer": 3,
-    "explanation": "In one turn the e.m.f. goes up to a peak, back to zero, down to a negative peak and back to zero. It is zero twice per turn (when the coil is perpendicular to the field).",
+    "explanation": "One complete cycle takes 20 ms (from 0 to 20 ms on the graph). Frequency = 1 ÷ period = 1 ÷ 0.020 = 50 Hz, so the coil makes 50 turns each second.",
     "difficulty": "medium",
     "type": "diagram"
   },
@@ -11210,21 +11264,25 @@ export const physicsMcqs: PhysicsMcq[] = [
       "core",
       "extended"
     ],
-    "question": "What is the shape of the magnetic field around a long straight wire carrying a current?",
+    "question": "A long straight wire carries a current into the page. Which diagram shows the shape of its magnetic field?",
+    "figure": {
+      "src": "/images/physics/mcq/q-4-5-3-wire.svg",
+      "alt": "Four diagrams, each with a wire seen end-on in the middle, carrying a current into the page. Diagram 1: straight lines pointing outwards from the wire. Diagram 2: loops like a bar magnet's field on each side. Diagram 3: parallel straight lines passing the wire. Diagram 4: circles centred on the wire, with arrows going clockwise."
+    },
     "options": [
-      "Straight lines parallel to the wire",
-      "Lines from one end of the wire to the other",
-      "Concentric circles around the wire",
-      "There is no field."
+      "Diagram 1",
+      "Diagram 2",
+      "Diagram 3",
+      "Diagram 4"
     ],
     "optionFeedback": [
-      "The lines go round the wire.",
-      "The field does not run along the wire.",
-      "Correct.",
-      "A current always makes a magnetic field."
+      "The field does not point straight out from the wire.",
+      "That loop shape is like a bar magnet's field, not a straight wire's.",
+      "The field goes round the wire, not straight past it.",
+      "Correct. The field lines are circles centred on the wire."
     ],
-    "answer": 2,
-    "explanation": "The field lines are circles centred on the wire, in planes at right angles to it.",
+    "answer": 3,
+    "explanation": "The magnetic field around a long straight wire is a set of concentric circles centred on the wire, in planes at right angles to it.",
     "difficulty": "easy",
     "type": "diagram"
   },
@@ -11237,21 +11295,25 @@ export const physicsMcqs: PhysicsMcq[] = [
       "core",
       "extended"
     ],
-    "question": "What does the magnetic field of a solenoid (a long coil) carrying a current look like?",
+    "question": "The diagram shows a solenoid carrying a current. At which point is the magnetic field strongest?",
+    "figure": {
+      "src": "/images/physics/mcq/q-4-5-3-solenoid.svg",
+      "alt": "A long coil of wire (a solenoid) carrying a current. Point P is inside the coil at its centre. Point Q is just outside the coil, beside its middle. Point R is well beyond one end. Point S is far above the coil."
+    },
     "options": [
-      "Circles round each end",
-      "Like the field of a bar magnet, with strong, nearly uniform field inside",
-      "No field inside, only outside",
-      "Straight lines outside only"
+      "P",
+      "Q",
+      "R",
+      "S"
     ],
     "optionFeedback": [
-      "The field outside looks like a bar magnet's.",
-      "Correct.",
-      "The field inside is strong.",
-      "The field is strongest inside."
+      "Correct. Inside the solenoid the field is strong and almost uniform.",
+      "Just outside the coil, beside it, the field is weak.",
+      "Beyond the end of the coil the field spreads out and gets weaker.",
+      "Far from the coil the field is very weak."
     ],
-    "answer": 1,
-    "explanation": "A solenoid's field is like a bar magnet's: one end is a north pole and the other a south pole. Inside, the field is strong and almost uniform.",
+    "answer": 0,
+    "explanation": "A solenoid's field is like a bar magnet's. Inside the coil the field lines are close together and parallel, so the field is strong and almost uniform. Outside it is much weaker.",
     "difficulty": "medium",
     "type": "diagram"
   },
@@ -13945,22 +14007,26 @@ export const physicsMcqs: PhysicsMcq[] = [
       "core",
       "extended"
     ],
-    "question": "On a decay curve, how do you find the half-life?",
+    "question": "The graph shows how the count rate from a radioactive sample changes with time. What is the half-life of the sample?",
+    "figure": {
+      "src": "/images/physics/mcq/q-5-2-4-decay.svg",
+      "alt": "Count rate in counts per minute against time in minutes, from 0 to 16 minutes, on a grid. The curve starts at 600 counts per minute and falls more and more slowly. It passes through 300 at 4 minutes, 150 at 8 minutes and 75 at 12 minutes."
+    },
     "options": [
-      "Measure the steepness at the start.",
-      "Read the time where the curve meets the time axis.",
-      "Find the time for the count rate to fall to half of any starting value.",
-      "Read the highest count rate."
+      "2 min",
+      "8 min",
+      "4 min",
+      "12 min"
     ],
     "optionFeedback": [
-      "That gives a rate, not the half-life.",
-      "The curve never quite reaches zero.",
-      "Correct.",
-      "That is only the starting value."
+      "At 2 min the count rate is about 420 counts/min, not 300.",
+      "In 8 min the count rate falls to a quarter (150 counts/min): that is two half-lives.",
+      "Correct. The count rate halves from 600 to 300 counts/min in 4 min.",
+      "In 12 min it falls to 75 counts/min: three half-lives."
     ],
     "answer": 2,
-    "explanation": "Pick any count rate, find when it has fallen to half that value, and read off the time taken. Repeat and average for accuracy.",
-    "difficulty": "easy",
+    "explanation": "Read the time for the count rate to halve: from 600 to 300 counts/min takes 4 min. Check: from 300 to 150 takes another 4 min.",
+    "difficulty": "medium",
     "type": "diagram"
   },
   {
