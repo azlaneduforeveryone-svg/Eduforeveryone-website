@@ -117,6 +117,9 @@ export default function BiologyHubClient({ sections }: BiologyHubClientProps) {
             >
               Start Biology
             </a>
+            <Link href="/courses/biology/practice-exam" className="efe-btn efe-btn-ghost-hero">
+              Practice exam
+            </Link>
           </div>
         }
       />

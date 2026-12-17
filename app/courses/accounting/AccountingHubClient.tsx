@@ -105,14 +105,9 @@ export default function AccountingHubClient({ sections }: AccountingHubClientPro
             >
               Start Accounting
             </a>
-            <button
-              type="button"
-              disabled
-              aria-disabled="true"
-              className="efe-btn efe-btn-ghost-hero opacity-80 cursor-not-allowed"
-            >
-              AS &amp; A Level 9706 (coming soon)
-            </button>
+            <Link href="/courses/accounting/practice-exam" className="efe-btn efe-btn-ghost-hero">
+              Practice exam
+            </Link>
           </div>
         }
       />
