@@ -6419,7 +6419,7 @@ You may be given a table of data about the planets and asked what it shows. Appr
 What the data shows:
 
 1. **Orbital period** increases with distance from the Sun. The further planets have a longer path **and** move more slowly.
-2. **Density**: the inner planets are dense (rock and metal, about 4 to 5.5 g/cm³); the outer planets have low density (mostly gas). Saturn would float on water!
+2. **Density**: the inner planets are dense (rock and metal, about 4 to 5.5 g/cm³); the outer planets have low density (mostly gas). Saturn would float on water! If a table gives density in kg/m³ instead, multiply g/cm³ by 1000: Earth is 5.5 g/cm³ = 5500 kg/m³ and water is 1.0 g/cm³ = 1000 kg/m³.
 3. **Surface temperature** generally falls with distance from the Sun. **Venus** breaks the pattern: it is hotter than Mercury because its thick carbon dioxide atmosphere traps heat.
 4. **Surface gravity** depends on the planet's **mass** (and size), not on its distance from the Sun. Mercury and Mars have the same surface gravity even though they are at very different distances.
 

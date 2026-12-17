@@ -8258,6 +8258,8 @@ export const physicsMcqs: PhysicsMcq[] = [
     "topic": "4.1",
     "level": "Physics 5054/0625",
     "levels": [
+      "olevel",
+      "core",
       "extended"
     ],
     "question": "Which is a good use of a permanent magnet rather than an electromagnet?",
@@ -8275,7 +8277,7 @@ export const physicsMcqs: PhysicsMcq[] = [
     ],
     "answer": 0,
     "explanation": "Permanent magnets suit jobs where the magnetism is always needed (fridge seals, compasses, loudspeakers). Electromagnets suit jobs that need switching on and off.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "type": "concept"
   },
   {
