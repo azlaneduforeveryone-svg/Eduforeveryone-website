@@ -6154,6 +6154,1865 @@ export const physicsMcqs: PhysicsMcq[] = [
     "explanation": "Conduction and convection need particles, so they cannot happen across a vacuum. The silvered surfaces reduce radiation, and the stopper reduces convection and evaporation at the top.",
     "difficulty": "hard",
     "type": "concept"
+  },
+  {
+    "id": "p-3.1-01",
+    "topic": "3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What do waves transfer?",
+    "options": [
+      "Matter only",
+      "Both energy and matter",
+      "Neither energy nor matter",
+      "Energy without transferring matter"
+    ],
+    "optionFeedback": [
+      "Waves do not carry matter from place to place.",
+      "Waves transfer energy without transferring matter.",
+      "Waves carry energy.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "A wave transfers energy from one place to another without moving matter along with it. For example, a floating cork bobs up and down but stays in the same place.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.1-02",
+    "topic": "3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is the amplitude of a wave?",
+    "options": [
+      "The distance between two crests",
+      "The number of waves passing a point each second",
+      "The maximum distance a point moves from its rest position",
+      "The speed of the wave"
+    ],
+    "optionFeedback": [
+      "That is the wavelength.",
+      "That is the frequency.",
+      "Correct.",
+      "That is the wave speed."
+    ],
+    "answer": 2,
+    "explanation": "Amplitude is the greatest displacement from the undisturbed (rest) position, for example from the middle to the top of a crest.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.1-03",
+    "topic": "3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A wave has a frequency of 50 Hz and a wavelength of 4.0 m. What is its speed?",
+    "options": [
+      "12.5 m/s",
+      "200 m/s",
+      "0.08 m/s",
+      "54 m/s"
+    ],
+    "optionFeedback": [
+      "This is 50 ÷ 4.0. v = f × λ.",
+      "Correct. v = 50 × 4.0 = 200 m/s.",
+      "This is 4.0 ÷ 50. v = f × λ.",
+      "Adding does not give speed."
+    ],
+    "answer": 1,
+    "explanation": "v = f × λ = 50 × 4.0 = 200 m/s.",
+    "difficulty": "easy",
+    "type": "calculation"
+  },
+  {
+    "id": "p-3.1-04",
+    "topic": "3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A water wave travels at 3.0 m/s with a frequency of 1.5 Hz. What is its wavelength?",
+    "options": [
+      "0.50 m",
+      "4.5 m",
+      "1.5 m",
+      "2.0 m"
+    ],
+    "optionFeedback": [
+      "This is f ÷ v. λ = v ÷ f.",
+      "This is v × f. λ = v ÷ f.",
+      "Check: 3.0 ÷ 1.5 = 2.0.",
+      "Correct. λ = 3.0 ÷ 1.5 = 2.0 m."
+    ],
+    "answer": 3,
+    "explanation": "Rearrange v = f × λ: λ = v ÷ f = 3.0 ÷ 1.5 = 2.0 m.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-3.1-05",
+    "topic": "3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "In a transverse wave, how do the particles move compared with the direction the wave travels?",
+    "options": [
+      "Parallel to it",
+      "At right angles to it",
+      "In circles only",
+      "They do not move."
+    ],
+    "optionFeedback": [
+      "That is a longitudinal wave.",
+      "Correct.",
+      "The key idea is at right angles.",
+      "The particles vibrate."
+    ],
+    "answer": 1,
+    "explanation": "In a transverse wave, the vibrations are at right angles to the direction of energy transfer. Light, other electromagnetic waves and water ripples are transverse.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.1-06",
+    "topic": "3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which is an example of a longitudinal wave?",
+    "options": [
+      "Sound in air",
+      "Light",
+      "Ripples on water",
+      "Radio waves"
+    ],
+    "optionFeedback": [
+      "Correct. The vibrations are along the direction of travel.",
+      "Light is transverse.",
+      "Water ripples are transverse.",
+      "All electromagnetic waves are transverse."
+    ],
+    "answer": 0,
+    "explanation": "Sound waves are longitudinal: the air particles vibrate backwards and forwards along the direction the wave travels.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.1-07",
+    "topic": "3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Water waves pass from deep water into shallow water and slow down. What is this change in speed and direction called?",
+    "options": [
+      "Reflection",
+      "Diffraction",
+      "Refraction",
+      "Dispersion"
+    ],
+    "optionFeedback": [
+      "Reflection is bouncing off a surface.",
+      "Diffraction is spreading through a gap or round an edge.",
+      "Correct.",
+      "Dispersion is splitting light into colours."
+    ],
+    "answer": 2,
+    "explanation": "Refraction is the change in speed (and often direction) when a wave passes into a different medium, or into water of a different depth.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.1-08",
+    "topic": "3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Water waves pass through a gap in a ripple tank. When do they spread out (diffract) the most?",
+    "options": [
+      "When the gap is about the same size as the wavelength",
+      "When the gap is much bigger than the wavelength",
+      "When the water is deeper",
+      "When the waves have a bigger amplitude"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Then they spread out only a little.",
+      "Depth affects speed, not how much they diffract.",
+      "Amplitude does not affect diffraction."
+    ],
+    "answer": 0,
+    "explanation": "Diffraction is greatest when the gap is about the same size as the wavelength. If the gap is much wider than the wavelength, there is little spreading.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.1-09",
+    "topic": "3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "When waves diffract through a gap, which property of the waves does NOT change?",
+    "options": [
+      "Their direction at the edges",
+      "The shape of the wavefronts",
+      "Their wavelength",
+      "The area they spread over"
+    ],
+    "optionFeedback": [
+      "Direction changes as they spread.",
+      "The wavefronts become curved.",
+      "Correct. Diffraction does not change wavelength or speed.",
+      "They spread over a bigger area."
+    ],
+    "answer": 2,
+    "explanation": "Diffraction changes the direction and shape of the wavefronts, but the wavelength, frequency and speed stay the same.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.1-10",
+    "topic": "3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why can you hear someone talking around a corner but not see them?",
+    "options": [
+      "Sound travels faster than light.",
+      "Light is absorbed by air.",
+      "Sound waves are transverse.",
+      "Sound wavelengths are similar to the size of a doorway, so sound diffracts a lot; light's tiny wavelength hardly diffracts."
+    ],
+    "optionFeedback": [
+      "Light is much faster.",
+      "Air is transparent to light.",
+      "Sound waves are longitudinal, and this is not the reason.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Sound has wavelengths of around a metre, similar to doorways, so it diffracts strongly round corners. Light has a wavelength far smaller than the gap, so it hardly diffracts.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.1-01",
+    "topic": "3.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is the law of reflection?",
+    "options": [
+      "The angle of incidence is bigger than the angle of reflection.",
+      "The angle of incidence equals the angle of reflection.",
+      "The angle of reflection is always 90°.",
+      "Light always reflects back along the same path."
+    ],
+    "optionFeedback": [
+      "They are equal.",
+      "Correct.",
+      "It depends on the angle of incidence.",
+      "Only when it hits along the normal."
+    ],
+    "answer": 1,
+    "explanation": "The angle of incidence equals the angle of reflection. Both are measured from the normal.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.1-02",
+    "topic": "3.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "From where are the angles of incidence and reflection measured?",
+    "options": [
+      "From the normal, a line at 90° to the mirror",
+      "From the surface of the mirror",
+      "From the horizontal",
+      "From the light source"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "The angles are measured from the normal.",
+      "The normal may not be horizontal.",
+      "The angles are measured at the mirror."
+    ],
+    "answer": 0,
+    "explanation": "Both angles are measured from the normal: the line drawn at right angles to the mirror where the ray hits it.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.1-03",
+    "topic": "3.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A ray hits a plane mirror with an angle of incidence of 35°. What is the angle of reflection?",
+    "options": [
+      "55°",
+      "70°",
+      "35°",
+      "145°"
+    ],
+    "optionFeedback": [
+      "This is 90 − 35, the angle to the mirror surface.",
+      "This is the angle between the two rays.",
+      "Correct. The angle of reflection equals the angle of incidence.",
+      "This has no meaning here."
+    ],
+    "answer": 2,
+    "explanation": "By the law of reflection, the angle of reflection = angle of incidence = 35°.",
+    "difficulty": "easy",
+    "type": "calculation"
+  },
+  {
+    "id": "p-3.2.1-04",
+    "topic": "3.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which word describes the image in a plane mirror?",
+    "options": [
+      "Real, so it can be caught on a screen",
+      "Magnified",
+      "Upside down",
+      "Virtual, so it cannot be formed on a screen"
+    ],
+    "optionFeedback": [
+      "The image cannot be formed on a screen.",
+      "It is the same size as the object.",
+      "It is the right way up.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "The image in a plane mirror is virtual (the light only appears to come from it), upright, the same size as the object, and laterally inverted.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.1-05",
+    "topic": "3.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A girl stands 2.0 m in front of a plane mirror. How far is she from her image?",
+    "options": [
+      "2.0 m",
+      "4.0 m",
+      "1.0 m",
+      "0 m"
+    ],
+    "optionFeedback": [
+      "This is the distance from the mirror to her image.",
+      "Correct. The image is 2.0 m behind the mirror.",
+      "The image is as far behind the mirror as she is in front.",
+      "Her image is behind the mirror."
+    ],
+    "answer": 1,
+    "explanation": "The image is the same distance behind the mirror as the object is in front: 2.0 m. So the distance from girl to image is 2.0 + 2.0 = 4.0 m.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.1-06",
+    "topic": "3.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why does the word AMBULANCE appear back to front on the front of an ambulance?",
+    "options": [
+      "So drivers ahead read it the right way round in their mirrors",
+      "To make it look bigger",
+      "Because it is easier to paint",
+      "So that pedestrians can read it easily"
+    ],
+    "optionFeedback": [
+      "Correct. A mirror image is laterally inverted.",
+      "Reversing letters does not change their size.",
+      "The reason is the mirror image.",
+      "Pedestrians see it reversed."
+    ],
+    "answer": 0,
+    "explanation": "A plane mirror image is laterally inverted (left and right swapped). Writing it reversed means it reads correctly in a driver's mirror.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.1-07",
+    "topic": "3.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How does the size of the image in a plane mirror compare with the object?",
+    "options": [
+      "Larger",
+      "Smaller",
+      "The same size",
+      "It depends on how far away the object is."
+    ],
+    "optionFeedback": [
+      "The image is the same size.",
+      "The image is the same size.",
+      "Correct.",
+      "A plane mirror image is always the same size."
+    ],
+    "answer": 2,
+    "explanation": "A plane mirror always forms an image the same size as the object.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.1-08",
+    "topic": "3.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A ray strikes a mirror at 25° to the mirror surface. What is the angle of reflection?",
+    "options": [
+      "25°",
+      "50°",
+      "115°",
+      "65°"
+    ],
+    "optionFeedback": [
+      "25° is measured from the surface, not the normal.",
+      "This is double the angle to the surface.",
+      "This has no meaning here.",
+      "Correct. Angle of incidence = 90 − 25 = 65°, so the angle of reflection is 65°."
+    ],
+    "answer": 3,
+    "explanation": "Angles are measured from the normal. 25° to the surface means 90 − 25 = 65° to the normal. The angle of reflection is also 65°.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-3.2.1-09",
+    "topic": "3.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A ray hits a plane mirror with an angle of incidence of 40°. What is the angle between the incident ray and the reflected ray?",
+    "options": [
+      "40°",
+      "80°",
+      "100°",
+      "50°"
+    ],
+    "optionFeedback": [
+      "This is only the angle of incidence.",
+      "Correct. 40° + 40° = 80°.",
+      "This is 180 − 80.",
+      "This is the angle to the mirror surface."
+    ],
+    "answer": 1,
+    "explanation": "The angle between the rays is the angle of incidence plus the angle of reflection: 40 + 40 = 80°.",
+    "difficulty": "hard",
+    "type": "calculation"
+  },
+  {
+    "id": "p-3.2.1-10",
+    "topic": "3.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "To construct the image of a point in a plane mirror, where do you draw the image?",
+    "options": [
+      "Behind the mirror, on the normal through the object, at the same distance as the object",
+      "On the mirror surface",
+      "In front of the mirror, nearer to it",
+      "Twice as far behind the mirror as the object is in front"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "The image is behind the mirror.",
+      "The image is behind the mirror.",
+      "It is the same distance, not twice."
+    ],
+    "answer": 0,
+    "explanation": "The image lies on the line through the object at right angles to the mirror, the same distance behind as the object is in front. Reflected rays traced back meet there.",
+    "difficulty": "medium",
+    "type": "diagram"
+  },
+  {
+    "id": "p-3.2.2-01",
+    "topic": "3.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A ray of light goes from air into a glass block at an angle. Which way does it bend?",
+    "options": [
+      "Away from the normal",
+      "Towards the normal",
+      "It does not bend.",
+      "It reflects back."
+    ],
+    "optionFeedback": [
+      "It bends towards the normal as it slows down.",
+      "Correct. Light slows down in glass.",
+      "It bends unless it hits along the normal.",
+      "Most of the light enters the glass."
+    ],
+    "answer": 1,
+    "explanation": "Light slows down when it enters glass, so it bends towards the normal.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.2-02",
+    "topic": "3.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A ray of light hits a glass block along the normal (at 90° to the surface). What happens?",
+    "options": [
+      "It passes straight through without bending.",
+      "It bends towards the normal.",
+      "It bends away from the normal.",
+      "It is totally internally reflected."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "It is already along the normal.",
+      "Rays along the normal do not bend.",
+      "That happens inside glass, at large angles."
+    ],
+    "answer": 0,
+    "explanation": "A ray travelling along the normal changes speed but not direction, so it goes straight through.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.2-03",
+    "topic": "3.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "When does total internal reflection happen?",
+    "options": [
+      "When light goes from air into glass at any angle",
+      "When light goes from glass into air at an angle less than the critical angle",
+      "When light hits a mirror",
+      "When light inside glass hits the surface at an angle bigger than the critical angle"
+    ],
+    "optionFeedback": [
+      "TIR happens going from glass into air.",
+      "Then it refracts out.",
+      "That is ordinary reflection.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Total internal reflection happens when light travelling in a denser material (such as glass) hits the boundary with a less dense material (such as air) at an angle greater than the critical angle.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.2-04",
+    "topic": "3.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is the critical angle?",
+    "options": [
+      "The angle of incidence inside glass that gives an angle of refraction of 90°",
+      "The angle at which light reflects from a mirror",
+      "The angle of incidence in air that gives the most bending",
+      "The angle between two mirrors"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "That is just the angle of reflection.",
+      "That is not the critical angle.",
+      "That is not related."
+    ],
+    "answer": 0,
+    "explanation": "The critical angle is the angle of incidence in the denser medium for which the refracted ray just skims along the surface (angle of refraction = 90°).",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.2-05",
+    "topic": "3.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why does a swimming pool look shallower than it really is?",
+    "options": [
+      "The water absorbs some light.",
+      "Light reflects off the bottom twice.",
+      "Light from the bottom bends away from the normal as it leaves the water.",
+      "Light speeds up in water."
+    ],
+    "optionFeedback": [
+      "Absorption does not change apparent depth.",
+      "That is not the reason.",
+      "Correct. So the bottom appears higher.",
+      "Light slows down in water."
+    ],
+    "answer": 2,
+    "explanation": "Light from the bottom bends away from the normal as it passes from water into air. Your eyes trace the rays back in straight lines, so the bottom appears higher than it is.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.2-06",
+    "topic": "3.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why does light bend when it enters glass from air at an angle?",
+    "options": [
+      "Glass is shiny.",
+      "Glass is heavier than air.",
+      "Light speeds up in glass.",
+      "Light changes speed as it crosses the boundary."
+    ],
+    "optionFeedback": [
+      "Shininess is about reflection.",
+      "Mass is not the reason.",
+      "It slows down.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Refraction happens because light changes speed when it passes from one material into another. It slows down in glass.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.2-07",
+    "topic": "3.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Light enters glass with an angle of incidence of 60° and an angle of refraction of 35°. What is the refractive index? (sin 60° = 0.87, sin 35° = 0.57)",
+    "options": [
+      "1.5",
+      "1.7",
+      "0.66",
+      "0.50"
+    ],
+    "optionFeedback": [
+      "Correct. n = 0.87 ÷ 0.57 = 1.5.",
+      "This uses 60 ÷ 35. Use the sines of the angles.",
+      "This is sin r ÷ sin i. n = sin i ÷ sin r.",
+      "This uses the wrong ratio."
+    ],
+    "answer": 0,
+    "explanation": "n = sin i ÷ sin r = 0.87 ÷ 0.57 = 1.5.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-3.2.2-08",
+    "topic": "3.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A type of glass has a refractive index of 1.5. What is its critical angle? (sin c = 1 ÷ n)",
+    "options": [
+      "30°",
+      "48°",
+      "42°",
+      "67°"
+    ],
+    "optionFeedback": [
+      "sin 30° = 0.50, but 1 ÷ 1.5 = 0.67.",
+      "This is the critical angle for water (n = 1.33).",
+      "Correct. sin c = 1 ÷ 1.5 = 0.67, so c = 42°.",
+      "0.67 is sin c, not c itself."
+    ],
+    "answer": 2,
+    "explanation": "sin c = 1 ÷ n = 1 ÷ 1.5 = 0.667. c = sin⁻¹ 0.667 = 42°.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-3.2.2-09",
+    "topic": "3.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "How does light travel along an optical fibre?",
+    "options": [
+      "By refraction through the sides",
+      "By total internal reflection at the inside surface",
+      "By diffraction round the bends",
+      "By conduction"
+    ],
+    "optionFeedback": [
+      "Light stays inside by reflection.",
+      "Correct.",
+      "It is reflected, not diffracted.",
+      "Conduction is a thermal transfer."
+    ],
+    "answer": 1,
+    "explanation": "Light hits the inside wall of the fibre at angles bigger than the critical angle, so it is totally internally reflected again and again along the fibre.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.2-10",
+    "topic": "3.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Which is a use of optical fibres?",
+    "options": [
+      "Making magnifying glasses",
+      "Storing electric charge",
+      "Heating water",
+      "Endoscopes for seeing inside the body, and high-speed internet cables"
+    ],
+    "optionFeedback": [
+      "Magnifiers use lenses.",
+      "Fibres carry light, not charge.",
+      "Fibres are not used for heating.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Optical fibres carry light by total internal reflection. They are used in endoscopes (medicine) and in telecommunications cables.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.3-01",
+    "topic": "3.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What does a converging lens do to a beam of light parallel to its principal axis?",
+    "options": [
+      "Brings it to a focus at the principal focus",
+      "Spreads it out",
+      "Reflects it back",
+      "Leaves it parallel"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "A diverging lens does that.",
+      "Lenses refract light.",
+      "A converging lens bends it to a point."
+    ],
+    "answer": 0,
+    "explanation": "A converging lens refracts a parallel beam so that it meets at the principal focus, on the other side of the lens.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.3-02",
+    "topic": "3.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What does a diverging lens do to a parallel beam of light?",
+    "options": [
+      "Focuses it to a point",
+      "Spreads it out as if it came from a point in front of the lens",
+      "Absorbs it",
+      "Turns it into colours"
+    ],
+    "optionFeedback": [
+      "That is a converging lens.",
+      "Correct.",
+      "Lenses refract light.",
+      "That is dispersion by a prism."
+    ],
+    "answer": 1,
+    "explanation": "A diverging lens spreads a parallel beam out. The rays seem to come from the principal focus on the same side as the light enters.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.3-03",
+    "topic": "3.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is the focal length of a lens?",
+    "options": [
+      "The diameter of the lens",
+      "The distance from the object to the lens",
+      "The distance from the centre of the lens to the principal focus",
+      "The thickness of the lens"
+    ],
+    "optionFeedback": [
+      "That is its width.",
+      "That is the object distance.",
+      "Correct.",
+      "Thickness is not focal length."
+    ],
+    "answer": 2,
+    "explanation": "The focal length is the distance from the optical centre of the lens to the principal focus.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.3-04",
+    "topic": "3.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "An object is placed far from a converging lens, more than twice the focal length away. What is the image like?",
+    "options": [
+      "Virtual, upright and enlarged",
+      "Real, upright and the same size",
+      "Real, inverted and diminished",
+      "There is no image."
+    ],
+    "optionFeedback": [
+      "That happens when the object is inside the focal length.",
+      "A real image from a single lens is inverted.",
+      "Correct. This is how a camera works.",
+      "An image forms beyond F."
+    ],
+    "answer": 2,
+    "explanation": "With the object beyond 2F, the image is real, inverted and diminished, between F and 2F on the other side.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.3-05",
+    "topic": "3.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is a real image?",
+    "options": [
+      "One that can be formed on a screen, because light rays actually meet there",
+      "One that is always upright",
+      "One that is always larger than the object",
+      "One seen in a plane mirror"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Real images from lenses are inverted.",
+      "Real images can be any size.",
+      "That image is virtual."
+    ],
+    "answer": 0,
+    "explanation": "A real image is formed where rays actually meet, so it can be caught on a screen. A virtual image is where rays only appear to come from.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.3-06",
+    "topic": "3.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "In a ray diagram for a converging lens, a ray from the top of the object travels parallel to the principal axis. Where does it go after the lens?",
+    "options": [
+      "Through the centre of the lens without bending",
+      "Back towards the object",
+      "Parallel to the axis",
+      "Through the principal focus on the other side"
+    ],
+    "optionFeedback": [
+      "That is the ray aimed at the centre.",
+      "Lenses do not reflect it back.",
+      "It is bent by the lens.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "A ray parallel to the principal axis is refracted through the principal focus on the far side. A ray through the centre of the lens goes straight on.",
+    "difficulty": "medium",
+    "type": "diagram"
+  },
+  {
+    "id": "p-3.2.3-07",
+    "topic": "3.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A converging lens is used as a magnifying glass. Where must the object be?",
+    "options": [
+      "Closer to the lens than the principal focus",
+      "Exactly at the principal focus",
+      "Beyond twice the focal length",
+      "Between F and 2F"
+    ],
+    "optionFeedback": [
+      "Correct. This gives a virtual, upright, enlarged image.",
+      "Then no image forms.",
+      "That gives a diminished real image.",
+      "That gives an enlarged real, inverted image."
+    ],
+    "answer": 0,
+    "explanation": "When the object is inside the focal length, the rays leaving the lens spread out. They seem to come from a virtual, upright, enlarged image on the same side as the object.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.3-08",
+    "topic": "3.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Which lens corrects short sight?",
+    "options": [
+      "Converging, because the eye focuses too far behind the retina",
+      "Diverging, because the eye focuses light from distant objects in front of the retina",
+      "Converging, because the eye cannot see near objects",
+      "No lens can correct it."
+    ],
+    "optionFeedback": [
+      "That describes long sight.",
+      "Correct.",
+      "That is long sight.",
+      "A diverging lens corrects it."
+    ],
+    "answer": 1,
+    "explanation": "In short sight, distant objects are focused in front of the retina. A diverging lens spreads the light a little so the eye focuses it on the retina.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.3-09",
+    "topic": "3.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A long-sighted person cannot see near objects clearly. Which lens corrects this?",
+    "options": [
+      "A plane mirror",
+      "A diverging lens",
+      "A prism",
+      "A converging lens"
+    ],
+    "optionFeedback": [
+      "Mirrors do not correct sight.",
+      "That corrects short sight.",
+      "A prism splits colours.",
+      "Correct. It adds converging power so near objects focus on the retina."
+    ],
+    "answer": 3,
+    "explanation": "In long sight, light from near objects would focus behind the retina. A converging lens bends the light more so it focuses on the retina.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.3-10",
+    "topic": "3.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "An object 2.0 cm tall forms an image 6.0 cm tall. What is the linear magnification?",
+    "options": [
+      "3.0",
+      "0.33",
+      "12",
+      "4.0"
+    ],
+    "optionFeedback": [
+      "Correct. 6.0 ÷ 2.0 = 3.0.",
+      "This is object ÷ image. Magnification = image length ÷ object length.",
+      "Multiplying does not give magnification.",
+      "Subtracting does not give magnification."
+    ],
+    "answer": 0,
+    "explanation": "Linear magnification = image length ÷ object length = 6.0 ÷ 2.0 = 3.0.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-3.2.4-01",
+    "topic": "3.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What happens when white light passes through a glass prism?",
+    "options": [
+      "It turns into a single colour.",
+      "It is split into a spectrum of colours.",
+      "It is totally absorbed.",
+      "It goes straight through unchanged."
+    ],
+    "optionFeedback": [
+      "It is split into many colours.",
+      "Correct. This is dispersion.",
+      "The light comes out of the prism.",
+      "It is refracted and split."
+    ],
+    "answer": 1,
+    "explanation": "A prism refracts the different colours in white light by different amounts, so they spread out into a spectrum. This is dispersion.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.4-02",
+    "topic": "3.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is the name for splitting white light into its colours?",
+    "options": [
+      "Reflection",
+      "Diffraction",
+      "Dispersion",
+      "Total internal reflection"
+    ],
+    "optionFeedback": [
+      "Reflection is bouncing off a surface.",
+      "Diffraction is spreading through a gap.",
+      "Correct.",
+      "That is reflection inside glass."
+    ],
+    "answer": 2,
+    "explanation": "Dispersion is the splitting of white light into a spectrum of colours, for example by a prism or by raindrops in a rainbow.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.4-03",
+    "topic": "3.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which colour of light is refracted most by a prism?",
+    "options": [
+      "Red",
+      "Green",
+      "Yellow",
+      "Violet"
+    ],
+    "optionFeedback": [
+      "Red is refracted least.",
+      "Green is in the middle.",
+      "Yellow is refracted less than violet.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Violet light is refracted (bent) the most and red light the least, so violet is at one edge of the spectrum and red at the other.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.4-04",
+    "topic": "3.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which list gives the colours of the spectrum in order of increasing frequency?",
+    "options": [
+      "Red, orange, yellow, green, blue, indigo, violet",
+      "Violet, indigo, blue, green, yellow, orange, red",
+      "Red, yellow, orange, green, blue, violet, indigo",
+      "Green, blue, red, violet, yellow, orange, indigo"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "This is decreasing frequency.",
+      "The order is mixed up.",
+      "The order is mixed up."
+    ],
+    "answer": 0,
+    "explanation": "Frequency increases from red to violet: red, orange, yellow, green, blue, indigo, violet.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.4-05",
+    "topic": "3.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which colour of visible light has the longest wavelength?",
+    "options": [
+      "Violet",
+      "Blue",
+      "Red",
+      "Green"
+    ],
+    "optionFeedback": [
+      "Violet has the shortest wavelength.",
+      "Blue has a short wavelength.",
+      "Correct.",
+      "Green is in the middle."
+    ],
+    "answer": 2,
+    "explanation": "Red has the longest wavelength (and lowest frequency) of visible light. Violet has the shortest wavelength (and highest frequency).",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.4-06",
+    "topic": "3.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How many traditional colours are in the visible spectrum?",
+    "options": [
+      "3",
+      "5",
+      "10",
+      "7"
+    ],
+    "optionFeedback": [
+      "There are seven traditional colours.",
+      "There are seven traditional colours.",
+      "There are seven traditional colours.",
+      "Correct. Red, orange, yellow, green, blue, indigo, violet."
+    ],
+    "answer": 3,
+    "explanation": "The seven traditional colours are red, orange, yellow, green, blue, indigo and violet.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.4-07",
+    "topic": "3.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How is a rainbow formed?",
+    "options": [
+      "Raindrops reflect only one colour each.",
+      "Sunlight is refracted and dispersed by raindrops.",
+      "Clouds give out coloured light.",
+      "The Sun gives out separate colours at different times."
+    ],
+    "optionFeedback": [
+      "Each raindrop disperses all the colours.",
+      "Correct.",
+      "Clouds do not produce colours.",
+      "Sunlight is white light."
+    ],
+    "answer": 1,
+    "explanation": "Raindrops act like tiny prisms: they refract and disperse sunlight, splitting it into a spectrum.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.4-08",
+    "topic": "3.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why does a prism split white light into colours?",
+    "options": [
+      "Each colour is refracted by a different amount.",
+      "The prism adds colours to the light.",
+      "The prism reflects each colour from a different face.",
+      "Only some colours can enter the glass."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "The colours are already in white light.",
+      "The splitting is due to refraction.",
+      "All colours enter."
+    ],
+    "answer": 0,
+    "explanation": "White light is a mixture of colours. Glass refracts each colour by a slightly different amount, so they spread apart.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.4-09",
+    "topic": "3.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "What is monochromatic light?",
+    "options": [
+      "White light",
+      "Light from the Sun",
+      "Light of a single frequency",
+      "Light that cannot be refracted"
+    ],
+    "optionFeedback": [
+      "White light contains many colours.",
+      "Sunlight contains many frequencies.",
+      "Correct.",
+      "It can be refracted."
+    ],
+    "answer": 2,
+    "explanation": "Monochromatic light has a single frequency (one colour). A laser gives nearly monochromatic light.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.2.4-10",
+    "topic": "3.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "Monochromatic red light passes through a prism. What comes out?",
+    "options": [
+      "A full spectrum of colours",
+      "Red light, refracted but not split into colours",
+      "Violet light",
+      "White light"
+    ],
+    "optionFeedback": [
+      "There is only one colour to start with.",
+      "Correct.",
+      "The frequency does not change.",
+      "Colours are not added."
+    ],
+    "answer": 1,
+    "explanation": "Monochromatic light has only one frequency, so the prism can bend it but there is nothing to split up.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.3-01",
+    "topic": "3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which region of the electromagnetic spectrum has the longest wavelength?",
+    "options": [
+      "Gamma rays",
+      "Radio waves",
+      "Visible light",
+      "X-rays"
+    ],
+    "optionFeedback": [
+      "Gamma rays have the shortest wavelength.",
+      "Correct.",
+      "Visible light is in the middle.",
+      "X-rays have a very short wavelength."
+    ],
+    "answer": 1,
+    "explanation": "In order of increasing wavelength: gamma, X-rays, ultraviolet, visible, infrared, microwaves, radio waves. Radio waves have the longest.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.3-02",
+    "topic": "3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What do all electromagnetic waves have in common?",
+    "options": [
+      "The same wavelength",
+      "The same frequency",
+      "They all travel at the same speed in a vacuum.",
+      "They are all visible."
+    ],
+    "optionFeedback": [
+      "Wavelength varies across the spectrum.",
+      "Frequency varies across the spectrum.",
+      "Correct.",
+      "Only visible light can be seen."
+    ],
+    "answer": 2,
+    "explanation": "All electromagnetic waves travel at the same high speed in a vacuum. They differ in wavelength and frequency.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.3-03",
+    "topic": "3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which type of electromagnetic radiation is used in TV remote controls?",
+    "options": [
+      "Infrared",
+      "Ultraviolet",
+      "Gamma rays",
+      "X-rays"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "UV is used for security marking.",
+      "Gamma rays are used to sterilise equipment.",
+      "X-rays are used in medical scans."
+    ],
+    "answer": 0,
+    "explanation": "TV remote controls send pulses of infrared to the television. Infrared is also used in grills, intruder alarms and thermal imaging.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.3-04",
+    "topic": "3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which electromagnetic radiation can cause skin cancer from too much exposure, for example from strong sunlight?",
+    "options": [
+      "Radio waves",
+      "Infrared",
+      "Microwaves",
+      "Ultraviolet"
+    ],
+    "optionFeedback": [
+      "Radio waves are not linked to skin cancer.",
+      "Infrared causes skin burns.",
+      "Microwaves heat body cells internally.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Too much ultraviolet damages surface cells and eyes and can lead to skin cancer and eye conditions such as cataracts.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.3-05",
+    "topic": "3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which use is matched to the correct region?",
+    "options": [
+      "Gamma rays: TV broadcasting",
+      "Radio waves: seeing broken bones",
+      "X-rays: airport security scanners",
+      "Ultraviolet: microwave ovens"
+    ],
+    "optionFeedback": [
+      "TV broadcasting uses radio waves.",
+      "That uses X-rays.",
+      "Correct.",
+      "Microwave ovens use microwaves."
+    ],
+    "answer": 2,
+    "explanation": "X-rays are used for medical images of bones and for airport security scanners.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.3-06",
+    "topic": "3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "core",
+      "extended"
+    ],
+    "question": "Which waves are used to communicate with satellites, for example for satellite TV?",
+    "options": [
+      "Microwaves",
+      "Ultraviolet",
+      "Sound waves",
+      "Gamma rays"
+    ],
+    "optionFeedback": [
+      "Correct. They pass through the atmosphere.",
+      "UV is absorbed by the atmosphere.",
+      "Sound cannot travel through space.",
+      "Gamma rays are not used for communication."
+    ],
+    "answer": 0,
+    "explanation": "Microwaves pass through the atmosphere, so they are used to send signals to and from satellites, including satellite TV and some satellite phones.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.3-07",
+    "topic": "3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What is the speed of electromagnetic waves in a vacuum?",
+    "options": [
+      "330 m/s",
+      "3.0 × 10⁸ m/s",
+      "3.0 × 10⁶ m/s",
+      "1500 m/s"
+    ],
+    "optionFeedback": [
+      "That is roughly the speed of sound in air.",
+      "Correct.",
+      "The power of ten is 8, not 6.",
+      "That is about the speed of sound in water."
+    ],
+    "answer": 1,
+    "explanation": "All electromagnetic waves travel at 3.0 × 10⁸ m/s in a vacuum, and approximately the same in air.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.3-08",
+    "topic": "3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A radio station broadcasts at a frequency of 1.0 × 10⁸ Hz. What is the wavelength? (speed = 3.0 × 10⁸ m/s)",
+    "options": [
+      "0.33 m",
+      "3.0 × 10¹⁶ m",
+      "30 m",
+      "3.0 m"
+    ],
+    "optionFeedback": [
+      "This is f ÷ v. λ = v ÷ f.",
+      "This multiplies instead of dividing.",
+      "Check the powers of ten: 10⁸ ÷ 10⁸ = 1.",
+      "Correct. λ = (3.0 × 10⁸) ÷ (1.0 × 10⁸) = 3.0 m."
+    ],
+    "answer": 3,
+    "explanation": "λ = v ÷ f = (3.0 × 10⁸) ÷ (1.0 × 10⁸) = 3.0 m.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-3.3-09",
+    "topic": "3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "What is the main advantage of digital signals over analogue signals?",
+    "options": [
+      "Noise picked up along the way can be removed, so the signal is clearer.",
+      "Digital signals can only have one value.",
+      "Analogue signals travel faster.",
+      "Digital signals do not need any energy."
+    ],
+    "optionFeedback": [
+      "Correct. Regenerated pulses stay as 0s and 1s.",
+      "They have two values, 0 and 1.",
+      "Both travel at the same speed in the same medium.",
+      "All signals carry energy."
+    ],
+    "answer": 0,
+    "explanation": "A digital signal has only two values. When it is amplified (regenerated), the noise is removed. Digital signals can also carry more information and be processed by computers.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.3-10",
+    "topic": "3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "Which waves are used by Bluetooth to connect a phone to wireless headphones?",
+    "options": [
+      "Gamma rays",
+      "Ultraviolet",
+      "Radio waves of low power",
+      "X-rays"
+    ],
+    "optionFeedback": [
+      "Gamma rays are dangerous and not used for this.",
+      "UV is not used for Bluetooth.",
+      "Correct. Low power keeps the range short.",
+      "X-rays are not used for communication."
+    ],
+    "answer": 2,
+    "explanation": "Bluetooth uses low-power radio waves. They pass through walls but are weakened by them, so the range is short: enough to connect nearby devices.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.4-01",
+    "topic": "3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is the range of frequencies that a healthy human can hear?",
+    "options": [
+      "20 Hz to 20 000 Hz",
+      "0 Hz to 100 Hz",
+      "2000 Hz to 200 000 Hz",
+      "20 kHz to 2 MHz"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "We can hear much higher frequencies.",
+      "The range is 20 Hz to 20 kHz.",
+      "These are ultrasound frequencies."
+    ],
+    "answer": 0,
+    "explanation": "Healthy young humans hear sounds from about 20 Hz to 20 000 Hz (20 kHz).",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.4-02",
+    "topic": "3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why can sound not travel through a vacuum?",
+    "options": [
+      "It is too slow.",
+      "Sound needs a medium (particles) to pass on its vibrations.",
+      "A vacuum absorbs sound.",
+      "Sound waves are transverse."
+    ],
+    "optionFeedback": [
+      "Speed is not the reason.",
+      "Correct.",
+      "A vacuum has nothing to absorb it.",
+      "Sound waves are longitudinal."
+    ],
+    "answer": 1,
+    "explanation": "Sound is passed on by particles vibrating. A vacuum has no particles, so sound cannot travel through it.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.4-03",
+    "topic": "3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A note is played more loudly but at the same pitch. What has changed?",
+    "options": [
+      "The frequency has increased.",
+      "The speed has increased.",
+      "The wavelength has increased.",
+      "The amplitude has increased."
+    ],
+    "optionFeedback": [
+      "That would raise the pitch.",
+      "The speed of sound in air does not change with loudness.",
+      "The wavelength stays the same at the same pitch.",
+      "Correct. Louder means a bigger amplitude."
+    ],
+    "answer": 3,
+    "explanation": "Loudness depends on amplitude. Pitch depends on frequency. A louder note at the same pitch has a bigger amplitude and the same frequency.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.4-04",
+    "topic": "3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A girl stands 170 m from a wall and claps. She hears the echo 1.0 s later. What is the speed of sound?",
+    "options": [
+      "170 m/s",
+      "85 m/s",
+      "340 m/s",
+      "680 m/s"
+    ],
+    "optionFeedback": [
+      "The sound travels to the wall and back: 340 m.",
+      "Multiply, do not halve, the distance.",
+      "Correct. Distance = 2 × 170 = 340 m in 1.0 s.",
+      "The time is for the round trip already."
+    ],
+    "answer": 2,
+    "explanation": "The echo travels to the wall and back: 2 × 170 = 340 m. Speed = 340 ÷ 1.0 = 340 m/s.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-3.4-05",
+    "topic": "3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is ultrasound?",
+    "options": [
+      "Sound above 20 000 Hz, too high for humans to hear",
+      "Very loud sound",
+      "Sound below 20 Hz",
+      "Light from the Sun"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Ultrasound is about frequency, not loudness.",
+      "That is infrasound.",
+      "Ultrasound is sound."
+    ],
+    "answer": 0,
+    "explanation": "Ultrasound is sound with a frequency above 20 kHz, the upper limit of human hearing.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.4-06",
+    "topic": "3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "During a storm you see lightning before you hear thunder. Why?",
+    "options": [
+      "Light travels much faster than sound.",
+      "Thunder is made later than lightning.",
+      "Sound travels faster than light.",
+      "Sound is reflected first."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "They are made at the same time.",
+      "Light is far faster.",
+      "That is not the reason."
+    ],
+    "answer": 0,
+    "explanation": "Light travels at 3 × 10⁸ m/s and sound at about 340 m/s in air, so the light arrives almost at once and the sound later.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.4-07",
+    "topic": "3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "In which medium does sound travel fastest?",
+    "options": [
+      "Air",
+      "A vacuum",
+      "Water",
+      "Steel"
+    ],
+    "optionFeedback": [
+      "Sound is slowest in gases.",
+      "Sound cannot travel in a vacuum.",
+      "Water is faster than air but slower than steel.",
+      "Correct. Sound is fastest in solids."
+    ],
+    "answer": 3,
+    "explanation": "Sound travels fastest in solids (about 5000 m/s in steel), slower in liquids (about 1500 m/s in water) and slowest in gases (about 340 m/s in air).",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.4-08",
+    "topic": "3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "In a sound wave, what is a compression?",
+    "options": [
+      "A region where the particles are pushed closer together",
+      "A region where the particles are spread further apart",
+      "The highest point of a transverse wave",
+      "The loudest part of a sound"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "That is a rarefaction.",
+      "That is a crest.",
+      "A compression is about particle spacing."
+    ],
+    "answer": 0,
+    "explanation": "In a longitudinal sound wave, compressions are regions where particles are closer together (higher pressure). Rarefactions are where they are further apart.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-3.4-09",
+    "topic": "3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A ship sends an ultrasound pulse to the sea bed. The echo returns after 0.80 s. Sound travels at 1500 m/s in water. How deep is the sea?",
+    "options": [
+      "1200 m",
+      "600 m",
+      "1875 m",
+      "300 m"
+    ],
+    "optionFeedback": [
+      "This is the total distance there and back. Halve it.",
+      "Correct. Distance = 1500 × 0.80 = 1200 m; depth = 1200 ÷ 2 = 600 m.",
+      "This is 1500 ÷ 0.80.",
+      "This halves twice."
+    ],
+    "answer": 1,
+    "explanation": "Total distance = speed × time = 1500 × 0.80 = 1200 m. The pulse goes down and back, so depth = 600 m.",
+    "difficulty": "hard",
+    "type": "calculation"
+  },
+  {
+    "id": "p-3.4-10",
+    "topic": "3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "A piano and a guitar play the same note at the same loudness. Why do they sound different?",
+    "options": [
+      "They have different frequencies.",
+      "They have different amplitudes.",
+      "Their waveforms have different shapes, so they have a different quality (timbre).",
+      "Sound travels at different speeds from each."
+    ],
+    "optionFeedback": [
+      "The same note means the same frequency.",
+      "The same loudness means the same amplitude.",
+      "Correct.",
+      "The speed in air is the same."
+    ],
+    "answer": 2,
+    "explanation": "Instruments give waveforms of different shapes because of the extra frequencies they produce. This gives each one its own sound quality, or timbre.",
+    "difficulty": "medium",
+    "type": "concept"
   }
 ];
 
