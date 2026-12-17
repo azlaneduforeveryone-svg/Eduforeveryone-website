@@ -29,6 +29,7 @@ export const metadata: Metadata = {
     url: "https://eduforeveryone.com/courses/physics",
     siteName: "EduForEveryone",
     type: "website",
+    images: [{ url: "/api/og?subject=Physics&code=O+Level+5054+%2F+IGCSE+0625&title=Cambridge+O+Level+and+IGCSE+Physics", width: 1200, height: 630, alt: "Cambridge O Level and IGCSE Physics" }],
   },
 };
 

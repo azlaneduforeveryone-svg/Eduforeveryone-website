@@ -31,6 +31,7 @@ export const metadata: Metadata = {
     url: "https://eduforeveryone.com/courses/biology",
     siteName: "EduForEveryone",
     type: "website",
+    images: [{ url: "/api/og?subject=Biology&code=O+Level+5090+%2F+IGCSE+0610&title=Cambridge+O+Level+and+IGCSE+Biology", width: 1200, height: 630, alt: "Cambridge O Level and IGCSE Biology" }],
   },
 };
 

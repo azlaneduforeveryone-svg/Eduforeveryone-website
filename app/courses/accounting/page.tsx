@@ -29,6 +29,7 @@ export const metadata: Metadata = {
     url: "https://eduforeveryone.com/courses/accounting",
     siteName: "EduForEveryone",
     type: "website",
+    images: [{ url: "/api/og?subject=Accounting&code=O+Level+7707+%2F+IGCSE+0452&title=Cambridge+O+Level+and+IGCSE+Accounting", width: 1200, height: 630, alt: "Cambridge O Level and IGCSE Accounting" }],
   },
 };
 

@@ -37,6 +37,14 @@ export async function generateMetadata({ params }: { params: { topic: string } }
       url,
       siteName: "EduForEveryone",
       type: "article",
+      images: [
+        {
+          url: `/api/og?subject=Physics&code=${encodeURIComponent("O Level 5054 / IGCSE 0625")}&topic=${encodeURIComponent(meta.topic)}&title=${encodeURIComponent(meta.topicTitle)}`,
+          width: 1200,
+          height: 630,
+          alt: `${meta.topic} ${meta.topicTitle}`,
+        },
+      ],
     },
   };
 }

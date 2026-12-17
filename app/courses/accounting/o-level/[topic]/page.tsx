@@ -43,6 +43,14 @@ export async function generateMetadata({
       url: `https://eduforeveryone.com/courses/accounting/o-level/${meta.slug}`,
       siteName: "EduForEveryone",
       type: "article",
+      images: [
+        {
+          url: `/api/og?subject=Accounting&code=${encodeURIComponent("O Level 7707 / IGCSE 0452")}&topic=${encodeURIComponent(meta.topic)}&title=${encodeURIComponent(topicTitle)}`,
+          width: 1200,
+          height: 630,
+          alt: `${meta.topic} ${topicTitle}`,
+        },
+      ],
     },
   };
 }

@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { navItem } from '@/lib/siteNav';
+import { SOCIAL_LINKS } from '@/lib/social';
 
 // Footer columns follow the same order as the header and the home page
 // (lib/siteNav.ts): Islamic Studies, Courses, IELTS and GMAT, then Games
@@ -91,7 +92,68 @@ export default function Footer() {
             </nav>
           ))}
         </div>
-        <div className="border-t border-gray-800 pt-6 text-center text-sm space-y-1">
+        <div className="border-t border-gray-800 pt-6 text-center text-sm space-y-2">
+          {Object.values(SOCIAL_LINKS).some(Boolean) && (
+            <div className="flex items-center justify-center gap-4 pb-1">
+              {SOCIAL_LINKS.facebook && (
+                <a
+                  href={SOCIAL_LINKS.facebook}
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="EduForEveryone on Facebook"
+                  className="text-gray-400 hover:text-teal-400 transition-colors"
+                >
+                  <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M22 12a10 10 0 10-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0022 12z" />
+                  </svg>
+                </a>
+              )}
+              {SOCIAL_LINKS.tiktok && (
+                <a
+                  href={SOCIAL_LINKS.tiktok}
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="EduForEveryone on TikTok"
+                  className="text-gray-400 hover:text-teal-400 transition-colors text-xs font-semibold"
+                >
+                  TikTok
+                </a>
+              )}
+              {SOCIAL_LINKS.instagram && (
+                <a
+                  href={SOCIAL_LINKS.instagram}
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="EduForEveryone on Instagram"
+                  className="text-gray-400 hover:text-teal-400 transition-colors text-xs font-semibold"
+                >
+                  Instagram
+                </a>
+              )}
+              {SOCIAL_LINKS.youtube && (
+                <a
+                  href={SOCIAL_LINKS.youtube}
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="EduForEveryone on YouTube"
+                  className="text-gray-400 hover:text-teal-400 transition-colors text-xs font-semibold"
+                >
+                  YouTube
+                </a>
+              )}
+              {SOCIAL_LINKS.whatsappChannel && (
+                <a
+                  href={SOCIAL_LINKS.whatsappChannel}
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="EduForEveryone on WhatsApp"
+                  className="text-gray-400 hover:text-teal-400 transition-colors text-xs font-semibold"
+                >
+                  WhatsApp
+                </a>
+              )}
+            </div>
+          )}
           <p>© {new Date().getFullYear()} EduForEveryone. Free for personal and educational use.</p>
           <p className="text-xs text-gray-500">
             Cambridge, O Level and IGCSE are trade marks of Cambridge University Press &amp; Assessment.

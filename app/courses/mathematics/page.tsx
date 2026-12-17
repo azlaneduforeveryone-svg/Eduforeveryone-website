@@ -29,6 +29,7 @@ export const metadata: Metadata = {
     url: "https://eduforeveryone.com/courses/mathematics",
     siteName: "EduForEveryone",
     type: "website",
+    images: [{ url: "/api/og?subject=Mathematics&code=O+Level+4024+%2F+IGCSE+0580&title=Cambridge+O+Level+and+IGCSE+Mathematics", width: 1200, height: 630, alt: "Cambridge O Level and IGCSE Mathematics" }],
   },
 };
 

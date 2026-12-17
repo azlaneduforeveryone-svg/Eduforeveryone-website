@@ -15,6 +15,7 @@ import Footer from '@/components/Footer';
 import Script from 'next/script';
 import JsonLd from '@/components/JsonLd';
 import { AuthProvider } from '@/contexts/AuthContext';
+import { SOCIAL_LINKS } from '@/lib/social';
 import ServiceWorkerRegistrar from '@/components/pwa/ServiceWorkerRegistrar';
 import MobileTabBar from '@/components/pwa/MobileTabBar';
 
@@ -138,7 +139,7 @@ export default function RootLayout({
           name: "EduForEveryone",
           url: "https://eduforeveryone.com",
           logo: "https://eduforeveryone.com/Main_Logo.jpg",
-          sameAs: ["https://facebook.com/eduforeveryone"],
+          sameAs: Object.values(SOCIAL_LINKS).filter(Boolean),
         }} />
         <AuthProvider>
 

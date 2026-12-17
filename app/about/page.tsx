@@ -10,6 +10,7 @@ import { QUANT_BANK } from "@/lib/gmat/quant";
 import { VERBAL_BANK } from "@/lib/gmat/verbal";
 import { DATA_INSIGHTS_BANK } from "@/lib/gmat/data-insights";
 import { CAMBRIDGE_COURSES, COURSE_STATS } from "@/lib/courses/courseStats";
+import { SOCIAL_LINKS } from "@/lib/social";
 
 export const metadata: Metadata = {
   title: "About EduForEveryone: Free Education, No Barriers",
@@ -125,7 +126,7 @@ export default function AboutPage() {
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-16">
           {[
             { emoji: "📖", value: String(surahCount), label: "Quran Surahs" },
-            { emoji: "🧮", value: "3", label: "Cambridge Courses" },
+            { emoji: "🧮", value: String(CAMBRIDGE_COURSES.length), label: "Cambridge Courses" },
             { emoji: "📚", value: String(passageCount), label: "IELTS Reading Passages" },
             { emoji: "📈", value: gmatDisplay, label: "GMAT Questions" },
           ].map((stat) => (
@@ -171,10 +172,16 @@ export default function AboutPage() {
             <a href="mailto:azlaneduforeveryone@gmail.com" className="text-efe-accent-ink font-semibold hover:underline">
               azlaneduforeveryone@gmail.com
             </a>{" "}
-            or visit our{" "}
-            <a href="https://www.facebook.com/profile.php?id=61577745517090" target="_blank" rel="noopener noreferrer" className="text-efe-accent-ink font-semibold hover:underline">
-              Facebook page
-            </a>.
+            {SOCIAL_LINKS.facebook && (
+              <>
+                {" "}
+                or visit our{" "}
+                <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener" className="text-efe-accent-ink font-semibold hover:underline">
+                  Facebook page
+                </a>
+              </>
+            )}
+            .
           </p>
           <div className="flex flex-wrap gap-3 justify-center">
             <Button href="/ielts" variant="primary">

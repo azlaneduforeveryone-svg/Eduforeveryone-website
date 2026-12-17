@@ -41,6 +41,14 @@ export async function generateMetadata({
       url: `https://eduforeveryone.com/courses/biology/o-level/${meta.slug}`,
       siteName: "EduForEveryone",
       type: "article",
+      images: [
+        {
+          url: `/api/og?subject=Biology&code=${encodeURIComponent("O Level 5090 / IGCSE 0610")}&topic=${encodeURIComponent(meta.topic)}&title=${encodeURIComponent(meta.topicTitle)}`,
+          width: 1200,
+          height: 630,
+          alt: `${meta.topic} ${meta.topicTitle}`,
+        },
+      ],
     },
   };
 }
