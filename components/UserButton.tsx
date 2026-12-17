@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/contexts/AuthContext";
 import AuthModal from "./AuthModal";
+import { isAdminUser } from "@/lib/examResults";
 
 export default function UserButton() {
   const { user, logout } = useAuth();
@@ -51,6 +52,12 @@ export default function UserButton() {
                 className="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 font-medium">
                 👤 My Profile
               </Link>
+              {isAdminUser(user) && (
+                <Link href="/admin/results" onClick={() => setShowDropdown(false)}
+                  className="flex items-center gap-3 px-4 py-2.5 text-sm text-teal-800 bg-teal-50/60 hover:bg-teal-50 font-semibold">
+                  📊 Admin: student results
+                </Link>
+              )}
               <Link href="/my-results" onClick={() => setShowDropdown(false)}
                 className="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 font-medium">
                 📝 My exam results
