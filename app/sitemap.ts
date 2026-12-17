@@ -61,6 +61,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     make("/courses/biology",            0.8, "weekly"),
     make("/courses/mathematics",        0.8, "weekly"),
     make("/courses/physics",            0.8, "weekly"),
+    make("/courses/physics/practice-exam", 0.7, "monthly"),
     make("/notes",                      0.8, "weekly"),
     make("/quiz",                       0.8, "weekly"),
     make("/quiz/islamic-quiz",          0.8, "weekly"),

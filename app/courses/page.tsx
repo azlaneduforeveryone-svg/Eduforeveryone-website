@@ -132,7 +132,7 @@ export default function CoursesPage() {
             </div>
             <h2 className="text-xl font-bold text-white mb-1">Cambridge O Level and IGCSE Physics</h2>
             <p className="text-white/85 text-sm leading-relaxed">
-              One course for O Level 5054 ({COURSE_STATS.physics.oLevelTopics} topics) and IGCSE 0625 ({COURSE_STATS.physics.coreTopics} Core, {COURSE_STATS.physics.extendedTopics} Extended topics). Plain English notes with labelled diagrams and real-life examples solved step by step. Sections 1 to 3 (motion, forces and energy, thermal physics, and waves) are ready. The other sections are being added.{tutorSummary(COURSE_STATS.physics)}
+              One course for O Level 5054 ({COURSE_STATS.physics.oLevelTopics} topics) and IGCSE 0625 ({COURSE_STATS.physics.coreTopics} Core, {COURSE_STATS.physics.extendedTopics} Extended topics). Plain English notes with labelled diagrams and real-life examples solved step by step. All six sections (motion, forces and energy, thermal physics, waves, electricity and magnetism, nuclear physics, and space physics) are ready.{tutorSummary(COURSE_STATS.physics)}
             </p>
           </div>
           <div className="flex-shrink-0">

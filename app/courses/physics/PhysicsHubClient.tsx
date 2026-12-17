@@ -31,7 +31,7 @@ const STEPS: HowItWorksStep[] = [
   { title: "Read the notes", text: "Plain English notes with real-life examples, solved step by step." },
   { title: "Mind map", text: "The whole topic on one page, to see how the ideas link." },
   { title: "Flashcards", text: "Test your memory of laws, equations and key words." },
-  { title: "Practice MCQs", text: "Exam-style questions. Every answer explains why it is right or wrong.", soon: true },
+  { title: "Practice MCQs", text: "Exam-style questions. Every answer explains why it is right or wrong." },
   { title: "Ask the AI tutor", text: "Still stuck? Sign in and ask a question about the topic." },
 ];
 
@@ -119,6 +119,9 @@ export default function PhysicsHubClient({ sections }: PhysicsHubClientProps) {
             <a href="#physics-topics" className="efe-btn efe-btn-on-hero">
               Start Physics
             </a>
+            <Link href="/courses/physics/practice-exam" className="efe-btn efe-btn-ghost-hero">
+              Practice exam
+            </Link>
           </div>
         }
       />
@@ -144,7 +147,7 @@ export default function PhysicsHubClient({ sections }: PhysicsHubClientProps) {
                   {levelInfo.label} progress
                 </h2>
                 <p className="text-sm text-efe-muted">
-                  Showing the {totalTopics} topics in your syllabus, numbered as in your syllabus. Sections 1 to 3 (motion, forces and energy, thermal physics, and waves) are ready. The other sections are being added.
+                  Showing the {totalTopics} topics in your syllabus, numbered as in your syllabus. All six sections (motion, forces and energy, thermal physics, waves, electricity and magnetism, nuclear physics, and space physics) are ready.
                 </p>
               </div>
               <div className="text-right">
@@ -192,6 +195,21 @@ export default function PhysicsHubClient({ sections }: PhysicsHubClientProps) {
               )}
             </div>
           </div>
+        </section>
+
+        {/* Exam-style practice across the whole syllabus */}
+        <section aria-labelledby="practice-exam-heading" className="efe-card p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <h2 id="practice-exam-heading" className="text-lg font-bold font-display text-efe-fg">
+              Practice exam
+            </h2>
+            <p className="text-sm text-efe-muted">
+              A random multiple-choice paper from every topic in your syllabus, timed like the real {levelInfo.short} paper. Answers and explanations at the end.
+            </p>
+          </div>
+          <Link href="/courses/physics/practice-exam" className="efe-btn efe-btn-primary whitespace-nowrap self-start sm:self-center">
+            Start a paper
+          </Link>
         </section>
 
         {/* Syllabus sections for the chosen level */}

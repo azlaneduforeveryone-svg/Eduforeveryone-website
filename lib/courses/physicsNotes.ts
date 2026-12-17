@@ -3987,6 +3987,2762 @@ Sound generally travels **fastest in solids**, slower in **liquids** and **slowe
 - Learn the numbers: 20 Hz to 20 000 Hz for hearing, 330 to 350 m/s in air, ultrasound above 20 kHz.
 - In the speed of sound experiment, say how you would make it accurate: large distance, repeat and average, measured with a trundle wheel.
 - For oscilloscope traces, count the waves on the screen to compare frequency, and compare the heights to compare amplitude.`,
+  "4.1": `## What you need to know
+
+- The forces between magnetic **poles**, and between magnets and **magnetic materials**.
+- What **induced magnetism** is.
+- The difference between **temporary** magnets (soft iron) and **permanent** magnets (steel).
+- The difference between **magnetic** and **non-magnetic** materials.
+- What a **magnetic field** is, the field pattern round a **bar magnet**, and how to **plot** it with a compass or iron filings.
+- Uses of **permanent magnets** and **electromagnets**.
+- Extended and O Level: how the **spacing of field lines** shows the strength of the field.
+- Extended only: that magnetic forces come from **interactions between magnetic fields**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Pole | The end of a magnet, where the force is strongest: north (N) or south (S) |
+| Magnetic material | A material that is attracted to a magnet and can be magnetised: iron, steel, nickel, cobalt |
+| Induced magnetism | Magnetism caused in a magnetic material when it is placed near a magnet |
+| Temporary magnet | Loses its magnetism easily when the magnet is taken away (soft iron) |
+| Permanent magnet | Keeps its magnetism (steel) |
+| Magnetic field | A region where a magnetic pole feels a force |
+| Field line | A line showing the direction of the force on a north pole |
+
+## Magnetic poles and forces
+
+Every magnet has a **north pole** and a **south pole**.
+
+| Poles | Force |
+|---|---|
+| N and N, or S and S (like poles) | **Repel** (push apart) |
+| N and S (unlike poles) | **Attract** (pull together) |
+| Either pole and an unmagnetised magnetic material (like an iron nail) | **Attract** |
+
+![Pairs of magnets: two north poles pushing apart, two south poles pushing apart, a north and a south pole pulling together, and a magnet attracting an iron nail which becomes an induced magnet](/images/physics/4-1-poles.svg)
+
+> The only sure test for a magnet is **repulsion**. Both a magnet and a plain piece of iron are attracted to a magnet, but only a magnet can be **repelled** by one.
+
+## Magnetic and non-magnetic materials
+
+| Magnetic materials | Non-magnetic materials |
+|---|---|
+| Iron, steel, nickel, cobalt | Copper, aluminium, brass, gold, wood, plastic, glass |
+
+> Not all metals are magnetic. A drinks can made of aluminium is not attracted to a magnet; a steel can is.
+
+## Induced magnetism
+
+Hold an iron nail near a magnet and the nail becomes a **magnet** itself. This is **induced magnetism**.
+
+1. The end of the nail nearest the magnet's N pole becomes an **S pole**. That is why it is attracted.
+2. The nail can now pick up another nail, and that one another: a chain of nails.
+3. Take the magnet away and the soft iron nails lose their magnetism and fall apart.
+
+## Temporary and permanent magnets
+
+| | Soft iron | Steel |
+|---|---|---|
+| Magnetised | Easily | Less easily |
+| Keeps its magnetism? | No: a **temporary** magnet | Yes: a **permanent** magnet |
+| Used for | Electromagnet cores, transformer cores | Permanent magnets: fridge magnets, compasses, loudspeakers |
+
+## Magnetic fields
+
+A **magnetic field** is a region where a magnetic pole feels a force.
+
+We draw the field with **field lines**:
+
+1. The direction of the field at a point is the direction of the **force on a north pole** placed there.
+2. So field lines go **from N to S** outside the magnet.
+3. Field lines never cross.
+
+![The magnetic field of a bar magnet: curved field lines leave the north pole and loop round to the south pole, with arrows pointing from N to S. Lines are close together near the poles and further apart away from them. A small plotting compass on one line points along it](/images/physics/4-1-bar-field.svg)
+
+### Experiment: plotting the field with a compass
+
+1. Put a bar magnet on a sheet of paper and draw round it.
+2. Put a small **plotting compass** near the N pole. Mark a dot at the end its needle points to.
+3. Move the compass so its tail is at the dot. Mark a new dot at its tip.
+4. Keep going until you reach the S pole. Join the dots: this is one field line. Add an arrow from N towards S.
+5. Repeat from different starting points.
+
+### Experiment: iron filings
+
+Put a sheet of paper over the magnet and sprinkle **iron filings** on it. Tap the paper gently. The filings line up along the field lines and show the **pattern** quickly. But they do **not** show the **direction**; use a compass for that.
+
+## Uses of magnets
+
+| Permanent magnets | Electromagnets |
+|---|---|
+| Fridge door seals and fridge magnets | Scrapyard cranes that lift and drop cars (switch off to let go) |
+| Compasses | Electric bells and relays |
+| Loudspeakers and microphones | MRI scanners in hospitals |
+| Electric motors and generators | Magnetic door locks |
+
+An **electromagnet** is a coil of wire, usually round a soft iron core. It is magnetic only when a current flows, so it can be **switched on and off**.
+
+## Extended and O Level: field strength from field lines
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+The **spacing** of field lines shows how **strong** the field is:
+
+| Field lines | Field |
+|---|---|
+| Close together | **Strong** (near the poles) |
+| Far apart | **Weak** (away from the magnet) |
+
+## Extended only: why magnets push and pull
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+Magnetic forces come from **interactions between magnetic fields**. When two magnets are near each other, their fields combine. Each magnet sits in the field of the other, and that field pushes or pulls on its poles. That is why the force can act across empty space, without the magnets touching.
+
+## Common mistakes
+
+- Saying all metals are magnetic. Only iron, steel, nickel and cobalt (from your list) are.
+- Drawing field lines from S to N. Outside the magnet, they go **from N to S**.
+- Saying attraction proves something is a magnet. Only **repulsion** does.
+- Mixing up soft iron and steel: soft iron is **temporary**, steel is **permanent**.
+
+## Exam tips
+
+- Draw field lines with a sharp pencil, with arrows, not touching or crossing, closer together near the poles.
+- For induced magnetism, say which pole is induced: the near end becomes the **opposite** pole.`,
+  "4.2.1": `## What you need to know
+
+- That there are **positive** and **negative** charges, and that **like charges repel** and **unlike charges attract**.
+- Simple experiments to show **charging by friction**, and how to **detect** charge.
+- That charging by friction moves only **negative charge** (electrons).
+- How to tell **conductors** from **insulators**, and the **electron model** that explains the difference.
+- Extended and O Level: the **coulomb**, **electric fields** and their **field patterns**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Charge | A property of particles that makes them push or pull on each other. Electrons are negative; protons are positive |
+| Electron | A tiny negative particle outside the nucleus of an atom. Electrons can move from one object to another |
+| Electrostatic charge | Charge that builds up on an object and stays there (static) |
+| Conductor | A material that lets charge (electrons) flow through it easily |
+| Insulator | A material that does not let charge flow through it easily |
+| Electric field | A region where a charge feels a force |
+
+## Two kinds of charge
+
+| Charges | Force |
+|---|---|
+| Positive and positive, or negative and negative (like charges) | **Repel** |
+| Positive and negative (unlike charges) | **Attract** |
+
+## Charging by friction
+
+![A polythene rod rubbed with a cloth: electrons move from the cloth to the rod, so the rod becomes negative and the cloth becomes positive](/images/physics/4-2-1-rubbing.svg)
+
+1. Rub a **polythene** rod with a cloth. **Electrons** move from the cloth onto the rod.
+2. The rod gains electrons, so it becomes **negatively** charged.
+3. The cloth loses electrons, so it is left **positively** charged.
+4. Rub an **acetate** rod with a cloth and electrons move the other way: the rod becomes **positive**.
+
+> Only **electrons** (negative charge) move when solids are charged by friction. Positive charges stay where they are, in the nuclei of the atoms. An object becomes positive by **losing** electrons, never by gaining positive charge.
+
+### Experiments to show and detect charge
+
+1. **Repel and attract:** hang a charged polythene rod on a thread so it can turn. Bring another charged polythene rod near: it **repels**. Bring a charged acetate rod near: it **attracts**.
+2. **Picking up paper:** a charged comb or rod picks up small bits of paper.
+3. **Bending water:** a charged rod held near a thin stream of tap water makes the stream bend towards it.
+4. **Gold-leaf electroscope:** touch the cap with a charged rod. The thin gold leaf rises, because the leaf and its metal support get the same charge and **repel**.
+
+**Real-life examples:**
+
+- A balloon rubbed on your hair sticks to the wall.
+- You get a small shock from a car door or a metal handle after walking on a carpet.
+- Dust sticks to a TV screen.
+
+## Conductors and insulators
+
+| Conductors | Insulators |
+|---|---|
+| Metals: copper, silver, aluminium | Plastic, rubber, glass, dry wood |
+| Graphite (carbon) | Air (dry) |
+
+### The electron model
+
+1. In a **metal**, some electrons are **free**: they are not tied to one atom and can move through the whole metal. So charge can flow, and metals are **conductors**.
+2. In an **insulator**, all the electrons are held tightly by their atoms. There are no free electrons, so charge cannot flow.
+
+> A plastic rod can be charged by rubbing because the charge cannot flow away. A metal rod held in your hand cannot: the charge flows straight through it and through you to the ground.
+
+### Experiment: conductor or insulator?
+
+1. Build a circuit with a cell, a lamp and two crocodile clips with a gap between them.
+2. Clip the material to be tested across the gap.
+3. If the lamp **lights**, the material is a **conductor**. If it stays off, it is an **insulator**.
+
+## Extended and O Level: the coulomb and electric fields
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### The unit of charge
+
+Charge is measured in **coulombs (C)**. One electron has a tiny charge, so 1 C is the charge of about 6 million million million electrons.
+
+### Electric fields
+
+An **electric field** is a region where an electric charge feels a force.
+
+1. The **direction** of the field at a point is the direction of the force on a **positive** charge placed there.
+2. So field lines go **away from positive** charges and **towards negative** charges.
+
+![Electric field patterns: lines going straight out from a positive point charge, lines going straight out from a charged conducting sphere, and parallel evenly spaced lines going from a positive plate to a negative plate](/images/physics/4-2-1-fields.svg)
+
+| Arrangement | Field pattern |
+|---|---|
+| Positive **point charge** | Straight lines pointing **outwards** in all directions (inwards for a negative charge) |
+| Charged **conducting sphere** | Straight lines going out from the surface, at 90° to it, like a point charge at the centre |
+| Two oppositely charged **parallel plates** | Evenly spaced **parallel** lines from the positive plate to the negative plate (a uniform field) |
+
+## Common mistakes
+
+- Saying positive charges move during charging by friction. Only **electrons** move.
+- Saying insulators have no electrons. They have electrons, but none of them are **free** to move.
+- Drawing electric field lines from negative to positive. They go from **positive to negative**.
+
+## Exam tips
+
+- To explain charging by friction, always say which way the **electrons** move and which object gains or loses them.
+- Learn the definition: an electric field is a region where a charge experiences a force.`,
+  "4.2.2": `## What you need to know
+
+- That an electric **current** is a **flow of charge**.
+- How to use **ammeters** (analogue and digital) with different ranges.
+- That current in metals is a flow of **free electrons**.
+- The difference between **direct current (d.c.)** and **alternating current (a.c.)**.
+- Extended and O Level: how to use **I = Q ÷ t**, and the difference between **conventional current** and **electron flow**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Current (I) | The rate of flow of charge. Measured in amperes (A) |
+| Ampere (amp, A) | The unit of current |
+| Ammeter | An instrument that measures current. It is connected in series |
+| Direct current (d.c.) | Current that flows in one direction only, as from a cell or battery |
+| Alternating current (a.c.) | Current that keeps changing direction, as from the mains |
+
+## Current is a flow of charge
+
+In a complete circuit, charge flows round and round. The **current** tells you how much charge passes a point each second. A bigger current means more charge flows each second.
+
+In **metal** wires, the charge is carried by **free electrons** moving through the metal.
+
+> Think of water in a pipe: the current is like the amount of water passing a point each second.
+
+## Measuring current: ammeters
+
+![A simple circuit: a cell, a lamp and an ammeter all in one loop, so the ammeter is in series with the lamp](/images/physics/4-2-2-ammeter.svg)
+
+1. An **ammeter** measures current in **amps (A)**. Small currents may be in **milliamps (mA)**: 1 mA = 0.001 A.
+2. It is connected **in series**: you break the circuit and put the ammeter into the gap, so all the current goes through it.
+3. A **digital** ammeter shows a number. An **analogue** ammeter has a needle moving over a scale.
+4. Choose a **range** bigger than the current you expect. If the reading is very small, switch to a smaller range to read it more precisely.
+
+| Analogue ammeter | Digital ammeter |
+|---|---|
+| Needle and scale: read where the needle points, looking straight at it | Number on a display: easy to read |
+| Can show a changing current smoothly | May flicker if the current is changing |
+
+## Direct and alternating current
+
+![Two graphs of current against time: d.c. is a flat line, always in the same direction; a.c. goes up and down above and below zero, changing direction again and again](/images/physics/4-2-2-ac-dc.svg)
+
+| | Direct current (d.c.) | Alternating current (a.c.) |
+|---|---|---|
+| Direction | Always the **same** direction | Changes direction **many times** a second |
+| Source | Cells, batteries, solar cells | Mains supply, generators |
+| Example | A torch, a phone running on its battery | Lights and sockets at home |
+
+> The mains supply in Saudi Arabia, Pakistan and many other countries is a.c. In Saudi Arabia it changes direction 120 times a second (60 Hz); in Pakistan 100 times a second (50 Hz).
+
+## Extended and O Level: I = Q ÷ t and the direction of current
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### Current, charge and time
+
+> **current = charge ÷ time**, or **I = Q ÷ t**
+
+| Symbol | Means | Unit |
+|---|---|---|
+| I | current | amperes (A) |
+| Q | charge | coulombs (C) |
+| t | time | seconds (s) |
+
+So **1 ampere is 1 coulomb per second**.
+
+**Problem:** 30 C of charge flows through a lamp in 60 s. Find the current.
+
+1. I = Q ÷ t = 30 ÷ 60.
+2. I = 0.50 A.
+
+**Answer:** 0.50 A
+
+**Problem:** A current of 0.25 A flows for 2 minutes. How much charge flows?
+
+1. Change the time to seconds: 2 minutes = 120 s.
+2. Q = I × t = 0.25 × 120 = 30 C.
+
+**Answer:** 30 C
+
+### Conventional current and electron flow
+
+| | Direction |
+|---|---|
+| **Conventional current** | From the **positive** terminal, round the circuit, to the **negative** terminal |
+| **Electron flow** | From the **negative** terminal to the **positive** terminal |
+
+Scientists chose the direction of current before they knew about electrons. They guessed positive to negative. Electrons are negative, so they actually flow the other way. In circuit diagrams, arrows for current always show **conventional current**.
+
+## Common mistakes
+
+- Connecting an ammeter in parallel. It must be in **series**.
+- Saying current is "used up" by a lamp. The current is the **same** on both sides of the lamp; energy is transferred, not current.
+- Forgetting to change minutes into seconds in I = Q ÷ t.
+
+## Exam tips
+
+- Learn: current is the **rate of flow of charge**.
+- Know the units: A for current, C for charge, s for time.`,
+  "4.2.3": `## What you need to know
+
+- What **electromotive force (e.m.f.)** and **potential difference (p.d.)** mean, and that both are measured in **volts (V)**.
+- How to use **voltmeters** (analogue and digital) with different ranges.
+- Extended and O Level: how to use **E = W ÷ Q** and **V = W ÷ Q**.
+- O Level only: the e.m.f. of identical cells connected **in parallel**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Electromotive force (e.m.f.) | The electrical work done by a source in moving a unit charge round a complete circuit |
+| Potential difference (p.d.) | The work done by a unit charge passing through a component |
+| Volt (V) | The unit of e.m.f. and p.d. |
+| Voltmeter | An instrument that measures p.d. It is connected in parallel |
+
+## e.m.f.: what a source gives
+
+A cell, a battery or a power supply pushes charge round a circuit. The **e.m.f.** tells you how much energy the source gives to each unit of charge (each coulomb) that it moves round the circuit.
+
+**Real-life example:** a 1.5 V cell gives 1.5 joules of energy to each coulomb of charge. A 9 V battery gives 9 joules to each coulomb.
+
+## p.d.: what a component uses
+
+As charge passes through a component (like a lamp), it transfers energy to it. The **potential difference** across the component tells you how much energy each unit of charge transfers there.
+
+| | e.m.f. | p.d. |
+|---|---|---|
+| Where | Across a **source** (cell, battery, power supply) | Across a **component** (lamp, resistor, motor) |
+| Energy | **Given to** each unit of charge | **Transferred by** each unit of charge |
+| Unit | volt (V) | volt (V) |
+
+## Measuring p.d.: voltmeters
+
+![A circuit with a cell and a lamp, and a voltmeter connected across the lamp, in parallel with it](/images/physics/4-2-3-voltmeter.svg)
+
+1. A **voltmeter** measures p.d. in **volts (V)**.
+2. It is connected **in parallel**: across the component, one lead on each side. You do not break the circuit.
+3. As with ammeters, there are **analogue** and **digital** voltmeters. Choose a range bigger than the p.d. you expect, then a smaller range for a more precise reading.
+
+> Remember: **ammeter in series, voltmeter in parallel.**
+
+## Extended and O Level: E = W ÷ Q and V = W ÷ Q
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+> **e.m.f. = work done ÷ charge**, or **E = W ÷ Q**
+
+> **p.d. = work done ÷ charge**, or **V = W ÷ Q**
+
+| Symbol | Means | Unit |
+|---|---|---|
+| E | e.m.f. | volts (V) |
+| V | p.d. | volts (V) |
+| W | work done (energy transferred) | joules (J) |
+| Q | charge | coulombs (C) |
+
+So **1 volt is 1 joule per coulomb**.
+
+**Problem:** A battery does 18 J of work moving 2.0 C of charge round a circuit. Find its e.m.f.
+
+1. E = W ÷ Q = 18 ÷ 2.0.
+2. E = 9.0 V.
+
+**Answer:** 9.0 V
+
+**Problem:** 3.0 C of charge passes through a lamp and transfers 36 J of energy. Find the p.d. across the lamp.
+
+1. V = W ÷ Q = 36 ÷ 3.0.
+2. V = 12 V.
+
+**Answer:** 12 V
+
+## O Level only: cells in parallel
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+When **identical** cells are connected **in parallel** (side by side, all positive terminals joined together), the combined e.m.f. is the **same as one cell**.
+
+**Example:** two 1.5 V cells in parallel give 1.5 V, not 3.0 V. The benefit is that they last longer, because each one supplies only part of the current.
+
+(Cells in **series** add up: see topic 4.3.2.)
+
+## Common mistakes
+
+- Connecting a voltmeter in series. It must go **across** (in parallel with) the component.
+- Mixing up e.m.f. and p.d. e.m.f. is for the **source**; p.d. is for a **component**.
+- Saying a voltmeter measures current. It measures **p.d.** in volts.
+
+## Exam tips
+
+- Learn the definitions carefully: e.m.f. is work done **by the source** per unit charge round a **complete circuit**; p.d. is work done per unit charge passing **through a component**.
+- 1 V = 1 J/C. This helps you check your units.`,
+  "4.2.4": `## What you need to know
+
+- How to use **R = V ÷ I**.
+- How to find a resistance with a **voltmeter** and an **ammeter**.
+- How the resistance of a wire depends on its **length** and **thickness** (cross-sectional area).
+- Extended and O Level: **current-voltage (I-V) graphs** for a resistor, a filament lamp and a diode, and **resistance ∝ length**, **∝ 1 ÷ area**.
+- O Level only: **Ohm's law**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Resistance (R) | How hard it is for current to flow through a component. Measured in ohms (Ω) |
+| Ohm (Ω) | The unit of resistance |
+| Resistor | A component with a fixed resistance |
+| Cross-sectional area | The area of the end of a wire: a measure of how thick it is |
+| Filament lamp | A lamp with a thin, very hot wire inside |
+| Diode | A component that lets current flow in one direction only |
+
+## Resistance
+
+Every component resists the flow of current a little. A bigger **resistance** means a smaller current for the same p.d.
+
+> **resistance = p.d. ÷ current**, or **R = V ÷ I**
+
+| Symbol | Means | Unit |
+|---|---|---|
+| R | resistance | ohms (Ω) |
+| V | potential difference | volts (V) |
+| I | current | amperes (A) |
+
+**Problem:** A p.d. of 6.0 V gives a current of 0.30 A through a resistor. Find its resistance.
+
+1. R = V ÷ I = 6.0 ÷ 0.30.
+2. R = 20 Ω.
+
+**Answer:** 20 Ω
+
+**Problem:** A 12 Ω resistor has a p.d. of 3.0 V across it. Find the current.
+
+1. I = V ÷ R = 3.0 ÷ 12.
+2. I = 0.25 A.
+
+**Answer:** 0.25 A
+
+## Experiment: measuring resistance
+
+![A circuit to measure resistance: a power supply, an ammeter and a resistor in series, with a voltmeter connected across the resistor](/images/physics/4-2-4-circuit.svg)
+
+1. Connect the resistor in series with an **ammeter** and a power supply (or cell).
+2. Connect a **voltmeter in parallel** across the resistor.
+3. Switch on. Record the p.d. (V) and the current (I).
+4. Work out R = V ÷ I.
+5. Change the p.d. with a variable resistor, take more readings and find the average resistance.
+
+> Switch off between readings, so the resistor does not heat up. Heating changes the resistance.
+
+## Resistance of a wire
+
+| Change to the wire | Effect on resistance | Why |
+|---|---|---|
+| **Longer** | **Bigger** resistance | Electrons have further to go, colliding with more atoms |
+| **Thicker** (bigger cross-sectional area) | **Smaller** resistance | More room for electrons to flow |
+
+**Real-life example:** the thick cable to an electric cooker has a low resistance, so it does not get hot even with a large current.
+
+## Extended and O Level: I-V graphs and wire calculations
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### Current-voltage (I-V) graphs
+
+![Three current against voltage graphs: a straight line through the origin for a fixed resistor; a curve that gets less steep for a filament lamp; and a diode with zero current for negative voltages and a steep rise in current above a small positive voltage](/images/physics/4-2-4-iv-graphs.svg)
+
+| Component | Shape of the graph | What it means |
+|---|---|---|
+| **Fixed resistor** (at constant temperature) | **Straight line** through the origin | Current is proportional to p.d.: the resistance stays **constant** |
+| **Filament lamp** | **Curve** that gets **less steep** | As the current rises, the filament gets **hotter** and its resistance **increases** |
+| **Diode** | Almost no current one way; current rises steeply the other way above a small p.d. | Current flows in **one direction only**: very high resistance in the reverse direction |
+
+> Metals have a bigger resistance when they are **hotter**: their atoms vibrate more, so electrons collide with them more often. That is why the lamp's graph curves.
+
+### Length and area: the numbers
+
+For a metal wire (at constant temperature):
+
+1. Resistance is **directly proportional to length**: double the length, double the resistance.
+2. Resistance is **inversely proportional to cross-sectional area**: double the area, half the resistance.
+
+**Problem:** A 50 cm length of wire has a resistance of 4.0 Ω. Find the resistance of (a) 100 cm of the same wire, and (b) 50 cm of wire with twice the cross-sectional area.
+
+1. (a) Length doubles, so resistance doubles: 2 × 4.0 = 8.0 Ω.
+2. (b) Area doubles, so resistance halves: 4.0 ÷ 2 = 2.0 Ω.
+
+**Answer:** (a) 8.0 Ω, (b) 2.0 Ω
+
+## O Level only: Ohm's law
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+**Ohm's law:** the current through a metallic conductor is **directly proportional** to the p.d. across it, **provided the temperature stays constant**.
+
+1. A fixed resistor obeys Ohm's law: its I-V graph is a straight line through the origin.
+2. A filament lamp does **not**: its temperature rises, so its resistance changes.
+
+## Common mistakes
+
+- Writing R = I ÷ V. It is **R = V ÷ I**.
+- Saying a thicker wire has a bigger resistance. Thicker means **smaller** resistance.
+- Drawing the filament lamp graph curving upwards. It **flattens off**, because the resistance increases.
+
+## Exam tips
+
+- In the experiment, draw the ammeter in series and the voltmeter in parallel, and use the correct symbols.
+- For I-V graph questions, link the shape to resistance: straight line means constant resistance, flattening curve means increasing resistance.`,
+  "4.2.5": `## What you need to know
+
+- That electric circuits **transfer energy** from a source (a cell or the mains) to components, and then to the surroundings.
+- How to use **P = I × V** and **E = I × V × t**.
+- What a **kilowatt-hour (kWh)** is, and how to work out the **cost** of using electrical appliances.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Power (P) | The energy transferred each second. Measured in watts (W) |
+| Kilowatt (kW) | 1000 W |
+| Kilowatt-hour (kWh) | The energy transferred by a 1 kW appliance in 1 hour. Used by electricity companies to charge for energy |
+
+## Electric circuits transfer energy
+
+A circuit carries energy from the **source** to the **components**, which pass it to the **surroundings**.
+
+| Appliance | Energy from the source becomes... |
+|---|---|
+| Kettle, heater, iron | Internal (thermal) energy of the water or the surroundings |
+| Lamp | Light, plus some wasted heating |
+| Motor (fan, drill) | Kinetic energy, plus some wasted heating and sound |
+| Phone charger | Chemical energy in the battery |
+| Loudspeaker | Sound |
+
+Common uses of electricity include **heating**, **lighting**, **charging batteries**, driving **motors** and running **electronic** devices.
+
+## Electrical power
+
+> **power = current × p.d.**, or **P = I × V**
+
+| Symbol | Means | Unit |
+|---|---|---|
+| P | power | watts (W) |
+| I | current | amperes (A) |
+| V | p.d. | volts (V) |
+
+**Problem:** A kettle draws a current of 10 A from a 230 V supply. Find its power.
+
+1. P = I × V = 10 × 230.
+2. P = 2300 W (2.3 kW).
+
+**Answer:** 2300 W
+
+**Problem:** A 60 W lamp runs on a 230 V supply. Find the current.
+
+1. I = P ÷ V = 60 ÷ 230.
+2. I = 0.26 A (to 2 s.f.).
+
+**Answer:** 0.26 A
+
+## Electrical energy
+
+> **energy = current × p.d. × time**, or **E = I × V × t**
+
+Time must be in **seconds** for the answer in joules.
+
+**Problem:** A 12 V lamp draws 0.50 A for 1 minute. How much energy does it transfer?
+
+1. t = 1 minute = 60 s.
+2. E = I × V × t = 0.50 × 12 × 60.
+3. E = 360 J.
+
+**Answer:** 360 J
+
+## The kilowatt-hour and paying for electricity
+
+A joule is a tiny amount of energy. Electricity companies use a bigger unit: the **kilowatt-hour (kWh)**.
+
+> **1 kWh** is the energy transferred by a **1 kW** appliance in **1 hour**.
+
+> **energy (kWh) = power (kW) × time (h)**
+
+> **cost = number of kWh × cost of 1 kWh**
+
+**Problem:** A 2.0 kW heater is used for 3 hours. Electricity costs 20 cents per kWh. Find the cost.
+
+1. Energy = 2.0 kW × 3 h = 6.0 kWh.
+2. Cost = 6.0 × 20 = 120 cents.
+
+**Answer:** 120 cents ($1.20)
+
+**Problem:** A 100 W TV is on for 5 hours a day for 30 days. How many kWh does it use?
+
+1. Change watts to kilowatts: 100 W = 0.1 kW.
+2. Total time = 5 × 30 = 150 hours.
+3. Energy = 0.1 × 150 = 15 kWh.
+
+**Answer:** 15 kWh
+
+> 1 kWh = 1000 W × 3600 s = 3 600 000 J. That is why we do not pay for electricity in joules.
+
+## Common mistakes
+
+- Using watts and minutes in kWh calculations. Use **kW** and **hours**.
+- Using minutes in E = IVt. Use **seconds**.
+- Thinking the kWh is a unit of power. It is a unit of **energy**.
+
+## Exam tips
+
+- Write the unit next to every number. It stops you mixing W with kW, and s with h.
+- For cost questions, find the kWh first, then multiply by the price.`,
+  "4.3.1": `## What you need to know
+
+- How to draw and read **circuit diagrams**, using the standard **symbols**.
+- What each component **does** in a circuit.
+- Extended and O Level: the symbols and action of **diodes** and **light-emitting diodes (LEDs)**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Circuit diagram | A drawing of a circuit using standard symbols and straight lines for wires |
+| Component | A part of a circuit, such as a lamp, resistor or switch |
+| Thermistor (NTC) | A resistor whose resistance goes **down** when it gets **hotter** |
+| LDR (light-dependent resistor) | A resistor whose resistance goes **down** when **more light** falls on it |
+| Relay | A switch worked by an electromagnet, so a small current can switch a big one |
+
+## Circuit symbols
+
+![A chart of circuit symbols: cell, battery, d.c. power supply, a.c. power supply, generator, switch, lamp, fixed resistor, variable resistor, heater, NTC thermistor, light-dependent resistor, ammeter, voltmeter, motor, bell, fuse, magnetising coil, relay, transformer, diode and light-emitting diode](/images/physics/4-3-1-symbols.svg)
+
+## What each component does
+
+| Component | What it does |
+|---|---|
+| Cell | A source of e.m.f. One long thin line (positive) and one short thick line (negative) |
+| Battery | Two or more cells joined together, giving a bigger e.m.f. |
+| Power supply | Gives a steady d.c. (or a.c.) e.m.f. from the mains |
+| Generator | Produces an e.m.f. when it is turned |
+| Switch | Opens (breaks) or closes (completes) the circuit |
+| Lamp | Gives out light when current flows |
+| Fixed resistor | Has a fixed resistance. Used to limit the current |
+| Variable resistor | Resistance can be changed, to change the current (for example a dimmer switch) |
+| Potential divider | Two resistors (or one variable resistor) that share the p.d., to give a chosen output p.d. (see topic 4.3.3) |
+| Heater | Transfers energy to the surroundings by heating |
+| NTC thermistor | Resistance **decreases** as **temperature increases**. Used in fire alarms and thermostats |
+| Light-dependent resistor (LDR) | Resistance **decreases** as **light gets brighter**. Used in automatic street lights |
+| Ammeter | Measures current. Connected in series |
+| Voltmeter | Measures p.d. Connected in parallel |
+| Motor | Turns electrical energy into kinetic energy |
+| Bell | Rings when current flows |
+| Fuse | A thin wire that melts if the current is too big, breaking the circuit |
+| Magnetising coil | A coil that becomes an electromagnet when current flows |
+| Relay | Uses a small current in a coil to switch on a separate circuit with a bigger current |
+| Transformer | Changes the size of an alternating voltage (see topic 4.5.6) |
+
+> In circuit diagrams, draw wires as **straight lines** with square corners, and join them with a **dot** where wires connect.
+
+### Real-life example: thermistors and LDRs
+
+| Condition | Thermistor resistance | LDR resistance |
+|---|---|---|
+| Cold | High | |
+| Hot | **Low** | |
+| Dark | | High |
+| Bright light | | **Low** |
+
+A memory aid: for both, more energy in (more heat or more light) means **less resistance**.
+
+## Extended and O Level: diodes and LEDs
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+| Component | What it does |
+|---|---|
+| **Diode** | Lets current flow in **one direction only**: the direction of the triangle's arrow. In the other direction its resistance is very high |
+| **Light-emitting diode (LED)** | A diode that **gives out light** when current flows through it the right way |
+
+1. A diode is used to protect circuits if a battery is put in the wrong way round, and to change a.c. into d.c. (rectification).
+2. LEDs are used in indicator lights, displays, torches and modern room lighting, because they waste very little energy.
+
+> O Level also includes the **oscilloscope** as a circuit component (see topic 4.6).
+
+## Common mistakes
+
+- Drawing the cell the wrong way: the **long** line is **positive**.
+- Saying a thermistor's resistance goes up when hot. For an NTC thermistor it goes **down**.
+- Leaving gaps in wires or drawing curved wires.
+- Drawing the diode symbol facing the wrong way: current flows in the direction the triangle points.
+
+## Exam tips
+
+- Practise drawing every symbol from memory. One wrong symbol can lose the mark for the whole diagram.
+- Use a ruler for wires, and put a dot at every junction.`,
+  "4.3.2": `## What you need to know
+
+- That the **current is the same** at every point in a **series** circuit.
+- How to build and use **series** and **parallel** circuits.
+- How to add up the **e.m.f.** of cells in series and the **resistance** of resistors in series.
+- That in **parallel**, the current from the source is **bigger** than the current in each branch.
+- That two resistors in parallel have a combined resistance **less than either one** alone.
+- The **advantages** of connecting lamps in **parallel** in a lighting circuit.
+- Extended and O Level: the rules for **current at junctions** and **p.d.** in series and parallel, and how to **calculate** the combined resistance of two resistors in parallel.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Series circuit | Components joined one after another in a single loop |
+| Parallel circuit | Components on separate branches, each connected across the same two points |
+| Branch | One path in a parallel circuit |
+| Junction | A point where wires join and the current splits or comes together |
+| Combined resistance | The single resistance that would have the same effect as several resistors together |
+
+## Series and parallel circuits
+
+![Two circuits. Series: a battery and two lamps in one loop, with ammeters before and after the lamps all reading 0.2 A. Parallel: a battery with two lamps on separate branches, branch ammeters reading 0.3 A and 0.2 A and the main ammeter reading 0.5 A](/images/physics/4-3-2-circuits.svg)
+
+| | Series | Parallel |
+|---|---|---|
+| Current | **Same** everywhere in the loop | **Splits** at junctions; the source current is bigger than each branch current |
+| If one lamp breaks | **All** the lamps go out (the loop is broken) | The **others stay on** (their branches are still complete) |
+| Adding more lamps | Each lamp gets **dimmer** | Each lamp stays **as bright** |
+
+## Cells in series
+
+The total e.m.f. of cells in series is the **sum** of their e.m.f.s (when they all face the same way).
+
+**Example:** four 1.5 V cells in series give 4 × 1.5 = **6.0 V**.
+
+## Resistors in series
+
+> **R = R₁ + R₂ + ...**
+
+**Problem:** A 6.0 Ω and a 4.0 Ω resistor are connected in series to a 6.0 V battery. Find the total resistance and the current.
+
+1. R = 6.0 + 4.0 = 10 Ω.
+2. I = V ÷ R = 6.0 ÷ 10 = 0.60 A.
+
+**Answer:** 10 Ω and 0.60 A (the same current through both resistors)
+
+## Resistors in parallel
+
+Two resistors in parallel have a combined resistance that is **less than either resistor on its own**. There are now two paths for the current, so it is easier for it to flow.
+
+## Lamps in parallel at home
+
+House lighting circuits connect lamps in **parallel** because:
+
+1. Each lamp gets the **full mains p.d.**, so it lights at full brightness.
+2. Each lamp can be **switched on and off on its own**.
+3. If one lamp **breaks**, the others **stay on**.
+
+## Extended and O Level: the rules and calculations
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### The rules
+
+| Rule | In words |
+|---|---|
+| Current at a junction | The current **into** a junction = the current **out** of it. Charge is not lost |
+| p.d. in series | The p.d.s across the components **add up** to the total p.d. of the source |
+| p.d. in parallel | The p.d. across each branch is the **same** as the p.d. across the whole parallel arrangement |
+
+**Problem:** In the series circuit above (6.0 Ω and 4.0 Ω, 0.60 A), find the p.d. across each resistor.
+
+1. V₁ = I × R₁ = 0.60 × 6.0 = 3.6 V.
+2. V₂ = I × R₂ = 0.60 × 4.0 = 2.4 V.
+3. Check: 3.6 + 2.4 = 6.0 V, the battery p.d.
+
+**Answer:** 3.6 V and 2.4 V
+
+### Combined resistance of two resistors in parallel
+
+> **1 ÷ R = 1 ÷ R₁ + 1 ÷ R₂**, which for two resistors gives **R = (R₁ × R₂) ÷ (R₁ + R₂)**
+
+**Problem:** A 6.0 Ω and a 3.0 Ω resistor are in parallel across a 6.0 V battery. Find the combined resistance, the current in each branch and the total current.
+
+1. R = (6.0 × 3.0) ÷ (6.0 + 3.0) = 18 ÷ 9.0 = 2.0 Ω.
+2. Each branch has the full 6.0 V across it.
+3. Current in the 6.0 Ω branch = 6.0 ÷ 6.0 = 1.0 A.
+4. Current in the 3.0 Ω branch = 6.0 ÷ 3.0 = 2.0 A.
+5. Total current = 1.0 + 2.0 = 3.0 A. Check: 6.0 V ÷ 2.0 Ω = 3.0 A.
+
+**Answer:** 2.0 Ω; 1.0 A and 2.0 A; 3.0 A in total
+
+> The combined resistance (2.0 Ω) is smaller than the smaller resistor (3.0 Ω). Use this as a quick check.
+
+## Common mistakes
+
+- Saying current is used up in a series circuit. It is the **same** all the way round.
+- Adding parallel resistances like series ones. In parallel, the total is **smaller** than either.
+- Forgetting that each parallel branch has the **full** source p.d.
+
+## Exam tips
+
+- Label every ammeter and voltmeter reading on the diagram as you work them out.
+- Check your answer: series currents are all equal; parallel branch currents add up to the main current.`,
+  "4.3.3": `## What you need to know
+
+- That for a **constant current**, the p.d. across a component **increases** as its **resistance increases**.
+- Extended and O Level: how a **potential divider** works, how to use **R₁ ÷ R₂ = V₁ ÷ V₂**, and how **thermistors** and **LDRs** are used as **sensors** in potential divider circuits.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Potential divider | Two resistors in series that share (divide) the p.d. of the supply |
+| Output p.d. | The p.d. taken from across one of the resistors |
+| Sensor | A component that responds to a change in its surroundings, such as temperature or light |
+
+## Bigger resistance, bigger p.d.
+
+When the **same current** flows through two components in series, the one with the **bigger resistance** has the **bigger p.d.** across it.
+
+This follows from V = I × R: with I the same, a bigger R gives a bigger V.
+
+**Example:** in a series circuit with a current of 0.5 A, a 2 Ω resistor has 0.5 × 2 = 1 V across it, and an 8 Ω resistor has 0.5 × 8 = 4 V across it.
+
+## Extended and O Level: potential dividers and sensors
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### How a potential divider works
+
+![A potential divider: a 9.0 V supply across a 2 kilo-ohm resistor and a 1 kilo-ohm resistor in series. A voltmeter across the 1 kilo-ohm resistor reads 3.0 V and the other resistor has 6.0 V](/images/physics/4-3-3-divider.svg)
+
+Two resistors in series **share** the supply p.d. in the **same ratio** as their resistances.
+
+> **R₁ ÷ R₂ = V₁ ÷ V₂**
+
+**Problem:** A 9.0 V supply is connected across a 2.0 kΩ resistor and a 1.0 kΩ resistor in series. Find the p.d. across each.
+
+1. The resistance ratio is 2.0 : 1.0, so the p.d.s are in the ratio 2 : 1.
+2. There are 3 equal parts in total, so each part is 9.0 ÷ 3 = 3.0 V.
+3. V across 2.0 kΩ = 2 × 3.0 = 6.0 V.
+4. V across 1.0 kΩ = 1 × 3.0 = 3.0 V.
+
+**Answer:** 6.0 V and 3.0 V (check: 6.0 + 3.0 = 9.0 V)
+
+### A variable potential divider
+
+If one of the resistors is **variable** (or a single resistor has a sliding contact), you can change the output p.d. smoothly from 0 V up to the full supply p.d. This is how a volume control works.
+
+### Sensors in potential dividers
+
+Replace one resistor with a **thermistor** or an **LDR**. Its resistance changes with the surroundings, so the output p.d. changes too.
+
+![Two sensor circuits. A thermistor in series with a fixed resistor, with the output taken across the fixed resistor: as it gets hotter, the output p.d. rises. An LDR in series with a fixed resistor, with the output taken across the LDR: as it gets darker, the output p.d. rises](/images/physics/4-3-3-sensors.svg)
+
+| Sensor circuit | What happens | Use |
+|---|---|---|
+| Thermistor with a fixed resistor; output across the **fixed resistor** | Hotter: thermistor resistance **falls**, so it takes a **smaller** share of the p.d. The fixed resistor's p.d. **rises** | Fire alarm: switches on when hot |
+| LDR with a fixed resistor; output across the **LDR** | Darker: LDR resistance **rises**, so it takes a **bigger** share. The output p.d. **rises** | Street light: switches on when dark |
+
+**Real-life example:** an automatic street light. In daylight the LDR's resistance is low, so the output p.d. is low and the light stays off. At dusk the LDR's resistance rises, the output p.d. rises, and a relay switches the lamp on.
+
+## Common mistakes
+
+- Saying the bigger resistor gets the smaller p.d. In series, the **bigger** resistance gets the **bigger** share.
+- Forgetting that the two p.d.s must add up to the supply p.d.
+- Mixing up which component the output is taken across. Always check the diagram.
+
+## Exam tips
+
+- Use the ratio method: add the resistances, find what fraction each one is, and give it that fraction of the supply p.d.
+- For sensor questions, go step by step: condition changes, resistance changes, share of p.d. changes, output changes.`,
+  "4.4": `## What you need to know
+
+- The dangers of **damaged insulation**, **overheating cables**, **damp conditions** and **overloading** plugs, extension leads and sockets.
+- The **live**, **neutral** and **earth** wires in a mains circuit, and why switches and fuses go in the **live** wire.
+- How **fuses** and **trip switches** (circuit breakers) work, and how to choose the right **fuse rating**.
+- Why metal appliances must be **earthed**, or be **double insulated**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Live wire | Carries the alternating p.d. from the supply. Dangerous to touch |
+| Neutral wire | Completes the circuit back to the supply. Close to 0 V |
+| Earth wire | A safety wire connected to the ground. It normally carries no current |
+| Fuse | A thin wire that melts and breaks the circuit if the current is too big |
+| Trip switch (circuit breaker) | A switch that opens automatically if the current is too big. It can be reset |
+| Double insulated | An appliance with a plastic case and no exposed metal, so it needs no earth wire |
+| Overloading | Taking too much current from one socket, for example by plugging in many appliances with an adaptor |
+
+## Hazards
+
+| Hazard | Why it is dangerous |
+|---|---|
+| **Damaged insulation** | Bare live wires can be touched, giving an electric shock, or can touch each other, causing a fire |
+| **Overheating cables** | Too much current makes cables hot. The insulation can melt and catch fire |
+| **Damp conditions** | Water conducts electricity. Wet hands or wet appliances can give a shock. That is why there are no ordinary sockets in bathrooms |
+| **Overloading** plugs, extension leads and sockets | Too many appliances on one socket draw too much current, so the cables overheat and may start a fire |
+
+## Live, neutral and earth
+
+![The inside of a three-pin plug: the brown live wire goes to the fuse and the right-hand pin, the blue neutral wire to the left-hand pin, the green and yellow earth wire to the top pin, and a cable grip holds the cable](/images/physics/4-4-plug.svg)
+
+| Wire | Colour (in many countries) | Job |
+|---|---|---|
+| **Live** | Brown | Carries the alternating p.d. from the supply |
+| **Neutral** | Blue | Completes the circuit |
+| **Earth** | Green and yellow stripes | Safety wire, connected to the metal case |
+
+### Why switches and fuses go in the live wire
+
+1. When a switch is **off**, or a fuse has **blown**, the appliance must be cut off from the **live** wire.
+2. If the switch were in the neutral wire, switching off would stop the current, but the appliance would **still be connected to the live wire**. Touching a fault inside it could still give a shock.
+3. So switches, fuses and circuit breakers always go in the **live** wire.
+
+## Fuses and trip switches
+
+1. A **fuse** contains a thin wire. If the current gets bigger than the fuse rating, the wire **heats up and melts**, breaking the circuit.
+2. A **trip switch** (circuit breaker) detects a current that is too big and **switches off** automatically. It can be **reset** with a switch, instead of being replaced.
+
+### Choosing a fuse
+
+Common fuse ratings are **3 A, 5 A and 13 A**. Choose the fuse with a rating **just above** the normal current of the appliance.
+
+**Problem:** A hair dryer is rated 1380 W on a 230 V supply. Which fuse should it have: 3 A, 5 A or 13 A?
+
+1. Normal current I = P ÷ V = 1380 ÷ 230 = 6.0 A.
+2. A 3 A or 5 A fuse would melt during normal use.
+3. The next one up is 13 A.
+
+**Answer:** 13 A
+
+**Problem:** A 60 W lamp runs on 230 V. Which fuse?
+
+1. I = 60 ÷ 230 = 0.26 A.
+2. The smallest fuse above this is 3 A.
+
+**Answer:** 3 A
+
+> Using a fuse with too **high** a rating is dangerous: the cable could overheat before the fuse melts.
+
+## Earthing and double insulation
+
+![An appliance with a metal case. A fault makes the live wire touch the case. Current flows through the earth wire to the ground, which is a very low resistance path, so a large current blows the fuse](/images/physics/4-4-earthing.svg)
+
+### Earthing
+
+1. The metal case of an appliance (like a kettle or washing machine) is connected to the **earth wire**.
+2. If a fault makes the **live wire touch the case**, a large current flows straight through the earth wire to the ground, because it has a very **low resistance**.
+3. This large current **blows the fuse** (or trips the circuit breaker), cutting off the live supply.
+4. The case is never left live, so nobody gets a shock.
+
+### Double insulation
+
+Some appliances (like hair dryers and phone chargers) have a **plastic case** and no metal parts that can be touched. They are **double insulated** and need no earth wire. They show this symbol: a square inside a square.
+
+> A **fuse** is still needed for a double-insulated appliance. Even without an earth wire, the fuse protects the **circuit and the cables** from too much current.
+
+## Common mistakes
+
+- Saying a fuse protects people from shocks. A fuse protects the **wiring** from overheating; earthing plus the fuse protects people.
+- Choosing a fuse much bigger than needed "to be safe". The right fuse is **just above** the normal current.
+- Putting the switch in the neutral wire.
+
+## Exam tips
+
+- To explain earthing, use the full chain: **fault, live touches case, large current to earth, fuse melts, live cut off**.
+- Show your working when choosing a fuse: work out the current with I = P ÷ V first.`,
+  "4.5.1": `## What you need to know
+
+- That an **e.m.f. is induced** in a conductor when it **moves across a magnetic field**, or when a **changing magnetic field** links with it.
+- An **experiment** to show electromagnetic induction.
+- The **factors** that affect the size of the induced e.m.f.
+- Extended and O Level: that the induced e.m.f. (and current) **opposes the change** that causes it (**Lenz's law**).
+- Extended only: the **relative directions** of force, field and induced current.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Electromagnetic induction | Making an e.m.f. in a conductor by moving it through a magnetic field, or by changing the field near it |
+| Induced e.m.f. | The e.m.f. produced by electromagnetic induction |
+| Induced current | The current that flows if the conductor is part of a complete circuit |
+| Galvanometer | A very sensitive meter that shows small currents in either direction (centre-zero) |
+| Cutting field lines | Moving a wire across a magnetic field, so it crosses the field lines |
+
+## Electromagnetic induction
+
+A motor uses electricity to make movement. **Electromagnetic induction** does the opposite: it uses **movement** and **magnetism** to make **electricity**.
+
+An e.m.f. is **induced** in a conductor when:
+
+1. The conductor **moves across** a magnetic field (it **cuts** the field lines), or
+2. The magnetic field **linking** the conductor **changes** (for example, a magnet moves in or out of a coil).
+
+If the conductor is part of a complete circuit, the induced e.m.f. makes a **current** flow.
+
+> No movement and no change means **no** induced e.m.f. A magnet sitting still inside a coil induces nothing.
+
+## Experiment: a magnet and a coil
+
+![A bar magnet being pushed into a coil of wire connected to a centre-zero galvanometer. The needle flicks one way as the magnet goes in, back to zero while the magnet is still, and the other way as it is pulled out](/images/physics/4-5-1-magnet-coil.svg)
+
+1. Connect a coil of wire to a sensitive **centre-zero galvanometer**.
+2. Push a bar magnet **into** the coil. The needle **flicks one way**.
+3. Hold the magnet **still** inside the coil. The needle reads **zero**.
+4. Pull the magnet **out**. The needle flicks the **other way**.
+5. Push the S pole in instead of the N pole. The directions **reverse**.
+
+### Experiment: a wire between two magnets
+
+Move a straight wire **up and down** between the poles of a U-shaped magnet, with the wire connected to a galvanometer. The needle moves while the wire moves, and changes direction when the wire changes direction. Moving the wire **along** the field lines (from pole to pole) gives no reading, because it does not cut them.
+
+## What makes the induced e.m.f. bigger
+
+| Change | Effect |
+|---|---|
+| Move the magnet (or the wire) **faster** | Bigger e.m.f.: the field lines are cut more quickly |
+| Use a **stronger** magnet | Bigger e.m.f. |
+| Use a coil with **more turns** | Bigger e.m.f.: each turn adds its own e.m.f. |
+
+**Real-life examples:** generators in power stations, bicycle dynamos, induction hobs, the microphone in your phone.
+
+## Extended and O Level: Lenz's law
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+**Lenz's law:** the direction of an induced e.m.f. (and current) is always such that it **opposes the change** that produces it.
+
+1. Push the **N pole** of a magnet **into** a coil. The induced current makes the near end of the coil an **N pole**, which **repels** the magnet, opposing it going in.
+2. Pull the N pole **out**. The induced current reverses, making the near end an **S pole**, which **attracts** the magnet, opposing it coming out.
+3. Either way, you have to **do work** pushing or pulling against this force. That work is where the electrical energy comes from: energy is conserved.
+
+**Demonstrating it:** connect the coil to a galvanometer and use a compass to find which end of the coil becomes N while the magnet moves in. It always matches the pole being pushed in.
+
+## Extended only: the directions of force, field and induced current
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+When a wire moves across a magnetic field, the **motion**, the **field** and the **induced current** are all at **right angles** to each other. You can find the direction of the induced current with the **right-hand rule** (Fleming's right-hand rule):
+
+| Finger (right hand) | Points along |
+|---|---|
+| **Thumb** | The **motion** of the wire (the force moving it) |
+| **First finger** | The **field** (from N to S) |
+| **Second finger** | The induced **current** (conventional) |
+
+> The right hand is for **generators** (induced current). The left hand is for **motors** (topic 4.5.4).
+
+## Common mistakes
+
+- Saying a still magnet in a coil induces a current. It only does while it is **moving** (or the field is **changing**).
+- Saying more turns make the e.m.f. smaller. More turns make it **bigger**.
+- Saying the induced current helps the magnet move. It always **opposes** the change.
+
+## Exam tips
+
+- List the three factors clearly: **speed** of movement, **strength** of the field, **number of turns**.
+- For Lenz's law questions, name the pole made at the end of the coil and say whether it **repels** or **attracts** the magnet.`,
+  "4.5.2": `## What you need to know
+
+- How a simple **a.c. generator** works, with a **rotating coil** (and **slip rings** and **brushes**) or a **rotating magnet**.
+- How to sketch and read the **e.m.f.-time graph** of a generator, and link the **position of the coil** to the peaks, troughs and zeros.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| a.c. generator (alternator) | A machine that turns kinetic energy into electrical energy, making alternating current |
+| Coil | Many turns of wire wound together |
+| Slip rings | Two metal rings fixed to the coil that turn with it, so the coil stays connected to the outside circuit |
+| Brushes | Carbon blocks that press against the slip rings and carry the current to the outside circuit |
+
+## The rotating-coil generator
+
+> **Extended and O Level only.** This whole topic is for IGCSE Extended and O Level. IGCSE Core students do not need it.
+
+![A simple a.c. generator: a rectangular coil turning between the north and south poles of a magnet. Each end of the coil is fixed to its own slip ring, and two carbon brushes press on the rings and connect to a lamp](/images/physics/4-5-2-generator.svg)
+
+1. A **coil** of wire is turned between the poles of a **magnet**.
+2. As it turns, its sides **cut through the magnetic field lines**, so an **e.m.f. is induced** (topic 4.5.1).
+3. Each side of the coil moves **up** through the field, then **down**. So the e.m.f. keeps **changing direction**: it is **alternating**.
+4. Each end of the coil is joined to its own **slip ring**. The rings turn with the coil.
+5. **Brushes** press against the slip rings, so the current can flow to the outside circuit without the wires getting twisted.
+
+### The rotating-magnet generator
+
+Instead of turning the coil, you can turn a **magnet inside a fixed coil**. The changing field induces an alternating e.m.f. in the coil. No slip rings are needed, because the coil does not move. A **bicycle dynamo** works this way: the wheel turns a small magnet inside a coil.
+
+## The e.m.f.-time graph
+
+![The e.m.f. of a generator against time: a wave going up to a peak, down through zero to a trough, and back. Small pictures of the coil show it horizontal (cutting the field fastest) at the peaks and troughs, and vertical (moving along the field) at the zeros](/images/physics/4-5-2-emf-graph.svg)
+
+| Position of the coil | What the sides are doing | e.m.f. |
+|---|---|---|
+| Coil **horizontal** (parallel to the field) | Moving straight **across** the field lines, cutting them **fastest** | **Maximum** (a peak or a trough) |
+| Coil **vertical** (at 90° to the field) | Moving **along** the field lines, not cutting them | **Zero** |
+
+1. One full turn of the coil gives **one complete wave**: up to a peak, down through zero to a trough, and back to zero.
+2. The e.m.f. is **positive** for half a turn and **negative** for the other half, because each side of the coil moves up, then down.
+
+### What changes the graph
+
+| Change | Effect on the graph |
+|---|---|
+| Turn the coil **faster** | The peaks get **higher** (bigger e.m.f.) and the waves get **closer together** (higher frequency) |
+| Stronger magnet or more turns | The peaks get **higher**; the frequency stays the same |
+
+**Real-life example:** power station generators turn **50 times a second** in Pakistan (50 Hz) and **60 times a second** in Saudi Arabia (60 Hz). That sets the frequency of the mains supply.
+
+## Common mistakes
+
+- Saying the e.m.f. is biggest when the coil is vertical. It is **zero** then: the sides move along the field lines.
+- Confusing slip rings (a.c. generator) with a split-ring commutator (d.c. motor, topic 4.5.5).
+- Saying the brushes turn with the coil. The brushes stay **still**; the slip rings turn.
+
+## Exam tips
+
+- On an e.m.f.-time graph, mark one peak with "coil horizontal" and one zero with "coil vertical".
+- For "how do you get a bigger e.m.f.", give: **turn faster**, **stronger magnet**, **more turns**.`,
+  "4.5.3": `## What you need to know
+
+- The **pattern** and **direction** of the magnetic field round a **straight wire** and a **solenoid** carrying a current.
+- An **experiment** to find these field patterns.
+- How the magnetic effect of a current is used in **relays** and **loudspeakers**.
+- Extended and O Level: how the **strength** of the field varies, and how changing the **size** and **direction** of the current changes the field.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Solenoid | A long coil of wire |
+| Electromagnet | A solenoid, usually with a soft iron core, that is magnetic only while a current flows |
+| Relay | A switch worked by an electromagnet |
+| Right-hand grip rule | A way to find the direction of the field round a current |
+
+## The field round a straight wire
+
+![The magnetic field round a straight wire, seen from above with the current coming up out of the page: circles centred on the wire, getting further apart further away, with arrows going anticlockwise](/images/physics/4-5-3-wire.svg)
+
+1. The field lines are **circles** centred on the wire.
+2. The **direction** comes from the **right-hand grip rule**: grip the wire with your right hand, with your **thumb** pointing along the **current**. Your **fingers curl** the way the field goes.
+
+### Experiment: plotting the field round a wire
+
+1. Pass a thick vertical wire through a hole in a horizontal card.
+2. Turn on a large current.
+3. Sprinkle **iron filings** on the card and tap it: they form **circles** round the wire.
+4. Put **plotting compasses** on the card. They point **round** the circles, showing the direction.
+5. Reverse the current: the compasses all **turn round**.
+
+## The field of a solenoid
+
+![The magnetic field of a solenoid: field lines run straight and close together through the inside of the coil, and loop round outside from one end to the other, like the field of a bar magnet. The end where the field lines come out is the north pole](/images/physics/4-5-3-solenoid.svg)
+
+1. Outside, the field looks like the field of a **bar magnet**.
+2. **Inside**, the field lines are **straight**, **parallel** and **close together**: the field is strong and the same all through.
+3. The end the field lines come **out of** is the **north pole**.
+4. To find which end is N, use the **right-hand grip rule** on the coil: **fingers** curl the way the **current** goes round, and the **thumb** points to the **N pole**.
+
+The experiment is the same as for the wire: use iron filings and plotting compasses on a card through which the solenoid passes.
+
+## Uses: relays and loudspeakers
+
+### The relay
+
+![A relay: a small current in the coil makes the soft iron core magnetic. It attracts a pivoted iron armature, which pushes two contacts together and switches on a second circuit with a large current](/images/physics/4-5-3-relay.svg)
+
+1. A **small current** flows through the coil, which becomes an **electromagnet**.
+2. It attracts a pivoted soft iron **armature**.
+3. The armature pushes two **contacts** together, closing a **second circuit**.
+4. A small, safe current can switch on a **large current**: for example, starting a car's motor, or a street light switched by an LDR circuit.
+
+### The loudspeaker
+
+1. An **alternating current** flows through a coil attached to a paper or plastic **cone**.
+2. The coil sits in the field of a **permanent magnet**.
+3. As the current changes direction, the coil is pushed **in and out**, and the cone vibrates.
+4. The vibrating cone makes **sound waves** with the same frequency as the current.
+
+## Extended and O Level: field strength and changing the current
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+### Where the field is strongest
+
+| Arrangement | Strongest | Weaker |
+|---|---|---|
+| Straight wire | **Close to the wire** (circles close together) | Further from the wire (circles spread out) |
+| Solenoid | **Inside** the coil (uniform) | Outside, further from the ends |
+
+### Changing the current
+
+| Change | Effect on the field |
+|---|---|
+| **Bigger** current | **Stronger** field (field lines closer together) |
+| **Reverse** the current | Field **reverses direction**: a solenoid's N and S poles swap |
+
+A solenoid's field is also made stronger by **more turns** per metre and by adding a **soft iron core**.
+
+## Common mistakes
+
+- Drawing the field round a wire as straight lines. It is **circles**.
+- Using the left hand for the grip rule. Use the **right** hand.
+- Saying the field inside a solenoid is weak. It is **strongest** and most uniform inside.
+
+## Exam tips
+
+- When drawing circles round a wire, space them **further apart** as you move outwards, and add arrows.
+- For a relay, describe the chain: **small current, electromagnet, armature attracted, contacts close, large current**.`,
+  "4.5.4": `## What you need to know
+
+- An **experiment** to show that a **force** acts on a current-carrying conductor in a magnetic field, and what happens when you **reverse** the current or the field.
+- Extended and O Level: the **relative directions** of force, field and current (**Fleming's left-hand rule**).
+- Extended only: the force on **beams of charged particles** in a magnetic field.
+- O Level only: the field between two **parallel wires** and the **forces** between them.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Current-carrying conductor | A wire with a current flowing through it |
+| Motor effect | The force on a current-carrying wire in a magnetic field |
+| Fleming's left-hand rule | A way to find the direction of the force |
+| Beam of charged particles | A stream of moving electrons or other charged particles |
+
+## The motor effect
+
+A wire carrying a current has its own magnetic field (topic 4.5.3). Put it in **another** magnetic field and the two fields interact: the wire feels a **force**. This is the **motor effect**.
+
+### Experiment: the catapult
+
+![A wire between the poles of a magnet, seen end on, with the north pole above and the south pole below so the field points down. The current flows into the page, and the force on the wire points to the left, at right angles to both the field and the current. Reversing the current makes the force point to the right](/images/physics/4-5-4-catapult.svg)
+
+1. Hang a short piece of bare wire (or lay a copper rod on two metal rails) between the poles of a U-shaped magnet.
+2. Connect it to a low-voltage power supply and switch on.
+3. The wire **jumps** sideways: a force acts on it, at **right angles** to both the field and the current.
+
+| Change | Effect on the force |
+|---|---|
+| **Reverse the current** | Force **reverses**: the wire jumps the other way |
+| **Reverse the field** (turn the magnet round) | Force **reverses** |
+| Reverse **both** | Force is in the **original** direction |
+| Bigger current or stronger magnet | **Bigger** force |
+
+> There is **no** force if the wire is **parallel** to the field lines. The force is biggest when the wire is at **90°** to the field.
+
+## Extended and O Level: Fleming's left-hand rule
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+The force, the field and the current are all at **right angles** to each other. Use your **left hand**:
+
+![Fleming's left-hand rule: the thumb, first finger and second finger of the left hand held at right angles. The thumb shows the force (motion), the first finger shows the field, and the second finger shows the current](/images/physics/4-5-4-lhr.svg)
+
+| Finger (left hand) | Points along |
+|---|---|
+| **Thu**mb | **Thrust** (the force, the motion) |
+| **F**irst finger | **F**ield (from N to S) |
+| Se**c**ond finger | **C**urrent (conventional, + to −) |
+
+**Problem:** A wire runs from left to right across a field that points into the page. Which way is the force?
+
+1. First finger into the page (field).
+2. Second finger to the right (current).
+3. Your thumb now points **up** the page.
+
+**Answer:** up the page
+
+## Extended only: beams of charged particles
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+A beam of moving charged particles is a current, so it also feels a force in a magnetic field. The beam **curves**.
+
+1. For a beam of **positive** particles, use the left-hand rule with the second finger along the beam's direction.
+2. For a beam of **electrons** (negative), the conventional current is in the **opposite** direction to their motion. Point your second finger **against** the way the electrons travel.
+3. The force is always at right angles to the motion, so the beam bends into a **curve**.
+
+## O Level only: forces between parallel wires
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+Two long **parallel wires** carrying currents each sit in the other's magnetic field, so each feels a force.
+
+| Currents | Force between the wires |
+|---|---|
+| In the **same** direction | **Attract** |
+| In **opposite** directions | **Repel** |
+
+1. Between two wires with currents in the **same** direction, their fields point in **opposite** directions and partly cancel. The field is **weaker** between the wires than outside, so the wires are pushed **together**.
+2. With currents in **opposite** directions, the fields between the wires point the **same** way and add up. The field is **stronger** between them, so the wires are pushed **apart**.
+
+## Common mistakes
+
+- Using the right hand for the motor effect. Motors use the **left** hand.
+- Forgetting that the electron flow is **opposite** to conventional current.
+- Saying reversing both the current and the field reverses the force. Reversing both gives the **same** direction as before.
+
+## Exam tips
+
+- When using Fleming's left-hand rule, say which finger is which before giving the answer.
+- In the catapult experiment, say what you see (the wire moves) and what each change does to the direction.`,
+  "4.5.5": `## What you need to know
+
+- That a current-carrying **coil** in a magnetic field may feel a **turning effect**.
+- That the turning effect **increases** with **more turns** on the coil, a **bigger current** and a **stronger magnetic field**.
+- Extended and O Level: how an **electric motor** works, including the **split-ring commutator** and the **brushes**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| d.c. motor | A machine that uses direct current to make something turn |
+| Turning effect | The moment (topic 1.5.2) that makes the coil rotate |
+| Split-ring commutator | A ring split into two halves, fixed to the coil, which reverses the current every half turn |
+| Brushes | Carbon blocks that press on the commutator and carry current into the coil |
+
+## The turning effect on a coil
+
+Put a rectangular coil carrying a current in a magnetic field:
+
+1. The two long **sides** of the coil carry current in **opposite directions**.
+2. So the motor effect (topic 4.5.4) pushes one side **up** and the other side **down**.
+3. These two forces make a **turning effect**, and the coil **rotates**.
+
+| Change | Effect on the turning effect |
+|---|---|
+| **More turns** on the coil | **Bigger**: each turn adds its own force |
+| **Bigger current** | **Bigger** |
+| **Stronger** magnetic field | **Bigger** |
+| Reverse the current or the field | Coil turns the **other way** |
+
+**Real-life examples:** electric fans, washing machines, hair dryers, toy cars, electric vehicles, the motor that spins a hard disc.
+
+## Extended and O Level: how a d.c. motor keeps turning
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+![A d.c. motor: a rectangular coil between the north and south poles of a magnet. The ends of the coil are fixed to the two halves of a split-ring commutator. Two carbon brushes press on the commutator and connect it to a d.c. supply. Arrows show the force up on one side of the coil and down on the other](/images/physics/4-5-5-motor.svg)
+
+1. Current flows in through one **brush**, into one half of the **commutator**, round the **coil**, and out through the other half and the other brush.
+2. The forces on the two sides of the coil (one up, one down) make it **turn**.
+3. When the coil reaches the **vertical** position, the gaps in the split ring pass the brushes. Each brush now touches the **other half** of the ring.
+4. This **reverses the current** in the coil every **half turn**.
+5. So the side that was being pushed **up** is now on the other side, and is pushed **down**. The forces keep turning the coil in the **same direction**.
+6. The coil's **momentum** carries it past the vertical position, where the forces have no turning effect.
+
+> Without the commutator, the coil would just rock back and forth and stop in the vertical position.
+
+**Ways to make a motor more powerful and smoother:** more turns, a bigger current, a stronger magnet, winding the coil on a **soft iron core**, and using **several coils** at different angles.
+
+## Common mistakes
+
+- Saying the commutator reverses the current every full turn. It is every **half** turn.
+- Confusing the split-ring commutator (d.c. motor) with slip rings (a.c. generator).
+- Saying the brushes rotate. The **commutator** rotates; the brushes stay still.
+
+## Exam tips
+
+- To explain the commutator, use the words: "reverses the current in the coil every half turn, so the coil keeps turning the same way".
+- List the three ways to increase the turning effect: **more turns, bigger current, stronger field**.`,
+  "4.5.6": `## What you need to know
+
+- What a simple **transformer** is: two coils on a **soft iron core**.
+- The terms **primary**, **secondary**, **step-up** and **step-down**.
+- How to use **Vp ÷ Vs = Np ÷ Ns**.
+- How transformers are used for **high-voltage transmission** of electricity, and the **advantages** of high voltages.
+- Extended and O Level: **how** a transformer works.
+- Extended only: **IpVp = IsVs** for a 100% efficient transformer, and using **P = I²R** to explain why high voltages reduce power losses.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Transformer | A device that changes the size of an **alternating** voltage |
+| Primary coil | The input coil, connected to the a.c. supply |
+| Secondary coil | The output coil |
+| Step-up transformer | Makes the voltage **bigger**: more turns on the secondary |
+| Step-down transformer | Makes the voltage **smaller**: fewer turns on the secondary |
+| National grid | The network of cables that carries electricity from power stations to homes |
+
+## The transformer
+
+![A transformer: a square soft iron core with a primary coil wound on the left side, connected to an a.c. input, and a secondary coil wound on the right side, connected to the output](/images/physics/4-5-6-transformer.svg)
+
+A transformer has:
+
+1. A **primary coil**, connected to the a.c. input.
+2. A **secondary coil**, which gives the output.
+3. A **soft iron core** linking the two coils. Soft iron is easily magnetised and demagnetised.
+
+| Type | Turns | Voltage |
+|---|---|---|
+| **Step-up** | Secondary has **more** turns than primary | Output voltage is **bigger** |
+| **Step-down** | Secondary has **fewer** turns than primary | Output voltage is **smaller** |
+
+## The transformer equation
+
+> **Vp ÷ Vs = Np ÷ Ns**
+
+| Symbol | Means |
+|---|---|
+| Vp, Vs | Voltage across the primary and the secondary |
+| Np, Ns | Number of turns on the primary and the secondary |
+
+**Problem:** A phone charger transformer has 2000 turns on the primary and 100 turns on the secondary. The mains input is 230 V. Find the output voltage.
+
+1. Vp ÷ Vs = Np ÷ Ns, so Vs = Vp × Ns ÷ Np.
+2. Vs = 230 × 100 ÷ 2000.
+3. Vs = 11.5 V.
+
+**Answer:** 11.5 V (a step-down transformer)
+
+**Problem:** A power station generator gives 25 000 V. A transformer steps this up to 400 000 V. If the primary has 500 turns, how many turns does the secondary need?
+
+1. Ns = Np × Vs ÷ Vp = 500 × 400 000 ÷ 25 000.
+2. Ns = 8000 turns.
+
+**Answer:** 8000 turns
+
+## High-voltage transmission
+
+![The national grid: a power station, a step-up transformer raising the voltage to 400 000 V for the long-distance cables on pylons, then a step-down transformer near the town lowering it to 230 V for homes](/images/physics/4-5-6-grid.svg)
+
+1. Power stations produce electricity at about 25 000 V.
+2. A **step-up** transformer raises it to a very **high voltage** (such as 400 000 V) for the long-distance cables.
+3. Near towns, **step-down** transformers lower it in stages to a **safe** voltage for homes (230 V in many countries).
+
+**Advantages of transmitting at high voltage:**
+
+1. For the same power, a high voltage means a **small current**.
+2. A small current wastes **less energy** heating the cables, so **less power is lost**.
+3. Thinner, **cheaper** cables can be used.
+
+## Extended and O Level: how a transformer works
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+1. An **alternating current** in the primary coil makes an **alternating magnetic field** in the soft iron core.
+2. The core carries this **changing** field through the secondary coil.
+3. The changing field **induces an alternating e.m.f.** in the secondary coil (electromagnetic induction, topic 4.5.1).
+
+> A transformer only works with **a.c.** A steady d.c. makes a **steady** field, which does not change, so nothing is induced in the secondary.
+
+## Extended only: power and power losses
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+### Power in and power out
+
+For a transformer that is **100% efficient**, the power going in equals the power coming out:
+
+> **Ip × Vp = Is × Vs**
+
+**Problem:** A 100% efficient transformer steps 230 V down to 11.5 V. The primary current is 0.50 A. Find the secondary current.
+
+1. Ip × Vp = Is × Vs.
+2. 0.50 × 230 = Is × 11.5.
+3. Is = 115 ÷ 11.5 = 10 A.
+
+**Answer:** 10 A. Stepping the voltage **down** steps the current **up**.
+
+### Power lost in cables: P = I²R
+
+The power wasted heating a cable is:
+
+> **P = I² × R**
+
+**Problem:** A power station sends 1 000 000 W (1 MW) along cables with a total resistance of 10 Ω. Compare the power lost at 10 000 V and at 100 000 V.
+
+| Voltage | Current I = P ÷ V | Power lost = I² × R |
+|---|---|---|
+| 10 000 V | 1 000 000 ÷ 10 000 = 100 A | 100² × 10 = 100 000 W (10% wasted) |
+| 100 000 V | 1 000 000 ÷ 100 000 = 10 A | 10² × 10 = 1000 W (0.1% wasted) |
+
+1. Ten times the voltage gives one tenth of the current.
+2. The power lost depends on **current squared**, so it falls to **one hundredth**.
+
+**Answer:** 100 000 W at 10 000 V, but only 1000 W at 100 000 V. That is why the grid uses very high voltages.
+
+## Common mistakes
+
+- Saying a transformer works with d.c. It needs **a.c.**
+- Putting the numbers in the wrong places: keep **p** with **p** and **s** with **s**.
+- Saying a step-up transformer gives more power. It raises the **voltage** but lowers the **current**; the power cannot increase.
+
+## Exam tips
+
+- Learn the advantages of high-voltage transmission as a chain: **high voltage, low current, less heating, less energy lost**.
+- Check your answer: if the secondary has more turns, the output voltage must be bigger.`,
+  "4.6": `## What you need to know
+
+> **O Level only.** This whole topic is for O Level 5054. It is not in the IGCSE 0625 syllabus.
+
+- That an **oscilloscope** displays **waveforms**: it shows how a p.d. changes with time.
+- How to use the **Y-gain** setting to measure a **p.d.**
+- How to use the **timebase** setting to measure **short time intervals**, and so find the **frequency** of a signal.
+- You do **not** need to know how an oscilloscope is built.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Oscilloscope | An instrument that draws a graph of p.d. against time on a screen |
+| Trace | The line drawn on the screen |
+| Division | One square of the grid on the screen (usually 1 cm) |
+| Y-gain | How many volts each division up the screen stands for (V/div) |
+| Timebase | How much time each division across the screen stands for (ms/div) |
+| Period | The time for one complete wave |
+| Peak p.d. | The biggest p.d., measured from the centre line to the top of a wave |
+
+## What an oscilloscope shows
+
+An oscilloscope draws a **graph** on its screen:
+
+1. The **vertical** (Y) direction shows **p.d.**
+2. The **horizontal** (X) direction shows **time**.
+
+So the trace shows the **shape** of a signal: a flat line for a steady d.c. p.d., a wave for a.c., or the shape of a sound wave from a microphone (topic 3.4).
+
+## Measuring p.d. with the Y-gain
+
+![An oscilloscope screen with a grid. An a.c. wave rises 3 divisions above the centre line at its peaks, and one complete wave is 4 divisions wide. The settings show Y-gain 2 V per division and timebase 5 ms per division](/images/physics/4-6-scope.svg)
+
+> **p.d. = number of divisions × Y-gain**
+
+**Problem:** The peak of the wave is 3 divisions above the centre line. The Y-gain is 2 V/div. Find the peak p.d.
+
+1. Peak p.d. = 3 × 2.
+2. Peak p.d. = 6 V.
+
+**Answer:** 6 V
+
+## Measuring time with the timebase
+
+> **time = number of divisions × timebase setting**
+
+**Problem:** One complete wave is 4 divisions wide. The timebase is 5 ms/div. Find the period and the frequency.
+
+1. Period T = 4 × 5 ms = 20 ms = 0.020 s.
+2. Frequency f = 1 ÷ T = 1 ÷ 0.020.
+3. f = 50 Hz.
+
+**Answer:** period 20 ms, frequency 50 Hz
+
+> **frequency = 1 ÷ period**, with the period in **seconds**.
+
+**Real-life uses:** checking the shape of a signal in electronic circuits, comparing sound waves (loudness, pitch and timbre in topic 3.4), and timing very short events such as an echo.
+
+## Common mistakes
+
+- Measuring the peak p.d. from the bottom of a trough to the top of a peak. That gives **twice** the peak p.d. Measure from the **centre line**.
+- Forgetting to change ms to s before using f = 1 ÷ T.
+- Counting the number of peaks instead of measuring the width of **one** complete wave.
+
+## Exam tips
+
+- Write down the setting with its unit (V/div or ms/div) before you calculate.
+- For better accuracy, measure across **several** complete waves and divide by the number of waves.`,
+  "5.1.1": `## What you need to know
+
+- The structure of an atom: a **positively charged nucleus** with **negatively charged electrons** orbiting it.
+- How atoms form **positive ions** (by losing electrons) and **negative ions** (by gaining electrons).
+- Extended and O Level: how the **alpha-particle scattering experiment** gave evidence for the nuclear model of the atom.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Atom | The smallest part of an element |
+| Nucleus | The tiny, heavy, positively charged centre of an atom |
+| Electron | A tiny negatively charged particle that orbits the nucleus |
+| Ion | An atom that has lost or gained electrons, so it has an overall charge |
+| Alpha particle | A small, positively charged particle (a helium nucleus) given out by some radioactive materials |
+
+## The structure of the atom
+
+![A simple atom: a tiny positive nucleus in the centre with negative electrons in orbits around it. Most of the atom is empty space](/images/physics/5-1-1-atom.svg)
+
+1. At the centre is a tiny **nucleus**. It is **positively charged**.
+2. **Electrons** orbit the nucleus. They are **negatively charged**.
+3. Most of the atom is **empty space**.
+4. A normal atom is **neutral**: the positive charge of the nucleus equals the total negative charge of the electrons.
+
+> The nucleus is about **100 000 times smaller** than the atom. If an atom were the size of a football stadium, the nucleus would be about the size of a pea on the centre spot.
+
+## Ions
+
+An atom can lose or gain electrons. It then has an overall charge and is called an **ion**.
+
+| What happens | Result | Example |
+|---|---|---|
+| Atom **loses** one or more electrons | **Positive** ion (more positive charge than negative) | A sodium atom loses 1 electron and becomes Na⁺ |
+| Atom **gains** one or more electrons | **Negative** ion (more negative charge than positive) | A chlorine atom gains 1 electron and becomes Cl⁻ |
+
+> Only **electrons** move when ions form. The nucleus does not change.
+
+## Extended and O Level: the alpha-particle scattering experiment
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+About 100 years ago, scientists (Geiger and Marsden, working with Rutherford) fired **alpha particles** at a very thin sheet of **gold foil** and watched where they went.
+
+![Alpha particles fired at gold atoms: most pass straight through the empty space, a few are deflected by small angles when they pass near a nucleus, and a very few bounce almost straight back after heading straight at a nucleus](/images/physics/5-1-1-scattering.svg)
+
+| What they saw | What it showed |
+|---|---|
+| **Most** alpha particles went **straight through** | The atom is mostly **empty space**, and the nucleus is **very small** |
+| **Some** were deflected (bent) through **small angles** | The nucleus is **positively charged**: it repels the positive alpha particles that pass close to it |
+| A **very few** bounced **back** | The nucleus contains **most of the mass** of the atom: it is heavy enough to turn a fast alpha particle right round |
+
+This disproved the older "plum pudding" model, where positive charge was spread through the whole atom. It led to the **nuclear model**: a tiny, heavy, positive nucleus with electrons around it.
+
+## Common mistakes
+
+- Saying the nucleus is negative. It is **positive**; the electrons are negative.
+- Saying a positive ion has gained protons. It has **lost electrons**.
+- Saying most alpha particles bounced back. **Most** went straight through; only a **very few** bounced back.
+
+## Exam tips
+
+- For the scattering experiment, link each observation to one conclusion, as in the table.
+- Learn the three conclusions: **small nucleus with empty space around it**, **most of the mass**, **positive charge**.`,
+  "5.1.2": `## What you need to know
+
+- That the nucleus is made of **protons** and **neutrons**, and the relative charges of protons, neutrons and electrons.
+- What the **proton number (Z)** and **nucleon number (A)** are, and how to find the number of **neutrons**.
+- How to use **nuclide notation**.
+- What an **isotope** is.
+- Extended and O Level: **nuclear fission** and **nuclear fusion**, with nuclide equations.
+- Extended only: how Z and A link to the **relative charge** and **relative mass** of the nucleus.
+- O Level only: **chain reactions** and how a nuclear reactor is **controlled**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Proton | A particle in the nucleus with a positive charge |
+| Neutron | A particle in the nucleus with no charge |
+| Nucleon | Any particle in the nucleus: a proton or a neutron |
+| Proton number (atomic number), Z | The number of protons in the nucleus |
+| Nucleon number (mass number), A | The total number of protons and neutrons in the nucleus |
+| Isotope | A form of an element with the same number of protons but a different number of neutrons |
+| Nuclide | A particular nucleus, with a particular number of protons and neutrons |
+
+## Inside the nucleus
+
+The nucleus contains **protons** and **neutrons**.
+
+| Particle | Where it is | Relative charge | Relative mass |
+|---|---|---|---|
+| Proton | Nucleus | **+1** | 1 |
+| Neutron | Nucleus | **0** | 1 |
+| Electron | Orbiting the nucleus | **−1** | About 1/2000 (almost nothing) |
+
+## Proton number, nucleon number and nuclide notation
+
+![Nuclide notation for carbon-12: the nucleon number 12 written at the top left of the symbol C, and the proton number 6 at the bottom left. Underneath: 6 protons and 12 minus 6 equals 6 neutrons](/images/physics/5-1-2-nuclide.svg)
+
+> **number of neutrons = nucleon number − proton number = A − Z**
+
+In **nuclide notation**, the nucleon number A is written at the **top left** of the element symbol, and the proton number Z at the **bottom left**. For example, carbon-12 is written with 12 at the top left and 6 at the bottom left of C.
+
+**Problem:** Uranium-235 has proton number 92 and nucleon number 235. How many protons, neutrons and electrons does a neutral atom have?
+
+1. Protons = Z = 92.
+2. Neutrons = A − Z = 235 − 92 = 143.
+3. A neutral atom has as many electrons as protons: 92.
+
+**Answer:** 92 protons, 143 neutrons, 92 electrons
+
+> Every atom of the same **element** has the same proton number. Change the number of protons and you have a different element.
+
+## Isotopes
+
+**Isotopes** are forms of the same element with the **same number of protons** but a **different number of neutrons**. An element may have several isotopes.
+
+| Isotope | Protons (Z) | Neutrons (A − Z) | Nucleon number (A) |
+|---|---|---|---|
+| Carbon-12 | 6 | 6 | 12 |
+| Carbon-13 | 6 | 7 | 13 |
+| Carbon-14 | 6 | 8 | 14 |
+
+All three are carbon, because they all have 6 protons, and they react chemically in the same way. Carbon-14 is radioactive (see topic 5.2.3).
+
+## Extended and O Level: fission and fusion
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+![Fission: a neutron hits a uranium-235 nucleus, which splits into two smaller nuclei and releases three neutrons and energy. Fusion: two light hydrogen nuclei join to make a helium nucleus, releasing a neutron and energy](/images/physics/5-1-2-fission-fusion.svg)
+
+### Nuclear fission
+
+**Fission** is the **splitting** of a large nucleus into two smaller nuclei.
+
+1. A slow **neutron** is absorbed by a large nucleus such as **uranium-235**.
+2. The nucleus becomes unstable and **splits** into two smaller **daughter nuclei**.
+3. It also releases **two or three neutrons** and a large amount of **energy**.
+
+> **²³⁵₉₂U + ¹₀n → ¹⁴¹₅₆Ba + ⁹²₃₆Kr + 3 ¹₀n + energy**
+
+Check the equation balances:
+
+1. Top numbers (nucleons): 235 + 1 = 236, and 141 + 92 + 3 = 236.
+2. Bottom numbers (charge): 92 + 0 = 92, and 56 + 36 + 0 = 92.
+
+Fission is used in **nuclear power stations**.
+
+### Nuclear fusion
+
+**Fusion** is the **joining** of two light nuclei to make a heavier nucleus.
+
+> **²₁H + ³₁H → ⁴₂He + ¹₀n + energy**
+
+Check: top numbers 2 + 3 = 5 and 4 + 1 = 5; bottom numbers 1 + 1 = 2 and 2 + 0 = 2.
+
+Fusion releases energy in the **Sun** and other **stars**. It needs a huge temperature, because the positive nuclei repel each other and must collide very fast to join.
+
+### Mass and energy
+
+In both fission and fusion, the total **mass** of the particles after the reaction is very slightly **less** than before. This "missing" mass has been changed into a large amount of **energy**. (You do not need to calculate it.)
+
+## Extended only: what Z and A tell you
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+1. The **proton number Z** tells you the **relative charge** of the nucleus: a nucleus with Z = 6 has a charge of +6 (relative to one proton).
+2. The **nucleon number A** tells you the **relative mass** of the nucleus: a nucleus with A = 12 has about 12 times the mass of one proton.
+
+## O Level only: chain reactions and nuclear reactors
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+![A chain reaction: one neutron splits a uranium nucleus, releasing three neutrons. Each of these splits another nucleus, releasing more neutrons, so the number of fissions grows quickly](/images/physics/5-1-2-chain.svg)
+
+1. Each fission releases **two or three neutrons**.
+2. Each of these can cause **another** fission, which releases more neutrons, and so on.
+3. This is a **chain reaction**. Uncontrolled, it grows very fast and releases a huge amount of energy (as in a nuclear bomb).
+
+In a **nuclear reactor**, the chain reaction is **controlled** so that, on average, exactly **one** neutron from each fission causes another fission.
+
+| Part | What it does |
+|---|---|
+| **Moderator** (water or graphite) | Slows down the fast neutrons, so they are more likely to be absorbed by uranium-235 and cause fission |
+| **Control rods** (boron or cadmium) | **Absorb** neutrons. Lowering them in slows the reaction; raising them out speeds it up |
+| **Coolant** (water or gas) | Carries the heat away from the reactor core to make steam for the turbines |
+
+## Common mistakes
+
+- Saying the nucleon number is the number of neutrons. It is protons **plus** neutrons.
+- Saying isotopes have different numbers of protons. They have the **same** protons, different **neutrons**.
+- Mixing up fission (**splitting**) and fusion (**joining**).
+
+## Exam tips
+
+- Always check nuclide equations: the top numbers must add up the same on both sides, and so must the bottom numbers.
+- To find neutrons, always use A − Z.`,
+  "5.2.1": `## What you need to know
+
+- What **background radiation** is, and its main **sources**.
+- That ionising radiation is measured with a **detector** connected to a **counter**.
+- That **count rate** is measured in counts per second or counts per minute.
+- Extended and O Level: how to find the **corrected count rate** by taking away the background.
+- O Level only: which detectors are used for **alpha**, **beta** and **gamma** radiation.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Ionising radiation | Radiation that can knock electrons off atoms, turning them into ions |
+| Background radiation | Radiation that is around us all the time, from natural and man-made sources |
+| Detector | A device that responds when ionising radiation hits it, such as a Geiger-Müller tube |
+| Count rate | The number of counts the detector records each second or each minute |
+| Corrected count rate | The count rate from a source after the background count rate has been taken away |
+
+## Background radiation
+
+**Background radiation** is the ionising radiation that is around us **all the time**, wherever we are. It is not dangerous at normal levels.
+
+The main sources:
+
+| Source | Where it comes from |
+|---|---|
+| **Radon gas** in the air | A radioactive gas that seeps out of rocks and soil, and can collect in houses. In most places it is the **largest** single source of background radiation |
+| **Rocks and buildings** | Rocks such as granite contain radioactive elements; so do bricks and concrete made from them |
+| **Food and drink** | Tiny amounts of radioactive isotopes, such as potassium-40 in bananas, are taken into our bodies |
+| **Cosmic rays** | High-energy radiation from space. People on long aeroplane flights get more |
+
+Smaller amounts come from medical X-rays and from nuclear power and past nuclear tests.
+
+## Detecting and measuring radiation
+
+![A Geiger-Müller tube pointing at a radioactive source, connected by a cable to a counter that shows the number of counts](/images/physics/5-2-1-detector.svg)
+
+1. Ionising radiation is detected with a **detector** connected to a **counter**. A common one is the **Geiger-Müller (GM) tube**.
+2. Each time radiation enters the tube, it makes a small pulse of current, and the counter adds **one count**.
+3. The **count rate** is the number of counts in a certain time, in **counts per second** or **counts per minute**.
+
+> Even with no source nearby, the counter keeps clicking. That is the background radiation.
+
+## Extended and O Level: corrected count rate
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+A detector near a source records radiation from the source **and** from the background. To find the count rate from the source alone:
+
+> **corrected count rate = measured count rate − background count rate**
+
+**Problem:** With no source, a GM tube records 15 counts/min. With a source in place, it records 75 counts/min. Find the corrected count rate.
+
+1. Corrected count rate = 75 − 15.
+2. Corrected count rate = 60 counts/min.
+
+**Answer:** 60 counts/min
+
+> Measure the background for a **long** time (several minutes) and find the average, because radioactive decay is random.
+
+## O Level only: which detector for which radiation
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+| Radiation | Detector |
+|---|---|
+| **Alpha** particles | A **cloud chamber** (alpha particles leave short, thick, straight tracks) or a **spark counter** (alpha particles cause sparks between two wires) |
+| **Beta** and **gamma** radiation | A **Geiger-Müller tube** and counter |
+
+Alpha particles cannot get through the window of most GM tubes, so other detectors are used for them.
+
+## Common mistakes
+
+- Forgetting to take away the background count before using a count rate.
+- Saying background radiation comes only from nuclear power stations. Most of it is **natural**: radon, rocks, food and cosmic rays.
+- Giving a count rate without its unit (counts/s or counts/min).
+
+## Exam tips
+
+- Learn the four main background sources: **radon gas, rocks and buildings, food and drink, cosmic rays**.
+- In any experiment with a source, say you would **measure the background first** and subtract it.`,
+  "5.2.2": `## What you need to know
+
+- That radiation is given out by a nucleus **spontaneously** and in **random** directions.
+- What **alpha (α)**, **beta (β)** and **gamma (γ)** radiation are, and how they compare in **ionising effect** and **penetrating power**.
+- Extended and O Level: how α, β and γ are **deflected** by electric and magnetic fields.
+- Extended only: **why** they have different ionising effects, using **kinetic energy** and **charge**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Spontaneous | Happens by itself, without any cause from outside |
+| Random | Cannot be predicted: you cannot tell which nucleus will decay next, or when, or which way the radiation will go |
+| Ionising effect | How strongly the radiation knocks electrons off atoms it passes |
+| Penetrating power | How far the radiation can travel through materials |
+| Alpha particle (α) | Two protons and two neutrons: a helium nucleus |
+| Beta particle (β) | A fast-moving electron, given out by the nucleus |
+| Gamma ray (γ) | High-frequency electromagnetic radiation |
+
+## The three types of radiation
+
+Emission from a nucleus is **spontaneous** (nothing triggers it) and **random** in direction.
+
+| | Alpha (α) | Beta (β) | Gamma (γ) |
+|---|---|---|---|
+| What it is | 2 protons + 2 neutrons (a helium nucleus) | A fast electron from the nucleus | An electromagnetic wave |
+| Charge | +2 | −1 | 0 |
+| Mass | Heavy (4) | Very light | None |
+| Ionising effect | **Strong** | Medium | **Weak** |
+| Penetrating power | **Weak** | Medium | **Strong** |
+| Stopped by | A sheet of **paper**, a few cm of air, or skin | A few mm of **aluminium** | Several cm of **lead** or thick concrete (reduced, not fully stopped) |
+
+![Alpha, beta and gamma radiation going towards a sheet of paper, a few millimetres of aluminium and a thick block of lead. Alpha is stopped by the paper, beta passes the paper but is stopped by the aluminium, and gamma passes through both and is only reduced by the lead](/images/physics/5-2-2-penetration.svg)
+
+> The more strongly radiation ionises, the **less** it penetrates. Alpha uses up its energy quickly by ionising lots of atoms, so it does not get far.
+
+## Extended and O Level: deflection in electric and magnetic fields
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+![Alpha, beta and gamma radiation passing between two charged plates. Alpha bends a little towards the negative plate, beta bends a lot towards the positive plate, and gamma goes straight through](/images/physics/5-2-2-deflection.svg)
+
+| Radiation | In an electric field (between charged plates) | In a magnetic field |
+|---|---|---|
+| Alpha (+) | Bends **a little** towards the **negative** plate | Bends a little one way |
+| Beta (−) | Bends **a lot** towards the **positive** plate | Bends a lot the **opposite** way to alpha |
+| Gamma (no charge) | **Not** deflected | **Not** deflected |
+
+1. Alpha and beta are deflected because they are **charged**. They bend in **opposite** directions because their charges are opposite.
+2. Beta bends **more** than alpha because it is **much lighter**.
+3. Gamma has **no charge**, so it goes straight on.
+
+> In a magnetic field, use Fleming's left-hand rule (topic 4.5.4). Remember that beta particles are negative, so the conventional current is **opposite** to the direction they move.
+
+## Extended only: why alpha ionises most
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+| Radiation | Kinetic energy | Charge | Ionising effect |
+|---|---|---|---|
+| Alpha | Large, and it is slow and heavy, so it spends a long time near each atom | **+2** (biggest) | **Strongest** |
+| Beta | Smaller mass, much faster | −1 | Medium |
+| Gamma | No charge to pull on electrons | 0 | **Weakest** |
+
+1. A **bigger charge** pulls or pushes harder on the electrons of atoms it passes, so it knocks more of them off.
+2. Alpha particles are **slow and heavy** with a large kinetic energy. They spend longer near each atom and can ionise many atoms before losing all their energy.
+3. Gamma rays have **no charge**, so they only rarely ionise an atom.
+
+## Common mistakes
+
+- Saying gamma is stopped by aluminium. Gamma needs thick **lead** or concrete, and even then is only reduced.
+- Mixing up ionising and penetrating: alpha is the **most** ionising and the **least** penetrating.
+- Saying beta particles are electrons from the electron shells. They come from the **nucleus**.
+
+## Exam tips
+
+- Learn the table: paper, aluminium, lead.
+- In deflection questions, say which way each bends **and** why (its charge), and that beta bends more because it is lighter.`,
+  "5.2.3": `## What you need to know
+
+- That **radioactive decay** is a change in an **unstable** nucleus that gives out α, β and/or γ radiation, and that it is **spontaneous** and **random**.
+- That in **α-decay** and **β-decay**, the nucleus becomes a **different element**.
+- Extended and O Level: how to write **decay equations** in nuclide notation.
+- Extended only: **why** some isotopes are radioactive, and what happens in **β-decay** (a neutron becomes a proton and an electron).
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Unstable nucleus | A nucleus that will decay at some point, giving out radiation |
+| Radioactive decay | The change of an unstable nucleus, giving out α, β or γ radiation |
+| Parent nucleus | The nucleus before it decays |
+| Daughter nucleus | The nucleus left after the decay |
+
+## Radioactive decay
+
+Some nuclei are **unstable**. Sooner or later, each one **decays**: it changes and gives out radiation.
+
+1. Decay is **spontaneous**: nothing outside makes it happen, and heating or squeezing the material does not change it.
+2. Decay is **random**: you cannot predict **which** nucleus will decay next, or **when**.
+3. But with millions of nuclei, the **average** behaviour is very predictable. That is why the half-life (topic 5.2.4) is the same every time.
+
+| Decay | What changes |
+|---|---|
+| **Alpha** decay | The nucleus loses 2 protons and 2 neutrons. It becomes a **different element** |
+| **Beta** decay | One neutron turns into a proton. The nucleus becomes a **different element** |
+| **Gamma** emission | The nucleus loses energy only. It stays the **same element** |
+
+## Extended and O Level: decay equations
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+In a decay equation, the top numbers (nucleon numbers) and the bottom numbers (proton numbers, or charges) must **add up to the same** on both sides.
+
+| Particle | Nuclide notation |
+|---|---|
+| Alpha particle | ⁴₂He (or ⁴₂α) |
+| Beta particle | ⁰₋₁e (or ⁰₋₁β) |
+| Gamma ray | ⁰₀γ |
+
+### Alpha decay
+
+> **²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He**
+
+1. Nucleon number goes **down by 4**: from 238 to 234.
+2. Proton number goes **down by 2**: from 92 to 90. Uranium becomes thorium.
+3. Check: 234 + 4 = 238, and 90 + 2 = 92.
+
+### Beta decay
+
+> **¹⁴₆C → ¹⁴₇N + ⁰₋₁e**
+
+1. Nucleon number **stays the same**: 14.
+2. Proton number goes **up by 1**: from 6 to 7. Carbon becomes nitrogen.
+3. Check: 14 + 0 = 14, and 7 + (−1) = 6.
+
+### Gamma emission
+
+> **⁹⁹ᵐ₄₃Tc → ⁹⁹₄₃Tc + ⁰₀γ**
+
+The small **m** after 99 means the nucleus has extra energy stored in it. Some exam papers show this with a star (*) instead.
+
+Nothing changes in the numbers: the nucleus just gives out its extra **energy** as gamma. It is still the same element.
+
+**Problem:** Radium-226 (proton number 88) decays by alpha emission to radon (Rn). Write the equation.
+
+1. Nucleon number: 226 − 4 = 222.
+2. Proton number: 88 − 2 = 86.
+3. ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He.
+
+**Answer:** ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He
+
+## Extended only: why nuclei decay
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+### Why some isotopes are radioactive
+
+An isotope may be unstable because:
+
+1. It has **too many neutrons** compared with protons, or
+2. Its nucleus is **too heavy** (too many nucleons in total, as in uranium).
+
+Alpha decay, beta decay and gamma emission all make the nucleus **more stable**. Beta decay and alpha decay can reduce the number of excess neutrons, and alpha decay makes a heavy nucleus lighter.
+
+### What happens in beta decay
+
+In beta decay, a **neutron** in the nucleus changes into a **proton** and an **electron**:
+
+> **neutron → proton + electron**
+
+The proton stays in the nucleus (so the proton number goes up by 1). The electron is thrown out at high speed: that is the **beta particle**.
+
+## Common mistakes
+
+- In alpha decay, taking away 4 from the proton number. Take 4 from the **nucleon** number and 2 from the **proton** number.
+- In beta decay, changing the nucleon number. It stays the **same**; the proton number goes **up** by 1.
+- Saying gamma emission changes the element. It does **not**.
+
+## Exam tips
+
+- After writing a decay equation, check both the top and bottom numbers balance.
+- Use a periodic table (given in the exam) to name the new element from its proton number.`,
+  "5.2.4": `## What you need to know
+
+- What the **half-life** of an isotope is.
+- How to use half-life in simple calculations, with **tables** or **decay curves**.
+- Extended and O Level: how the **type of radiation** and the **half-life** decide which isotope is used for smoke alarms, food irradiation, sterilising, thickness control and cancer treatment.
+- Extended only: how to find the half-life from data where the **background has not been taken away**.
+- O Level only: **carbon-14 dating**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Half-life | The time taken for **half** the nuclei of an isotope in any sample to decay |
+| Activity | How many nuclei decay each second. Shown by the count rate |
+| Decay curve | A graph of count rate (or number of nuclei) against time |
+
+## What half-life means
+
+Radioactive decay is random, but with millions of nuclei the pattern is regular. In every half-life, **half** of the undecayed nuclei decay.
+
+> **Half-life** is the time taken for **half** the nuclei of that isotope in any sample to decay.
+
+So in each half-life, the **count rate** (activity) also **halves**.
+
+![A decay curve: count rate starts at 800 counts per minute and halves every 2 hours, to 400, then 200, then 100. Dashed lines show each half-life of 2 hours on the time axis](/images/physics/5-2-4-curve.svg)
+
+| Time (hours) | 0 | 2 | 4 | 6 |
+|---|---|---|---|---|
+| Count rate (counts/min) | 800 | 400 | 200 | 100 |
+
+1. Pick a starting count rate on the curve (800).
+2. Find the time when it has dropped to **half** (400). That time, **2 hours**, is the half-life.
+3. Check with another pair: 400 drops to 200 between 2 h and 4 h, again 2 hours.
+
+**Problem:** A sample contains 80 g of a radioactive isotope with a half-life of 5 days. How much of that isotope is left after 15 days?
+
+1. Number of half-lives = 15 ÷ 5 = 3.
+2. Halve three times: 80 g, then 40 g, then 20 g, then 10 g.
+
+**Answer:** 10 g
+
+**Problem:** The count rate from a source falls from 640 to 40 counts/min in 12 minutes. Find the half-life.
+
+1. Count the halvings: 640, 320, 160, 80, 40. That is 4 half-lives.
+2. Half-life = 12 ÷ 4 = 3 minutes.
+
+**Answer:** 3 minutes
+
+> The count rate never quite reaches zero: it keeps halving. In practice, after about 10 half-lives very little is left.
+
+## Extended and O Level: choosing an isotope
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+To choose an isotope for a job, think about two things:
+
+1. **Type of radiation:** does it need to pass **through** something (beta or gamma), or be **stopped** easily (alpha)?
+2. **Half-life:** does the source need to last a **long** time, or should it decay **quickly** so it does not stay dangerous?
+
+| Use | Radiation | Half-life | Why |
+|---|---|---|---|
+| **Household smoke alarm** (americium-241) | Alpha | Long (hundreds of years) | Alpha ionises the air strongly but is stopped by the smoke and by the case, so it is safe. A long half-life means no replacing |
+| **Irradiating food** to kill bacteria (cobalt-60) | Gamma | Fairly long (years) | Gamma passes right through the packed food. The food does not become radioactive |
+| **Sterilising medical equipment** (cobalt-60) | Gamma | Fairly long | Gamma passes through the sealed packets and kills bacteria inside |
+| **Measuring and controlling thickness** of paper or thin metal sheets | Beta | Long | Some beta passes through thin sheets. If the sheet gets thicker, fewer get through, and the rollers are adjusted. Alpha would all be stopped; gamma would all pass through |
+| **Thickness of thick steel** | Gamma | Long | Only gamma can pass through thick metal |
+| **Diagnosing cancer** (tracers such as technetium-99m) | Gamma | Short (hours) | Gamma passes out of the body to a detector. A short half-life means little stays in the patient |
+| **Treating cancer** (cobalt-60) | Gamma | Fairly long | Beams of gamma from different directions meet at the tumour and kill the cancer cells |
+
+![A paper-making machine: paper passes between a beta source below and a detector above. If the detector's count rate falls, the paper is too thick and the rollers move closer together](/images/physics/5-2-4-thickness.svg)
+
+## Extended only: half-life when background is included
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+Real readings include the **background** count. Before finding the half-life, **subtract the background** from every reading. If you do not, the readings never halve properly, and the half-life comes out too long.
+
+**Problem:** The background count rate is 20 counts/min. A source gives these readings (background not taken away). Find the half-life.
+
+| Time (min) | 0 | 10 | 20 | 30 |
+|---|---|---|---|---|
+| Measured count rate (counts/min) | 420 | 220 | 120 | 70 |
+| Corrected count rate (counts/min) | 400 | 200 | 100 | 50 |
+
+1. Subtract 20 from each reading to get the corrected count rate (bottom row).
+2. The corrected count rate halves every 10 minutes: 400, 200, 100, 50.
+
+**Answer:** 10 minutes
+
+> Without subtracting, 420 would drop to 210 somewhere after 10 minutes, giving the wrong answer.
+
+## O Level only: carbon-14 dating
+
+> **O Level only.** IGCSE students can skip from here to Common mistakes.
+
+Living things take in carbon all their lives, including a small, steady amount of radioactive **carbon-14**. When they **die**, they stop taking it in, and the carbon-14 starts to decay. Its **half-life is about 5700 years**.
+
+By measuring how much carbon-14 is left in an old piece of wood, bone or cloth, we can work out how long ago it died.
+
+**Problem:** A piece of ancient wood has one quarter (1/4) of the carbon-14 activity of living wood. How old is it? (Half-life of carbon-14 = 5700 years)
+
+1. Going from 1 to 1/2 to 1/4 is 2 half-lives.
+2. Age = 2 × 5700 = 11 400 years.
+
+**Answer:** about 11 400 years
+
+## Common mistakes
+
+- Saying half-life is half the time it takes for the whole sample to decay. A sample never fully decays.
+- Saying the mass of the sample halves. Only the amount of the **original isotope** halves; the sample turns into daughter products.
+- Forgetting to subtract the background count rate.
+
+## Exam tips
+
+- Count halvings step by step: write each halving out, then multiply by the half-life.
+- On a decay curve, read the half-life at least twice from different starting points and take the average.`,
+  "5.2.5": `## What you need to know
+
+- The effects of **ionising radiation** on living things: **cell death**, **mutations** and **cancer**.
+- How radioactive materials are **moved**, **used** and **stored** safely.
+- Extended and O Level: the three ways to reduce exposure: **less time**, **more distance**, and **shielding**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Ionising radiation | Radiation (alpha, beta, gamma, X-rays) that can knock electrons off atoms and damage living cells |
+| Mutation | A change in the DNA of a cell |
+| Exposure | How much radiation a person receives |
+| Shielding | Material placed between the source and people to absorb the radiation |
+
+## Why ionising radiation is dangerous
+
+When ionising radiation passes through the body, it can damage the **cells**:
+
+| Effect | What happens |
+|---|---|
+| **Cell death** | A large dose kills cells. Very large doses cause radiation sickness and burns |
+| **Mutations** | Damage to **DNA** changes how the cell works |
+| **Cancer** | Mutated cells may divide out of control, forming a tumour |
+
+> **Outside** the body, alpha is the least dangerous: it is stopped by skin. **Inside** the body (if swallowed or breathed in), alpha is the **most** dangerous, because all its ionising damage is done to nearby cells.
+
+## Moving, using and storing sources safely
+
+| Situation | Safe practice |
+|---|---|
+| **Storing** | Keep sources in **lead-lined boxes**, locked away in a labelled store with the radiation warning sign |
+| **Moving** | Carry sources in their lead-lined boxes. Keep them **away from your body** |
+| **Using** | Pick sources up with long **tongs**, never your hands. Point the source **away** from people. Use it for the shortest time needed, then put it straight back |
+| **Workers** | People who work with radiation wear a **film badge** or dosimeter that records how much radiation they receive |
+
+## Extended and O Level: time, distance and shielding
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+![Three ways to reduce exposure to a radioactive source: spend less time near it, increase the distance using long tongs, and put shielding such as lead between the source and people](/images/physics/5-2-5-safety.svg)
+
+| Precaution | How it reduces exposure | Example |
+|---|---|---|
+| **Reduce exposure time** | Less time near the source means less radiation is received | Take readings quickly; put the source away as soon as you have finished |
+| **Increase distance** | Radiation spreads out and is absorbed by air, so less reaches you further away | Use long tongs; stand back; radiographers leave the room during an X-ray |
+| **Use shielding** | A material absorbs the radiation before it reaches you | Lead-lined boxes, lead aprons, thick concrete walls around nuclear reactors and X-ray rooms |
+
+**Real-life example:** a hospital radiographer taking X-rays stands behind a **lead screen**, in another room, and only switches on the X-rays for a **fraction of a second**. All three precautions at once.
+
+## Common mistakes
+
+- Saying alpha is always the least dangerous. It is the **most** dangerous **inside** the body.
+- Saying radiation makes objects radioactive. Being exposed to radiation (irradiation) does not make something radioactive; being contaminated by a radioactive material does.
+- Giving vague answers like "be careful". Name a specific precaution and explain how it helps.
+
+## Exam tips
+
+- Learn the three effects: **cell death, mutations, cancer**.
+- For safety questions, use the three ideas: **time, distance, shielding**, with an example of each.`,
+  "6.1.1": `## What you need to know
+
+- That the Earth **spins** on a tilted axis once in about **24 hours**, which gives **day and night**.
+- That the Earth **orbits** the Sun once in about **365 days**, and that the tilt of its axis gives the **seasons**.
+- That the Moon orbits the Earth about once a **month**, which gives its **phases**.
+- That light from the Sun takes about **500 s** (just over 8 minutes) to reach the Earth.
+- Extended and O Level: that the Earth's orbit is an **ellipse** that is almost a circle, and how to use **v = 2πr ÷ T** for orbital speed.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Axis | The imaginary line through the North and South Poles that the Earth spins around |
+| Rotation | The Earth spinning on its axis, once in about 24 hours |
+| Orbit | The path of one object moving around another, such as the Earth around the Sun |
+| Orbital period | The time for one complete orbit |
+| Phases of the Moon | The changing shape of the lit part of the Moon that we see from Earth |
+
+## Day and night
+
+1. The Earth **spins** (rotates) on its axis once in about **24 hours**.
+2. At any moment, the half of the Earth facing the Sun has **day**. The half facing away has **night**.
+3. As the Earth spins from west to east, the Sun seems to rise in the **east**, move across the sky and set in the **west**. The Sun is not really moving across the sky: we are turning.
+
+## A year and the seasons
+
+The Earth **orbits** the Sun once in about **365 days**. That is one **year**.
+
+The Earth's axis is **tilted** (by about 23°), and the tilt always points the same way in space as the Earth goes round the Sun.
+
+![The Earth at two places in its orbit around the Sun. On the left the northern half leans towards the Sun: summer in the north. On the right it leans away: winter in the north](/images/physics/6-1-1-seasons.svg)
+
+1. When the **northern** half of the Earth leans **towards** the Sun, the Sun is higher in the sky there, days are longer and sunlight is more concentrated. It is **summer** in the north.
+2. Six months later, the northern half leans **away** from the Sun. The Sun is lower, days are shorter and the sunlight is spread over a bigger area. It is **winter** in the north.
+3. The southern half always has the opposite season. When it is summer in Pakistan, it is winter in Australia.
+
+> The seasons are **not** caused by the Earth being closer to the Sun in summer. They are caused by the **tilt** of the axis.
+
+## The Moon and its phases
+
+The Moon **orbits** the Earth about once a **month** (about 27 days). It does not give out its own light. We see it because it **reflects sunlight**.
+
+![The Moon at eight places around the Earth, with the Sun's light coming from the right. Each position shows how the Moon looks from Earth, from new moon to full moon and back](/images/physics/6-1-1-moon-phases.svg)
+
+1. One half of the Moon is always lit by the Sun.
+2. As the Moon goes round the Earth, we see **different amounts** of its lit half.
+3. When the Moon is between the Earth and the Sun, we see none of the lit half: a **new moon**.
+4. When the Earth is between the Moon and the Sun, we see all of the lit half: a **full moon**.
+5. In between we see a **crescent**, a **half moon** and a **gibbous** moon. The full cycle of phases takes about a month.
+
+## How long light takes to reach us
+
+Light travels at **3.0 × 10⁸ m/s**. The Sun is about **1.5 × 10¹¹ m** from the Earth.
+
+**Problem:** How long does light from the Sun take to reach the Earth?
+
+1. time = distance ÷ speed.
+2. time = (1.5 × 10¹¹) ÷ (3.0 × 10⁸).
+3. time = 500 s.
+
+**Answer:** 500 s (just over 8 minutes)
+
+> When you look at the Sun (never directly!), you see it as it was about 8 minutes ago.
+
+## Extended and O Level: orbital speed
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+The Earth's orbit is an **ellipse** (a stretched circle), but it is so close to a circle that we can treat it as one.
+
+In one orbit, the Earth travels once round a circle of radius r. The distance round a circle is **2πr**. So:
+
+> **average orbital speed v = 2πr ÷ T**
+
+where r is the average radius of the orbit (in m) and T is the orbital period (in s).
+
+**Problem:** The Earth orbits the Sun at an average radius of 1.5 × 10¹¹ m. The orbital period is 365 days. Find the Earth's average orbital speed.
+
+1. Change the period to seconds: T = 365 × 24 × 60 × 60 = 3.15 × 10⁷ s.
+2. v = 2πr ÷ T = (2 × π × 1.5 × 10¹¹) ÷ (3.15 × 10⁷).
+3. v = (9.42 × 10¹¹) ÷ (3.15 × 10⁷).
+4. v = 3.0 × 10⁴ m/s.
+
+**Answer:** 30 000 m/s (30 km/s)
+
+**Problem:** The Moon orbits the Earth at an average radius of 3.84 × 10⁸ m. Its orbital period is 27.3 days. Find its average orbital speed.
+
+1. T = 27.3 × 24 × 60 × 60 = 2.36 × 10⁶ s.
+2. v = (2 × π × 3.84 × 10⁸) ÷ (2.36 × 10⁶).
+3. v = (2.41 × 10⁹) ÷ (2.36 × 10⁶).
+4. v = 1020 m/s.
+
+**Answer:** about 1000 m/s (1.0 km/s)
+
+**Problem:** A satellite orbits the Earth at a radius of 4.2 × 10⁷ m with a speed of 3.1 × 10³ m/s. Find its orbital period in hours.
+
+1. Rearrange: T = 2πr ÷ v.
+2. T = (2 × π × 4.2 × 10⁷) ÷ (3.1 × 10³).
+3. T = (2.64 × 10⁸) ÷ (3.1 × 10³) = 85 000 s.
+4. In hours: 85 000 ÷ 3600 = 23.6 h.
+
+**Answer:** about 24 hours. This satellite goes round once a day, so it stays above the same place on Earth.
+
+## Common mistakes
+
+- Saying summer happens because the Earth is closer to the Sun. The **tilt** causes the seasons.
+- Saying the Moon's phases are caused by the Earth's shadow. The phases come from how much of the **lit half** we can see. (The Earth's shadow on the Moon is an eclipse, which is rare.)
+- Using the orbital period in days in v = 2πr ÷ T. Change it to **seconds** first.
+- Using the diameter instead of the radius in 2πr.
+
+## Exam tips
+
+- Learn the three periods: Earth spins in about **24 hours**, orbits the Sun in about **365 days**, Moon orbits the Earth in about **one month**.
+- For "explain day and night", mention that the Earth **rotates on its axis** and only the half facing the Sun is lit.
+- For "explain the seasons", mention the **tilted axis** and that each hemisphere leans towards the Sun for part of the year.`,
+  "6.1.2": `## What you need to know
+
+- What the **Solar System** contains: the Sun, eight planets in order, minor planets, moons and smaller bodies such as comets.
+- That the strength of **gravity** at a planet's surface depends on the planet's **mass**, and that gravity gets **weaker** further from the planet.
+- That the **Sun** has most of the mass of the Solar System, and its **gravity** keeps the planets in orbit.
+- How to work out how long **light** takes to travel across the Solar System.
+- IGCSE only: why the inner planets are **small and rocky** and the outer planets are **large and gaseous** (the **accretion model**).
+- Extended and O Level: how to **read planetary data**, and why the Sun's gravity and the planets' **orbital speeds** fall with distance.
+- Extended only: **elliptical orbits**, and why an object moves **faster** when it is nearer the Sun.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Planet | A large body that orbits the Sun and has cleared other objects from its path |
+| Minor planet | A smaller body orbiting the Sun, such as a dwarf planet (for example Pluto) or an asteroid |
+| Asteroid | A rocky object orbiting the Sun, most of them in the asteroid belt between Mars and Jupiter |
+| Comet | A small body of ice and dust that orbits the Sun, often in a very stretched orbit |
+| Moon (natural satellite) | A body that orbits a planet |
+| Gravitational field strength | The force of gravity on each kilogram of mass, in N/kg |
+
+## What is in the Solar System?
+
+![The Sun on the left and the eight planets in order from it: Mercury, Venus, Earth, Mars, the asteroid belt, Jupiter, Saturn, Uranus and Neptune. Not to scale](/images/physics/6-1-2-solar-system.svg)
+
+The Solar System contains:
+
+1. **One star**: the Sun.
+2. **Eight planets**. In order from the Sun: **Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune**.
+3. **Minor planets**: dwarf planets such as **Pluto**, and **asteroids**, most of which are in the asteroid belt between Mars and Jupiter.
+4. **Moons** orbiting most of the planets. Earth has one; Jupiter and Saturn have dozens each.
+5. Smaller bodies such as **comets**.
+
+> A way to remember the order: **M**y **V**ery **E**asy **M**ethod **J**ust **S**peeds **U**p **N**aming.
+
+## Gravity in the Solar System
+
+1. The strength of gravity at a planet's surface depends on the planet's **mass**. A more massive planet pulls harder. Jupiter's surface gravity is about 2.5 times the Earth's; Mars's is about 0.4 times the Earth's.
+2. Gravity gets **weaker** as you move **further** from a planet.
+3. The **Sun** contains almost all (about 99.8%) of the mass of the Solar System, so it has by far the strongest gravity.
+4. The **Sun's gravitational attraction** is the force that keeps the planets, minor planets and comets in their orbits. Without it, each planet would fly off in a straight line.
+
+## Light travel times
+
+Light travels at **3.0 × 10⁸ m/s**. Distances in the Solar System are so large that even light takes minutes or hours.
+
+**Problem:** Jupiter is about 7.8 × 10¹¹ m from the Sun. How long does sunlight take to reach Jupiter?
+
+1. time = distance ÷ speed.
+2. time = (7.8 × 10¹¹) ÷ (3.0 × 10⁸).
+3. time = 2600 s.
+4. In minutes: 2600 ÷ 60 = 43 minutes.
+
+**Answer:** 2600 s (about 43 minutes)
+
+**Problem:** A rover on Mars sends a radio signal to Earth when Mars is 2.25 × 10¹¹ m away. Radio waves travel at the speed of light. How long does the signal take?
+
+1. time = (2.25 × 10¹¹) ÷ (3.0 × 10⁸).
+2. time = 750 s = 12.5 minutes.
+
+**Answer:** 750 s. This is why rovers cannot be driven "live" with a joystick from Earth.
+
+## IGCSE only: why inner planets are rocky and outer planets are gassy
+
+> **IGCSE only (Core and Extended).** O Level students can skip this section.
+
+The four **inner** planets (Mercury, Venus, Earth, Mars) are **small and rocky**. The four **outer** planets (Jupiter, Saturn, Uranus, Neptune) are **large and gaseous**. The **accretion model** explains this:
+
+1. About 4.6 billion years ago, there was a huge cloud of **gas and dust** in space. It was mostly **hydrogen and helium**, with small amounts of heavier elements such as iron, silicon and oxygen.
+2. **Gravity** pulled the cloud together. As it shrank it started to **spin** and flattened into a disc: the **accretion disc**.
+3. Most of the material fell to the centre and formed the **Sun**.
+4. **Near the Sun** it was very **hot**. Only rock and metal could stay solid, so small rocky lumps stuck together to make the small **rocky** inner planets.
+5. **Far from the Sun** it was **cold**. Ices could also form, so there was much more solid material. These cores grew big enough for their gravity to pull in huge amounts of **hydrogen and helium gas**, making the large **gas** planets.
+
+## Extended and O Level: planetary data
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+You may be given a table of data about the planets and asked what it shows. Approximate values:
+
+| Planet | Distance from Sun / million km | Orbital period | Density / g/cm³ | Surface temperature / °C | Surface gravity / N/kg |
+|---|---|---|---|---|---|
+| Mercury | 58 | 88 days | 5.4 | 170 | 3.7 |
+| Venus | 108 | 225 days | 5.2 | 460 | 8.9 |
+| Earth | 150 | 365 days | 5.5 | 15 | 9.8 |
+| Mars | 228 | 687 days | 3.9 | −65 | 3.7 |
+| Jupiter | 778 | 12 years | 1.3 | −110 | 23 |
+| Saturn | 1430 | 29 years | 0.7 | −140 | 10 |
+| Uranus | 2870 | 84 years | 1.3 | −195 | 8.7 |
+| Neptune | 4500 | 165 years | 1.6 | −200 | 11 |
+
+What the data shows:
+
+1. **Orbital period** increases with distance from the Sun. The further planets have a longer path **and** move more slowly.
+2. **Density**: the inner planets are dense (rock and metal, about 4 to 5.5 g/cm³); the outer planets have low density (mostly gas). Saturn would float on water! If a table gives density in kg/m³ instead, multiply g/cm³ by 1000: Earth is 5.5 g/cm³ = 5500 kg/m³ and water is 1.0 g/cm³ = 1000 kg/m³.
+3. **Surface temperature** generally falls with distance from the Sun. **Venus** breaks the pattern: it is hotter than Mercury because its thick carbon dioxide atmosphere traps heat.
+4. **Surface gravity** depends on the planet's **mass** (and size), not on its distance from the Sun. Mercury and Mars have the same surface gravity even though they are at very different distances.
+
+## Extended and O Level: gravity and speed further from the Sun
+
+1. The **Sun's gravitational field strength** gets **weaker** as distance from the Sun increases.
+2. So planets further from the Sun are pulled less strongly and move round their orbits more **slowly**. The **orbital speed** decreases with distance.
+
+| Planet | Average orbital speed / km/s |
+|---|---|
+| Mercury | 48 |
+| Earth | 30 |
+| Jupiter | 13 |
+| Neptune | 5.4 |
+
+> Outer planets have **both** a longer path and a lower speed. That is why Neptune takes 165 years to go round once.
+
+## Extended only: elliptical orbits
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+1. Planets, minor planets and comets move in **elliptical** orbits (stretched circles).
+2. The Sun is **not** at the centre of an ellipse. It is at a point off to one side (unless the orbit is almost a circle, as for the Earth).
+3. Comets often have very stretched orbits: they come very close to the Sun, then travel far out beyond the planets.
+
+![A very stretched elliptical orbit with the Sun off-centre near one end. The comet moves fast where it is close to the Sun and slowly where it is far away](/images/physics/6-1-2-ellipse.svg)
+
+An object in an elliptical orbit **speeds up** as it gets nearer the Sun and **slows down** as it moves away. This is explained by **conservation of energy**:
+
+1. As the object moves **towards** the Sun, it falls in the Sun's gravitational field. Its **gravitational potential energy decreases**.
+2. The total energy stays the same, so its **kinetic energy increases**. It moves **faster**.
+3. As it moves **away** from the Sun, it gains gravitational potential energy and loses kinetic energy. It moves **slower**.
+
+> It is like a ball rolling down into a dip and up the other side: fastest at the bottom, slowest at the top.
+
+## Common mistakes
+
+- Mixing up the order of the planets. Learn the mnemonic.
+- Saying Pluto is a planet. It is a **dwarf planet** (a minor planet).
+- Saying surface gravity depends on distance from the Sun. It depends on the planet's own **mass**.
+- Saying outer planets take longer only because their path is longer. They also move **more slowly**.
+- (Extended) Putting the Sun at the centre of an elliptical orbit.
+
+## Exam tips
+
+- "What keeps a planet in orbit?" Answer: the **gravitational attraction of the Sun**.
+- In data questions, describe the **pattern** first ("as distance increases, the period increases"), then point out any **exception** (such as Venus's temperature).
+- For light travel time, use time = distance ÷ speed with speed = 3.0 × 10⁸ m/s, and check your distance is in **metres**.`,
+  "6.2.1": `## What you need to know
+
+- That the Sun is a **star** of **medium size**, made mostly of **hydrogen** and **helium**.
+- That the Sun gives out most of its energy as **infrared**, **visible light** and **ultraviolet** radiation.
+- Extended and O Level: that stars are powered by **nuclear fusion**, and that in a stable star **hydrogen** fuses into **helium**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Star | A huge ball of hot gas that gives out its own light, powered by nuclear reactions |
+| Infrared | Electromagnetic radiation that we feel as heat |
+| Ultraviolet | Electromagnetic radiation with shorter wavelength than visible light; it causes sunburn |
+| Nuclear fusion | Two light nuclei joining to make a heavier nucleus, releasing energy |
+
+## The Sun is a star
+
+1. The Sun is a **star**, just like the stars we see at night. It looks so much bigger and brighter only because it is so much **closer** to us.
+2. The Sun is a **medium-sized** star. Some stars are hundreds of times bigger; many are smaller.
+3. The Sun is made mostly of **hydrogen** (about three quarters of its mass) and **helium** (about one quarter). There are only small amounts of other elements.
+
+## The energy the Sun gives out
+
+The Sun radiates energy as **electromagnetic waves**. Most of it is in three parts of the spectrum:
+
+| Radiation | What it does when it reaches Earth |
+|---|---|
+| **Infrared** | Warms the Earth and our skin |
+| **Visible light** | Lets us see; plants use it for photosynthesis |
+| **Ultraviolet** | Causes sunburn and tanning; most is absorbed by the ozone layer |
+
+> All three travel through the vacuum of space at the speed of light, **3.0 × 10⁸ m/s**.
+
+## Extended and O Level: what powers the Sun
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+1. Stars are powered by **nuclear reactions** that release energy. The Sun is not "burning" like a fire: there is no oxygen to burn with.
+2. In the core of a **stable** star like the Sun, the temperature is about 15 million °C and the pressure is enormous.
+3. Under these conditions, **hydrogen nuclei fuse** (join) to make **helium** nuclei. This is **nuclear fusion** (see topic 5.1.2).
+4. In each fusion, a tiny amount of **mass** is changed into a large amount of **energy**. This energy travels out through the Sun and is radiated from its surface.
+5. The Sun has enough hydrogen to keep fusing for billions more years.
+
+> Fusion needs very high temperature and pressure because nuclei are positive and repel each other. Only in a star's core are they forced close enough to join.
+
+## Common mistakes
+
+- Saying the Sun is a very large star. It is a **medium-sized** star.
+- Saying the Sun "burns" hydrogen like a fuel in a fire. It uses **nuclear fusion**, not burning.
+- Mixing up fusion and fission. The Sun uses **fusion** (joining small nuclei), not fission (splitting large ones).
+- Forgetting **infrared** when listing the Sun's radiation. It is a big part of what the Sun gives out.
+
+## Exam tips
+
+- Learn the three: the Sun is **medium-sized**, mostly **hydrogen and helium**, and radiates mostly **infrared, visible and ultraviolet**.
+- For "what is the source of the Sun's energy", write: **nuclear fusion of hydrogen into helium** in the core.`,
+  "6.2.2": `## What you need to know
+
+- That **galaxies** are each made of many **billions of stars**, and the Sun is a star in the **Milky Way** galaxy.
+- That the other stars in the Milky Way are **much further** from us than the Sun.
+- What a **light-year** is.
+- Extended and O Level: the **life cycle of a star**, and how it depends on the star's **mass**.
+- Extended only: that one light-year is **9.5 × 10¹⁵ m**, and how to convert distances.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Galaxy | A huge group of many billions of stars, held together by gravity |
+| Milky Way | The galaxy our Sun is in |
+| Light-year | The distance light travels through a vacuum in one year |
+| Nebula | A cloud of gas and dust in space |
+| Protostar | A cloud of gas and dust collapsing under gravity, before it becomes a star |
+
+## Galaxies and stars
+
+1. A **galaxy** is a huge group of **many billions of stars**, held together by gravity.
+2. The **Sun** is one star in the **Milky Way** galaxy.
+3. The other stars in the Milky Way are **much further** from the Earth than the Sun is. The Sun is about 8 light-minutes away; the next nearest star, **Proxima Centauri**, is about **4.2 light-years** away.
+
+## The light-year
+
+Distances to stars are so huge that metres and kilometres are awkward. Astronomers use the **light-year**:
+
+> **One light-year is the distance light travels through a vacuum in one year.**
+
+1. A light-year is a **distance**, not a time, even though it has "year" in it.
+2. If a star is 100 light-years away, its light took 100 years to reach us. We see the star as it **was** 100 years ago.
+
+## Extended and O Level: the life cycle of a star
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+![The life cycle of a star. A nebula forms a protostar, then a stable star. A less massive star becomes a red giant, then a planetary nebula with a white dwarf. A more massive star becomes a red supergiant, then a supernova, leaving a neutron star or a black hole, and a nebula that can form new stars](/images/physics/6-2-2-life-cycle.svg)
+
+**How every star starts:**
+
+1. A star forms from a cloud of **interstellar gas and dust** (a nebula) that contains **hydrogen**.
+2. **Gravity** pulls the cloud together. It collapses and **heats up**, forming a **protostar**.
+3. When the core is hot enough, hydrogen starts to **fuse** into helium. The star becomes **stable**: the **inward pull of gravity** is balanced by the **outward pressure** caused by the high temperature in the core. The Sun is at this stage now.
+4. Eventually, every star **runs out of hydrogen** in its core.
+5. Once the core hydrogen has turned into helium, the star **expands**. Most stars become **red giants**. More massive stars become **red supergiants**.
+
+**What happens next depends on the star's mass:**
+
+| Less massive star (like the Sun) | More massive star |
+|---|---|
+| Becomes a **red giant** | Becomes a **red supergiant** |
+| The outer layers drift away to form a **planetary nebula** | It **explodes** as a **supernova** |
+| A small, hot, dense **white dwarf** is left at the centre | A **neutron star** or a **black hole** is left |
+
+**After a supernova:**
+
+1. The supernova throws out a **nebula** containing hydrogen and **new, heavier elements** made in the star.
+2. This nebula may later collapse to form **new stars with orbiting planets**. The atoms in your body, other than hydrogen, were made inside stars.
+
+> **Planetary nebula** has nothing to do with planets. Early astronomers named it because it looked like a planet through their telescopes.
+
+## Extended only: light-years in metres
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+> **1 light-year = 9.5 × 10¹⁵ m**
+
+You can check this: distance = speed × time = (3.0 × 10⁸ m/s) × (365 × 24 × 60 × 60 s) = 9.5 × 10¹⁵ m.
+
+**Problem:** Proxima Centauri is 4.2 light-years away. Find this distance in metres.
+
+1. distance = 4.2 × 9.5 × 10¹⁵ m.
+2. distance = 4.0 × 10¹⁶ m.
+
+**Answer:** 4.0 × 10¹⁶ m
+
+**Problem:** A star is 1.9 × 10¹⁸ m away. How far is this in light-years?
+
+1. distance in light-years = (1.9 × 10¹⁸) ÷ (9.5 × 10¹⁵).
+2. distance = 200 light-years.
+
+**Answer:** 200 light-years
+
+## Common mistakes
+
+- Saying a light-year is a unit of **time**. It is a unit of **distance**.
+- Mixing up the order of the life cycle. Learn it as a story: cloud, protostar, stable star, red giant or supergiant, then the end.
+- Saying the Sun will explode as a supernova. The Sun is not massive enough: it will become a red giant, then a **white dwarf**.
+- Saying a planetary nebula forms planets. It is just the **outer layers** of a red giant drifting away.
+
+## Exam tips
+
+- Define the light-year in full: the distance light travels **through a vacuum in one year**.
+- For "why is a star stable?", mention **both** forces: gravity **inwards** and pressure from the hot core **outwards**, and say they are **balanced**.
+- In life-cycle questions, check whether the star is **less massive** or **more massive**, then follow the right branch.`,
+  "6.2.3": `## What you need to know
+
+- That the Milky Way is one of **many billions** of galaxies, and that it is about **100 000 light-years** across.
+- What **redshift** is.
+- That light from distant galaxies is **redshifted**, and that this is evidence that the Universe is **expanding** and supports the **Big Bang theory**.
+- Extended and O Level: that the **further** away a galaxy is, the **greater** its redshift and the **faster** it is moving away.
+- Extended only: **cosmic microwave background radiation**, the **Hubble constant H₀ = v ÷ d**, and how to estimate the **age of the Universe**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Universe | Everything that exists: all of space, time, matter and energy |
+| Redshift | An increase in the observed wavelength of electromagnetic radiation from stars and galaxies that are moving away from us |
+| Recession speed | The speed at which a galaxy is moving away from us |
+| Big Bang theory | The theory that the Universe began from a single, extremely hot and dense point and has been expanding ever since |
+
+## Galaxies in the Universe
+
+1. The **Milky Way** is just one of **many billions** of galaxies in the Universe.
+2. The Milky Way is about **100 000 light-years** across. Light takes 100 000 years to cross it.
+3. The nearest large galaxy, Andromeda, is about 2.5 million light-years away.
+
+## Redshift
+
+Each element gives out or absorbs light at its own set of wavelengths. These show as lines in a spectrum, like a fingerprint.
+
+![Two spectra from violet to red. The top one is from a lab on Earth. The bottom one is from a distant galaxy: the same pattern of dark lines, but every line has moved towards the red end](/images/physics/6-2-3-redshift.svg)
+
+1. When we look at light from a **distant galaxy**, we see the **same pattern** of lines as from a lab on Earth.
+2. But every line has moved towards the **red** (longer wavelength) end of the spectrum.
+3. This **increase in the observed wavelength** is called **redshift**.
+4. Redshift happens when the source is **moving away** from us. The waves are stretched out.
+
+> The same thing happens with sound: a siren sounds lower as an ambulance drives away from you, because the sound waves reaching you are stretched.
+
+## Redshift and the Big Bang
+
+1. Light from **distant galaxies** is **redshifted**. So distant galaxies are **moving away** from us.
+2. Galaxies in **every direction** are moving away. This means the **Universe is expanding**.
+3. If the Universe is expanding, then in the past everything was **closer together**. Going back far enough, everything was squeezed into a single, extremely hot, dense point.
+4. This supports the **Big Bang theory**: the Universe began from a single point about 14 billion years ago and has been expanding ever since.
+
+> Think of dots drawn on a balloon. As you blow it up, every dot moves away from every other dot. No dot is the centre.
+
+## Extended and O Level: further means faster
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+When astronomers measure many galaxies, they find a clear pattern:
+
+1. The **further** away a galaxy is, the **greater** its redshift.
+2. A greater redshift means the galaxy is moving away **faster**. So more distant galaxies have a greater **recession speed**.
+
+This is exactly what an expanding Universe would give. On the balloon, dots that start further apart move apart faster.
+
+## Extended only: cosmic microwave background and the Hubble constant
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+**Cosmic microwave background radiation (CMBR)**
+
+1. Microwave radiation of a particular frequency reaches us from **every direction** in space, almost equally. This is the **cosmic microwave background radiation**.
+2. It was produced **shortly after the Universe began**, when the Universe was very hot.
+3. As the Universe **expanded**, this radiation was stretched to much longer wavelengths. It is now in the **microwave** part of the spectrum.
+4. The CMBR is strong evidence for the Big Bang.
+
+**Measuring speed and distance**
+
+1. The **speed v** at which a galaxy moves away can be found from the **redshift** of its starlight: the bigger the change in wavelength, the faster it moves.
+2. The **distance d** to a far galaxy can be found from the **brightness of a supernova** in it. Supernovae of a certain type all give out about the same amount of light, so the dimmer one looks, the further away it is.
+
+**The Hubble constant**
+
+The ratio of a galaxy's speed to its distance is the same for all galaxies. It is the **Hubble constant, H₀**:
+
+> **H₀ = v ÷ d**
+
+The current estimate is **H₀ = 2.2 × 10⁻¹⁸ per second** (with v in m/s and d in m).
+
+**Problem:** A galaxy is moving away from us at 6.6 × 10⁶ m/s. How far away is it?
+
+1. Rearrange: d = v ÷ H₀.
+2. d = (6.6 × 10⁶) ÷ (2.2 × 10⁻¹⁸).
+3. d = 3.0 × 10²⁴ m.
+
+**Answer:** 3.0 × 10²⁴ m (about 320 million light-years)
+
+**Problem:** A galaxy is 4.0 × 10²⁴ m away. Find its recession speed.
+
+1. v = H₀ × d.
+2. v = 2.2 × 10⁻¹⁸ × 4.0 × 10²⁴.
+3. v = 8.8 × 10⁶ m/s.
+
+**Answer:** 8.8 × 10⁶ m/s
+
+**The age of the Universe**
+
+If everything started at one point and has been moving apart, then time = distance ÷ speed = d ÷ v. Since H₀ = v ÷ d, this is 1 ÷ H₀:
+
+> **age of the Universe ≈ 1 ÷ H₀**
+
+**Problem:** Estimate the age of the Universe in years. (1 year = 3.15 × 10⁷ s.)
+
+1. age = 1 ÷ (2.2 × 10⁻¹⁸) = 4.5 × 10¹⁷ s.
+2. In years: (4.5 × 10¹⁷) ÷ (3.15 × 10⁷) = 1.4 × 10¹⁰ years.
+
+**Answer:** about 1.4 × 10¹⁰ years (14 billion years)
+
+> The answer for d ÷ v is the same for every galaxy. This supports the idea that all the matter in the Universe was once at a **single point**.
+
+## Common mistakes
+
+- Saying redshift means the galaxy **is red**. It means the wavelengths are **longer** than expected.
+- Saying redshift shows the galaxy is moving **towards** us. It shows it is moving **away**.
+- Saying the Big Bang was an explosion at one place in space. Space itself is expanding everywhere.
+- (Extended) Forgetting that H₀ is in **per second**, so v must be in m/s and d in m.
+
+## Exam tips
+
+- Define redshift exactly: an **increase in the observed wavelength** of electromagnetic radiation from **receding** stars and galaxies.
+- For "what is the evidence for the Big Bang?", say: light from distant galaxies is **redshifted**, so they are **moving away**, so the Universe is **expanding**. Extended: also mention the **CMBR**.
+- (Extended) Learn H₀ = v ÷ d and age ≈ 1 ÷ H₀. Write H₀ = 2.2 × 10⁻¹⁸ per second if it is not given.`,
 };
 
 export function getPhysicsNotes(topic: string): string | undefined {
