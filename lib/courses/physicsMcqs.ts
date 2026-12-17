@@ -8013,6 +8013,4499 @@ export const physicsMcqs: PhysicsMcq[] = [
     "explanation": "Instruments give waveforms of different shapes because of the extra frequencies they produce. This gives each one its own sound quality, or timbre.",
     "difficulty": "medium",
     "type": "concept"
+  },
+  {
+    "id": "p-4.1-01",
+    "topic": "4.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "The north pole of one magnet is brought near the north pole of another. What happens?",
+    "options": [
+      "They attract.",
+      "Nothing happens.",
+      "They stick together.",
+      "They repel."
+    ],
+    "optionFeedback": [
+      "Unlike poles attract; these are like poles.",
+      "Magnetic poles exert forces on each other.",
+      "Like poles push apart.",
+      "Correct. Like poles repel."
+    ],
+    "answer": 3,
+    "explanation": "Like poles (N and N, or S and S) repel. Unlike poles (N and S) attract.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.1-02",
+    "topic": "4.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which of these is a magnetic material?",
+    "options": [
+      "Copper",
+      "Iron",
+      "Aluminium",
+      "Plastic"
+    ],
+    "optionFeedback": [
+      "Copper is not magnetic.",
+      "Correct.",
+      "Aluminium is not magnetic.",
+      "Plastic is not magnetic."
+    ],
+    "answer": 1,
+    "explanation": "Iron, steel, nickel and cobalt are magnetic materials. Most other metals, such as copper and aluminium, are not.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.1-03",
+    "topic": "4.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why is soft iron used for the core of an electromagnet rather than steel?",
+    "options": [
+      "Soft iron is a temporary magnet: it loses its magnetism when the current is switched off.",
+      "Soft iron keeps its magnetism for ever.",
+      "Soft iron is not magnetic.",
+      "Soft iron is cheaper than any other metal."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "That describes steel.",
+      "Soft iron is strongly magnetic.",
+      "The reason is magnetic."
+    ],
+    "answer": 0,
+    "explanation": "Soft iron is easily magnetised and easily demagnetised, so the electromagnet switches off when the current stops. Steel keeps its magnetism (a permanent magnet).",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.1-04",
+    "topic": "4.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "An iron nail is placed near a magnet and becomes a magnet itself. What is this called?",
+    "options": [
+      "Electromagnetic induction",
+      "Demagnetisation",
+      "Induced magnetism",
+      "Charging by friction"
+    ],
+    "optionFeedback": [
+      "That is producing an e.m.f.",
+      "That is removing magnetism.",
+      "Correct.",
+      "That is about electric charge."
+    ],
+    "answer": 2,
+    "explanation": "A magnetic material near a magnet becomes magnetised itself. This is induced magnetism, which is why a magnet attracts an unmagnetised nail.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.1-05",
+    "topic": "4.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How can you plot the magnetic field lines around a bar magnet?",
+    "options": [
+      "Use a plotting compass, marking the direction of its needle at many points",
+      "Use a thermometer at different points",
+      "Use an ammeter around the magnet",
+      "Sprinkle salt around the magnet"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Temperature does not show the field.",
+      "An ammeter measures current.",
+      "Salt is not magnetic; iron filings work."
+    ],
+    "answer": 0,
+    "explanation": "A small plotting compass points along the field. Mark its direction at many points and join them up. Iron filings sprinkled on paper over the magnet also show the pattern.",
+    "difficulty": "medium",
+    "type": "practical"
+  },
+  {
+    "id": "p-4.1-06",
+    "topic": "4.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "In which direction do magnetic field lines point outside a bar magnet?",
+    "options": [
+      "From south to north",
+      "From the middle outwards",
+      "Round in circles about the middle",
+      "From north to south"
+    ],
+    "optionFeedback": [
+      "This is the wrong way round.",
+      "They run between the poles.",
+      "They run from one pole to the other.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Outside the magnet, field lines go from the north pole to the south pole. This is the direction a compass north pole would point.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.1-07",
+    "topic": "4.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "On a field diagram for a bar magnet, how can you tell where the field is strongest?",
+    "options": [
+      "Where the lines are closest together",
+      "Where the lines are furthest apart",
+      "Where the lines are curved most",
+      "In the middle of the magnet's side"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "That is where the field is weakest.",
+      "Curvature does not show strength.",
+      "The field is strongest at the poles."
+    ],
+    "answer": 0,
+    "explanation": "The closer together the field lines, the stronger the field. The lines are closest near the poles.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.1-08",
+    "topic": "4.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What does a uniform magnetic field look like on a field diagram?",
+    "options": [
+      "Curved lines getting closer together",
+      "Lines spreading out from a point",
+      "Parallel, equally spaced lines",
+      "Circles round a wire"
+    ],
+    "optionFeedback": [
+      "Changing spacing means the field changes.",
+      "That is not uniform.",
+      "Correct.",
+      "That is the field of a straight wire."
+    ],
+    "answer": 2,
+    "explanation": "A uniform field has the same strength and direction everywhere, so the lines are parallel and evenly spaced, as between two flat opposite poles.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.1-09",
+    "topic": "4.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "What causes the force between two magnets?",
+    "options": [
+      "Electric charges on their surfaces",
+      "Gravity between them",
+      "Air pressure between them",
+      "The interaction between their magnetic fields"
+    ],
+    "optionFeedback": [
+      "The force is magnetic, not electrostatic.",
+      "Gravity is far too weak to explain it.",
+      "Magnets attract and repel in a vacuum too.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Magnetic forces are due to the interactions between magnetic fields.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.1-10",
+    "topic": "4.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "Which is a good use of a permanent magnet rather than an electromagnet?",
+    "options": [
+      "A fridge door seal",
+      "A scrapyard crane that drops cars",
+      "A relay switch",
+      "An electric door lock controlled by a switch"
+    ],
+    "optionFeedback": [
+      "Correct. It needs to stay magnetic all the time, with no current.",
+      "An electromagnet is needed so it can be switched off.",
+      "A relay uses an electromagnet so it can be switched on and off.",
+      "This needs to be switched on and off."
+    ],
+    "answer": 0,
+    "explanation": "Permanent magnets suit jobs where the magnetism is always needed (fridge seals, compasses, loudspeakers). Electromagnets suit jobs that need switching on and off.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.1-01",
+    "topic": "4.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Two balloons are both charged negatively. What happens when they are brought close?",
+    "options": [
+      "They attract.",
+      "Nothing happens.",
+      "They repel.",
+      "They become neutral."
+    ],
+    "optionFeedback": [
+      "Like charges repel.",
+      "Charges exert forces on each other.",
+      "Correct. Like charges repel.",
+      "They keep their charge."
+    ],
+    "answer": 2,
+    "explanation": "Like charges (both positive or both negative) repel. Unlike charges attract.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.1-02",
+    "topic": "4.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A polythene rod is rubbed with a cloth and becomes negatively charged. What has happened?",
+    "options": [
+      "Electrons moved from the cloth to the rod.",
+      "Protons moved from the rod to the cloth.",
+      "Positive charge was made in the rod.",
+      "Electrons moved from the rod to the cloth."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Protons stay in the nuclei; only electrons move.",
+      "Charge is moved, not made.",
+      "Then the rod would be positive."
+    ],
+    "answer": 0,
+    "explanation": "Charging by friction moves only electrons (negative charge). The rod gained electrons, so it is negative; the cloth lost electrons, so it is positive.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.1-03",
+    "topic": "4.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which material is an electrical insulator?",
+    "options": [
+      "Copper",
+      "Silver",
+      "Steel",
+      "Rubber"
+    ],
+    "optionFeedback": [
+      "Copper is a good conductor.",
+      "Silver is a good conductor.",
+      "Metals conduct.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Insulators such as rubber, plastic and glass do not let charge flow easily. Metals are conductors.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.1-04",
+    "topic": "4.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why are metals good electrical conductors?",
+    "options": [
+      "They are heavy.",
+      "They contain free electrons that can move through the metal.",
+      "Their protons can move freely.",
+      "They are shiny."
+    ],
+    "optionFeedback": [
+      "Mass is not the reason.",
+      "Correct.",
+      "Protons are fixed in the nuclei.",
+      "Shininess is not the reason."
+    ],
+    "answer": 1,
+    "explanation": "In metals, some electrons are free to move through the material, so charge can flow. In insulators, the electrons are held tightly.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.1-05",
+    "topic": "4.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A charged rod is held near small pieces of paper. What happens?",
+    "options": [
+      "The paper is attracted to the rod.",
+      "The paper is repelled.",
+      "Nothing happens.",
+      "The paper becomes magnetic."
+    ],
+    "optionFeedback": [
+      "Correct. Charge is induced on the paper.",
+      "Uncharged objects are attracted, not repelled.",
+      "A charged object attracts light uncharged objects.",
+      "This is an electrostatic effect."
+    ],
+    "answer": 0,
+    "explanation": "The charged rod pulls opposite charges in the paper slightly closer, so the paper is attracted. This is a simple way to show an object is charged.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.1-06",
+    "topic": "4.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A charged balloon sticks to a wall. Then the wall and balloon are touched with a damp hand and it falls. Why?",
+    "options": [
+      "The water made the balloon heavier.",
+      "The damp hand added more charge.",
+      "The balloon became magnetic.",
+      "Charge flowed away through the damp skin, which conducts."
+    ],
+    "optionFeedback": [
+      "The effect is about charge.",
+      "It removes charge.",
+      "This is electrostatics, not magnetism.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Damp skin conducts, so the charge on the balloon can flow away. With no charge, it is no longer attracted to the wall.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.1-07",
+    "topic": "4.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What is the unit of electric charge?",
+    "options": [
+      "ampere (A)",
+      "coulomb (C)",
+      "volt (V)",
+      "ohm (Ω)"
+    ],
+    "optionFeedback": [
+      "The ampere is the unit of current.",
+      "Correct.",
+      "The volt is the unit of potential difference.",
+      "The ohm is the unit of resistance."
+    ],
+    "answer": 1,
+    "explanation": "Charge is measured in coulombs (C).",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.1-08",
+    "topic": "4.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What is an electric field?",
+    "options": [
+      "A region where an electric charge feels a force",
+      "A region where a magnet feels a force",
+      "A region where a mass feels a force",
+      "A wire carrying a current"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "That is a magnetic field.",
+      "That is a gravitational field.",
+      "A wire is not a field."
+    ],
+    "answer": 0,
+    "explanation": "An electric field is a region in which an electric charge experiences a force.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.1-09",
+    "topic": "4.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Which way do electric field lines point around a single positive point charge?",
+    "options": [
+      "Inwards, towards the charge",
+      "In circles round the charge",
+      "Outwards, away from the charge",
+      "There are no field lines."
+    ],
+    "optionFeedback": [
+      "That is for a negative charge.",
+      "That is the magnetic field round a wire.",
+      "Correct.",
+      "A charge has an electric field."
+    ],
+    "answer": 2,
+    "explanation": "The direction of an electric field is the direction of the force on a positive charge. Round a positive charge the lines point outwards; round a negative charge they point inwards.",
+    "difficulty": "medium",
+    "type": "diagram"
+  },
+  {
+    "id": "p-4.2.1-10",
+    "topic": "4.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What does the electric field between two parallel plates, one positive and one negative, look like?",
+    "options": [
+      "Curved lines from the middle of one plate",
+      "Parallel, evenly spaced lines from the positive plate to the negative plate",
+      "Lines going from negative to positive",
+      "Circles between the plates"
+    ],
+    "optionFeedback": [
+      "The field between the plates is uniform.",
+      "Correct.",
+      "Field lines go from positive to negative.",
+      "The lines go straight across."
+    ],
+    "answer": 1,
+    "explanation": "Between oppositely charged parallel plates the field is uniform: straight, parallel, evenly spaced lines from + to −.",
+    "difficulty": "medium",
+    "type": "diagram"
+  },
+  {
+    "id": "p-4.2.2-01",
+    "topic": "4.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is an electric current?",
+    "options": [
+      "A store of energy",
+      "A flow of charge",
+      "A push on charges",
+      "A type of magnet"
+    ],
+    "optionFeedback": [
+      "That describes a cell, not a current.",
+      "Correct.",
+      "That is the e.m.f. or p.d.",
+      "Current is not a magnet."
+    ],
+    "answer": 1,
+    "explanation": "An electric current is a flow of charge.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.2-02",
+    "topic": "4.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How should an ammeter be connected to measure the current through a lamp?",
+    "options": [
+      "In parallel with the lamp",
+      "Across the cell",
+      "In series with the lamp",
+      "It does not matter."
+    ],
+    "optionFeedback": [
+      "Voltmeters go in parallel.",
+      "That would not measure the lamp's current safely.",
+      "Correct.",
+      "An ammeter must be in series."
+    ],
+    "answer": 2,
+    "explanation": "An ammeter is connected in series so the same current flows through it and the lamp.",
+    "difficulty": "easy",
+    "type": "practical"
+  },
+  {
+    "id": "p-4.2.2-03",
+    "topic": "4.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What carries the current in a metal wire?",
+    "options": [
+      "Protons",
+      "Positive ions",
+      "Neutrons",
+      "Free electrons"
+    ],
+    "optionFeedback": [
+      "Protons do not move through the wire.",
+      "The ions stay in place in the metal.",
+      "Neutrons have no charge.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "In metals, the current is a flow of free electrons.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.2-04",
+    "topic": "4.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is the difference between d.c. and a.c.?",
+    "options": [
+      "d.c. flows in one direction only; a.c. keeps reversing direction.",
+      "d.c. reverses direction; a.c. flows one way.",
+      "a.c. is only made by cells.",
+      "There is no difference."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "This is the wrong way round.",
+      "Cells give d.c.",
+      "They are different."
+    ],
+    "answer": 0,
+    "explanation": "Direct current flows in one direction only (from a cell or battery). Alternating current reverses direction many times a second (mains electricity).",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.2-05",
+    "topic": "4.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "An ammeter has ranges 0 to 100 mA and 0 to 10 A. You expect a current of about 50 mA. Which range should you use?",
+    "options": [
+      "0 to 10 A",
+      "0 to 100 mA",
+      "Either: they give the same precision.",
+      "Neither"
+    ],
+    "optionFeedback": [
+      "This range is too coarse to read 50 mA accurately.",
+      "Correct. It covers 50 mA and gives a precise reading.",
+      "The smaller range is more precise.",
+      "The 100 mA range is suitable."
+    ],
+    "answer": 1,
+    "explanation": "Choose the smallest range that is still bigger than the current you expect. This gives the most precise reading.",
+    "difficulty": "easy",
+    "type": "practical"
+  },
+  {
+    "id": "p-4.2.2-06",
+    "topic": "4.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which source gives alternating current?",
+    "options": [
+      "A battery",
+      "A single cell",
+      "A solar cell",
+      "The mains supply"
+    ],
+    "optionFeedback": [
+      "Batteries give d.c.",
+      "Cells give d.c.",
+      "Solar cells give d.c.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Mains electricity is a.c. Cells, batteries and solar cells give d.c.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.2-07",
+    "topic": "4.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A charge of 30 C flows through a lamp in 10 s. What is the current?",
+    "options": [
+      "3.0 A",
+      "300 A",
+      "0.33 A",
+      "20 A"
+    ],
+    "optionFeedback": [
+      "Correct. I = Q ÷ t = 30 ÷ 10 = 3.0 A.",
+      "This multiplies instead of dividing.",
+      "This is t ÷ Q.",
+      "Subtracting does not give current."
+    ],
+    "answer": 0,
+    "explanation": "I = Q ÷ t = 30 ÷ 10 = 3.0 A.",
+    "difficulty": "easy",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.2-08",
+    "topic": "4.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A current of 0.50 A flows for 2.0 minutes. How much charge flows?",
+    "options": [
+      "1.0 C",
+      "60 C",
+      "240 C",
+      "0.0042 C"
+    ],
+    "optionFeedback": [
+      "The time must be in seconds: 120 s.",
+      "Correct. Q = I × t = 0.50 × 120 = 60 C.",
+      "This divides by I instead of multiplying.",
+      "This divides I by t."
+    ],
+    "answer": 1,
+    "explanation": "Change minutes to seconds: 2.0 min = 120 s. Q = I × t = 0.50 × 120 = 60 C.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.2-09",
+    "topic": "4.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "How does conventional current compare with the flow of electrons in a wire?",
+    "options": [
+      "They flow in the same direction.",
+      "Conventional current flows from positive to negative; electrons flow from negative to positive.",
+      "Electrons flow from positive to negative.",
+      "Conventional current does not flow round the circuit."
+    ],
+    "optionFeedback": [
+      "They are opposite.",
+      "Correct.",
+      "Electrons flow towards the positive terminal.",
+      "It is the agreed direction of current."
+    ],
+    "answer": 1,
+    "explanation": "Conventional current is from + to − (the direction positive charge would flow). Electrons, being negative, actually flow from − to +.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.2-10",
+    "topic": "4.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "How long does it take for 1200 C of charge to pass through a heater carrying 5.0 A?",
+    "options": [
+      "6000 s",
+      "0.0042 s",
+      "240 s",
+      "1195 s"
+    ],
+    "optionFeedback": [
+      "This multiplies instead of dividing.",
+      "This is I ÷ Q.",
+      "Correct. t = Q ÷ I = 1200 ÷ 5.0 = 240 s.",
+      "Subtracting does not give time."
+    ],
+    "answer": 2,
+    "explanation": "Q = I × t, so t = Q ÷ I = 1200 ÷ 5.0 = 240 s (4 minutes).",
+    "difficulty": "hard",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.3-01",
+    "topic": "4.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is the unit of potential difference?",
+    "options": [
+      "ampere",
+      "ohm",
+      "watt",
+      "volt"
+    ],
+    "optionFeedback": [
+      "That is the unit of current.",
+      "That is the unit of resistance.",
+      "That is the unit of power.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Potential difference and e.m.f. are both measured in volts (V).",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.3-02",
+    "topic": "4.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How is a voltmeter connected to measure the p.d. across a resistor?",
+    "options": [
+      "In parallel with the resistor",
+      "In series with the resistor",
+      "In series with the cell only",
+      "It does not matter."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Ammeters go in series.",
+      "It must be across the resistor.",
+      "A voltmeter must be in parallel."
+    ],
+    "answer": 0,
+    "explanation": "A voltmeter is connected in parallel (across) the component, so it measures the p.d. between its two ends.",
+    "difficulty": "easy",
+    "type": "practical"
+  },
+  {
+    "id": "p-4.2.3-03",
+    "topic": "4.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What does the e.m.f. of a cell measure?",
+    "options": [
+      "The current it gives",
+      "The energy it transfers per unit charge round the whole circuit",
+      "Its resistance",
+      "How long it lasts"
+    ],
+    "optionFeedback": [
+      "Current is measured in amperes.",
+      "Correct.",
+      "Resistance is measured in ohms.",
+      "That depends on its stored energy."
+    ],
+    "answer": 1,
+    "explanation": "The e.m.f. is the electrical work done by a source in moving a unit charge around a complete circuit. It is measured in volts.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.3-04",
+    "topic": "4.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What does the potential difference across a lamp measure?",
+    "options": [
+      "The work done by each unit of charge passing through the lamp",
+      "The number of electrons in the lamp",
+      "The current through the lamp",
+      "The resistance of the lamp"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "P.d. is about energy per charge.",
+      "Current is measured with an ammeter.",
+      "Resistance is V ÷ I."
+    ],
+    "answer": 0,
+    "explanation": "The p.d. across a component is the work done by a unit charge passing through it: the energy transferred per coulomb.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.3-05",
+    "topic": "4.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A voltmeter has ranges 0 to 3 V and 0 to 15 V. You expect a p.d. of about 2 V. Which range should you choose?",
+    "options": [
+      "0 to 15 V",
+      "Either one; they are the same",
+      "0 to 3 V",
+      "Neither"
+    ],
+    "optionFeedback": [
+      "This would give a less precise reading.",
+      "The smaller range gives a more precise reading.",
+      "Correct.",
+      "The 3 V range covers 2 V."
+    ],
+    "answer": 2,
+    "explanation": "Use the smallest range bigger than the expected value. 0 to 3 V covers 2 V and gives the most precise reading.",
+    "difficulty": "easy",
+    "type": "practical"
+  },
+  {
+    "id": "p-4.2.3-06",
+    "topic": "4.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A cell transfers 18 J of energy to 4.0 C of charge moving round a circuit. What is its e.m.f.?",
+    "options": [
+      "72 V",
+      "0.22 V",
+      "14 V",
+      "4.5 V"
+    ],
+    "optionFeedback": [
+      "This multiplies instead of dividing.",
+      "This is Q ÷ W.",
+      "Subtracting does not give e.m.f.",
+      "Correct. E = W ÷ Q = 18 ÷ 4.0 = 4.5 V."
+    ],
+    "answer": 3,
+    "explanation": "E = W ÷ Q = 18 ÷ 4.0 = 4.5 V.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.3-07",
+    "topic": "4.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "The p.d. across a motor is 12 V. How much energy is transferred when 5.0 C passes through it?",
+    "options": [
+      "60 J",
+      "2.4 J",
+      "0.42 J",
+      "17 J"
+    ],
+    "optionFeedback": [
+      "Correct. W = V × Q = 12 × 5.0 = 60 J.",
+      "This divides instead of multiplying.",
+      "This is Q ÷ V.",
+      "Adding does not give energy."
+    ],
+    "answer": 0,
+    "explanation": "V = W ÷ Q, so W = V × Q = 12 × 5.0 = 60 J.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.3-08",
+    "topic": "4.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What is one volt?",
+    "options": [
+      "One ampere per second",
+      "One joule per coulomb",
+      "One coulomb per second",
+      "One ohm per ampere"
+    ],
+    "optionFeedback": [
+      "That is not a volt.",
+      "Correct.",
+      "That is one ampere.",
+      "That is not a volt."
+    ],
+    "answer": 1,
+    "explanation": "1 V = 1 J/C: one joule of energy transferred for each coulomb of charge.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.3-09",
+    "topic": "4.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "Three identical 1.5 V cells are connected in parallel. What is the total e.m.f.?",
+    "options": [
+      "4.5 V",
+      "0.5 V",
+      "1.5 V",
+      "3.0 V"
+    ],
+    "optionFeedback": [
+      "That is for cells in series.",
+      "The e.m.f. does not get smaller.",
+      "Correct. Identical cells in parallel give the e.m.f. of one cell.",
+      "That would be two cells in series."
+    ],
+    "answer": 2,
+    "explanation": "Identical cells in parallel give the same e.m.f. as one cell, 1.5 V, but can supply current for longer.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.3-10",
+    "topic": "4.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "What is an advantage of connecting identical cells in parallel?",
+    "options": [
+      "The e.m.f. is bigger.",
+      "The cells last longer, because each supplies only part of the current.",
+      "The circuit needs no wires.",
+      "The current becomes a.c."
+    ],
+    "optionFeedback": [
+      "The e.m.f. is the same as one cell.",
+      "Correct.",
+      "Wires are still needed.",
+      "Cells give d.c. whichever way they are connected."
+    ],
+    "answer": 1,
+    "explanation": "In parallel, the current is shared between the cells, so each one supplies less and the combination lasts longer. The e.m.f. stays the same as one cell.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.4-01",
+    "topic": "4.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "The p.d. across a resistor is 12 V and the current is 3.0 A. What is its resistance?",
+    "options": [
+      "36 Ω",
+      "0.25 Ω",
+      "4.0 Ω",
+      "9.0 Ω"
+    ],
+    "optionFeedback": [
+      "This multiplies instead of dividing.",
+      "This is I ÷ V. R = V ÷ I.",
+      "Correct. R = 12 ÷ 3.0 = 4.0 Ω.",
+      "Subtracting does not give resistance."
+    ],
+    "answer": 2,
+    "explanation": "R = V ÷ I = 12 ÷ 3.0 = 4.0 Ω.",
+    "difficulty": "easy",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.4-02",
+    "topic": "4.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A 6.0 Ω resistor has a current of 2.0 A through it. What is the p.d. across it?",
+    "options": [
+      "3.0 V",
+      "8.0 V",
+      "0.33 V",
+      "12 V"
+    ],
+    "optionFeedback": [
+      "This is R ÷ I. Rearrange: V = I × R.",
+      "Adding does not give p.d.",
+      "This is I ÷ R.",
+      "Correct. V = I × R = 2.0 × 6.0 = 12 V."
+    ],
+    "answer": 3,
+    "explanation": "R = V ÷ I, so V = I × R = 2.0 × 6.0 = 12 V.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.4-03",
+    "topic": "4.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How does the resistance of a wire change if it is made longer (same material and thickness)?",
+    "options": [
+      "It increases.",
+      "It decreases.",
+      "It stays the same.",
+      "It becomes zero."
+    ],
+    "optionFeedback": [
+      "Correct. A longer wire has more resistance.",
+      "Longer wires have more resistance.",
+      "Length affects resistance.",
+      "Wires always have some resistance."
+    ],
+    "answer": 0,
+    "explanation": "A longer wire has a greater resistance. A thicker wire (bigger cross-sectional area) has a smaller resistance.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.4-04",
+    "topic": "4.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How does the resistance of a wire change if it is made thicker (same material and length)?",
+    "options": [
+      "It increases.",
+      "It stays the same.",
+      "It decreases.",
+      "It doubles."
+    ],
+    "optionFeedback": [
+      "Thicker wires have less resistance.",
+      "Thickness affects resistance.",
+      "Correct. Charge has a wider path to flow through.",
+      "It decreases, not increases."
+    ],
+    "answer": 2,
+    "explanation": "A thicker wire (bigger cross-sectional area) has a smaller resistance.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.4-05",
+    "topic": "4.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "To find the resistance of a resistor, which two instruments do you need?",
+    "options": [
+      "An ammeter and a voltmeter",
+      "A voltmeter and a stopwatch",
+      "An ammeter and a thermometer",
+      "A ruler and a balance"
+    ],
+    "optionFeedback": [
+      "Correct. Then use R = V ÷ I.",
+      "Time is not needed.",
+      "Temperature is not needed.",
+      "These do not measure electrical quantities."
+    ],
+    "answer": 0,
+    "explanation": "Measure the current with an ammeter in series and the p.d. with a voltmeter in parallel. Then R = V ÷ I.",
+    "difficulty": "medium",
+    "type": "practical"
+  },
+  {
+    "id": "p-4.2.4-06",
+    "topic": "4.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What does the I-V graph of a fixed resistor (at constant temperature) look like?",
+    "options": [
+      "A curve that gets flatter",
+      "Zero current for one direction, then rising steeply",
+      "A horizontal line",
+      "A straight line through the origin"
+    ],
+    "optionFeedback": [
+      "That is a filament lamp.",
+      "That is a diode.",
+      "That would mean no change in current.",
+      "Correct. Current is proportional to p.d."
+    ],
+    "answer": 3,
+    "explanation": "For a fixed resistor at constant temperature, current is proportional to p.d., so the I-V graph is a straight line through the origin.",
+    "difficulty": "medium",
+    "type": "diagram"
+  },
+  {
+    "id": "p-4.2.4-07",
+    "topic": "4.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why does the I-V graph of a filament lamp curve and get flatter?",
+    "options": [
+      "The filament gets hotter, so its resistance increases.",
+      "The filament gets colder.",
+      "The resistance decreases as current increases.",
+      "The lamp stops conducting."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "More current heats the filament.",
+      "The resistance increases.",
+      "It still conducts."
+    ],
+    "answer": 0,
+    "explanation": "As the current increases, the filament gets hotter and its resistance increases, so the current rises less for each extra volt.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.4-08",
+    "topic": "4.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What is special about the I-V graph of a diode?",
+    "options": [
+      "It is a straight line through the origin.",
+      "Current flows easily in one direction only; in the reverse direction almost no current flows.",
+      "The current is the same whatever the p.d.",
+      "It curves like a filament lamp in both directions."
+    ],
+    "optionFeedback": [
+      "That is a fixed resistor.",
+      "Correct.",
+      "It changes a lot in the forward direction.",
+      "It is very different in the two directions."
+    ],
+    "answer": 1,
+    "explanation": "A diode lets current through in one direction (forward) but has a very high resistance in the reverse direction.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.4-09",
+    "topic": "4.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A wire of length 2.0 m has a resistance of 6.0 Ω. What is the resistance of a 5.0 m length of the same wire?",
+    "options": [
+      "2.4 Ω",
+      "30 Ω",
+      "15 Ω",
+      "9.0 Ω"
+    ],
+    "optionFeedback": [
+      "A longer wire has more resistance, not less.",
+      "This multiplies by 5 instead of by 5 ÷ 2.",
+      "Correct. Resistance is proportional to length: 6.0 × (5.0 ÷ 2.0) = 15 Ω.",
+      "Adding 3 does not follow the proportion."
+    ],
+    "answer": 2,
+    "explanation": "Resistance ∝ length. The length is 2.5 times as long, so R = 6.0 × 2.5 = 15 Ω.",
+    "difficulty": "hard",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.4-10",
+    "topic": "4.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "What does Ohm's law state?",
+    "options": [
+      "Current is proportional to p.d. for a metallic conductor at constant temperature.",
+      "Resistance always increases with current.",
+      "P.d. equals current plus resistance.",
+      "Current is the same in all parts of a parallel circuit."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "That is not Ohm's law.",
+      "V = IR, not V = I + R.",
+      "That is not Ohm's law, and it is not true."
+    ],
+    "answer": 0,
+    "explanation": "Ohm's law: the current through a metallic conductor is proportional to the p.d. across it, provided the temperature stays constant.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.5-01",
+    "topic": "4.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A lamp works on 230 V and takes a current of 0.25 A. What is its power?",
+    "options": [
+      "920 W",
+      "57.5 W",
+      "230.25 W",
+      "0.0011 W"
+    ],
+    "optionFeedback": [
+      "This divides 230 by 0.25. P = I × V.",
+      "Correct. P = 0.25 × 230 = 57.5 W.",
+      "Adding does not give power.",
+      "This is I ÷ V."
+    ],
+    "answer": 1,
+    "explanation": "P = I × V = 0.25 × 230 = 57.5 W.",
+    "difficulty": "easy",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.5-02",
+    "topic": "4.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A heater works on 230 V and has a power of 2300 W. What current does it take?",
+    "options": [
+      "529 000 A",
+      "0.1 A",
+      "2070 A",
+      "10 A"
+    ],
+    "optionFeedback": [
+      "This multiplies instead of dividing.",
+      "This is V ÷ P.",
+      "Subtracting does not give current.",
+      "Correct. I = P ÷ V = 2300 ÷ 230 = 10 A."
+    ],
+    "answer": 3,
+    "explanation": "P = I × V, so I = P ÷ V = 2300 ÷ 230 = 10 A.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.5-03",
+    "topic": "4.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A 12 V motor takes a current of 2.0 A for 50 s. How much energy does it transfer?",
+    "options": [
+      "1200 J",
+      "24 J",
+      "600 J",
+      "0.48 J"
+    ],
+    "optionFeedback": [
+      "Correct. E = I × V × t = 2.0 × 12 × 50 = 1200 J.",
+      "This is the power. Multiply by the time too.",
+      "This leaves out the current.",
+      "Dividing does not give energy."
+    ],
+    "answer": 0,
+    "explanation": "E = I × V × t = 2.0 × 12 × 50 = 1200 J.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.5-04",
+    "topic": "4.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is a kilowatt-hour?",
+    "options": [
+      "A unit of power",
+      "A unit of current",
+      "The energy transferred by a 1 kW appliance in 1 hour",
+      "The time a 1 kW appliance can run for"
+    ],
+    "optionFeedback": [
+      "It is a unit of energy.",
+      "It is a unit of energy.",
+      "Correct.",
+      "It is an amount of energy."
+    ],
+    "answer": 2,
+    "explanation": "1 kWh is the energy transferred by a 1 kW appliance in 1 hour. Electricity companies charge by the kWh.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.5-05",
+    "topic": "4.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A 2.0 kW heater is used for 3.0 hours. How much energy does it transfer in kWh?",
+    "options": [
+      "0.67 kWh",
+      "5.0 kWh",
+      "1.5 kWh",
+      "6.0 kWh"
+    ],
+    "optionFeedback": [
+      "This divides instead of multiplying.",
+      "Adding does not give energy.",
+      "This is time ÷ power.",
+      "Correct. Energy = 2.0 × 3.0 = 6.0 kWh."
+    ],
+    "answer": 3,
+    "explanation": "Energy (kWh) = power (kW) × time (h) = 2.0 × 3.0 = 6.0 kWh.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.5-06",
+    "topic": "4.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Electricity costs 20 cents per kWh. What does it cost to run a 1.5 kW kettle for 2.0 hours?",
+    "options": [
+      "60 cents",
+      "30 cents",
+      "6.0 cents",
+      "15 cents"
+    ],
+    "optionFeedback": [
+      "Correct. 1.5 × 2.0 = 3.0 kWh; 3.0 × 20 = 60 cents.",
+      "This uses 1.5 kWh. Multiply by the time too.",
+      "Multiply the energy by 20, not 2.",
+      "This divides instead of multiplying."
+    ],
+    "answer": 0,
+    "explanation": "Energy = 1.5 kW × 2.0 h = 3.0 kWh. Cost = 3.0 × 20 = 60 cents.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.5-07",
+    "topic": "4.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Where does the energy transferred by the current in a filament lamp go?",
+    "options": [
+      "It all becomes light.",
+      "To the surroundings, as light and by heating",
+      "Back into the cell",
+      "It is destroyed."
+    ],
+    "optionFeedback": [
+      "Most of it heats the surroundings.",
+      "Correct.",
+      "Energy is transferred away from the cell.",
+      "Energy cannot be destroyed."
+    ],
+    "answer": 1,
+    "explanation": "Electric circuits transfer energy from the source to components, and then to the surroundings. A filament lamp gives out some light but mostly heats its surroundings.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.2.5-08",
+    "topic": "4.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How many joules are in 1 kWh?",
+    "options": [
+      "1000 J",
+      "60 000 J",
+      "3 600 000 J",
+      "3600 J"
+    ],
+    "optionFeedback": [
+      "This is 1 kW for 1 second.",
+      "This is 1 kW for 1 minute.",
+      "Correct. 1000 W × 3600 s = 3 600 000 J.",
+      "This forgets that 1 kW = 1000 W."
+    ],
+    "answer": 2,
+    "explanation": "1 kWh = 1000 W × 3600 s = 3 600 000 J (3.6 MJ).",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.5-09",
+    "topic": "4.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A 60 W lamp is on for 5.0 hours every day for 30 days. Electricity costs 15 cents per kWh. What is the cost?",
+    "options": [
+      "1350 cents",
+      "135 cents",
+      "9 cents",
+      "45 cents"
+    ],
+    "optionFeedback": [
+      "This uses 60 kW. Change 60 W to 0.060 kW.",
+      "Correct. 0.060 × 150 = 9.0 kWh; 9.0 × 15 = 135 cents.",
+      "This is the energy in kWh, not the cost.",
+      "Check: the total time is 5.0 × 30 = 150 hours."
+    ],
+    "answer": 1,
+    "explanation": "Total time = 5.0 × 30 = 150 h. Energy = 0.060 kW × 150 h = 9.0 kWh. Cost = 9.0 × 15 = 135 cents.",
+    "difficulty": "hard",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.2.5-10",
+    "topic": "4.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A 9.0 V battery drives a current of 0.20 A through a torch bulb. What is the power of the bulb?",
+    "options": [
+      "45 W",
+      "9.2 W",
+      "0.022 W",
+      "1.8 W"
+    ],
+    "optionFeedback": [
+      "This is 9.0 ÷ 0.20. P = I × V.",
+      "Adding does not give power.",
+      "This is I ÷ V.",
+      "Correct. P = 0.20 × 9.0 = 1.8 W."
+    ],
+    "answer": 3,
+    "explanation": "P = I × V = 0.20 × 9.0 = 1.8 W.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.3.1-01",
+    "topic": "4.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What does a circle with a cross inside it represent on a circuit diagram?",
+    "options": [
+      "A cell",
+      "A resistor",
+      "A lamp",
+      "A switch"
+    ],
+    "optionFeedback": [
+      "A cell is a long and a short line.",
+      "A resistor is a rectangle.",
+      "Correct.",
+      "A switch is a break with a lever."
+    ],
+    "answer": 2,
+    "explanation": "A circle with a cross inside is the symbol for a lamp.",
+    "difficulty": "easy",
+    "type": "diagram"
+  },
+  {
+    "id": "p-4.3.1-02",
+    "topic": "4.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What does a variable resistor do in a circuit?",
+    "options": [
+      "It stores charge.",
+      "It produces a magnetic field.",
+      "It changes the current by changing its resistance.",
+      "It measures the p.d."
+    ],
+    "optionFeedback": [
+      "That is a capacitor.",
+      "That is a coil or solenoid.",
+      "Correct.",
+      "That is a voltmeter."
+    ],
+    "answer": 2,
+    "explanation": "A variable resistor (rheostat) has a resistance that can be changed, so it can control the current, for example to dim a lamp.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.1-03",
+    "topic": "4.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What does a thermistor do?",
+    "options": [
+      "It melts when the current is too big.",
+      "Its resistance changes with light level.",
+      "It lets current flow one way only.",
+      "Its resistance changes with temperature."
+    ],
+    "optionFeedback": [
+      "That is a fuse.",
+      "That is an LDR.",
+      "That is a diode.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "A thermistor's resistance changes with temperature. For the common type, resistance falls as temperature rises.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.1-04",
+    "topic": "4.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What happens to the resistance of a light-dependent resistor (LDR) when more light falls on it?",
+    "options": [
+      "It increases.",
+      "It stays the same.",
+      "It becomes infinite.",
+      "It decreases."
+    ],
+    "optionFeedback": [
+      "More light lowers its resistance.",
+      "Its resistance depends on light.",
+      "It falls in bright light.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "An LDR has a high resistance in the dark and a low resistance in bright light.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.1-05",
+    "topic": "4.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is the job of a fuse in a circuit?",
+    "options": [
+      "To make the current bigger",
+      "To melt and break the circuit if the current is too big",
+      "To measure the current",
+      "To store energy"
+    ],
+    "optionFeedback": [
+      "It protects the circuit.",
+      "Correct.",
+      "That is an ammeter.",
+      "A fuse does not store energy."
+    ],
+    "answer": 1,
+    "explanation": "A fuse contains a thin wire that melts if the current gets too big, breaking the circuit and preventing overheating or fire.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.1-06",
+    "topic": "4.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which component is drawn as a long line and a short line side by side?",
+    "options": [
+      "A lamp",
+      "A cell",
+      "A resistor",
+      "An ammeter"
+    ],
+    "optionFeedback": [
+      "A lamp is a circle with a cross.",
+      "Correct. The long line is the positive terminal.",
+      "A resistor is a rectangle.",
+      "An ammeter is a circle with A inside."
+    ],
+    "answer": 1,
+    "explanation": "A cell is a long thin line (positive) and a short thick line (negative). Several cells together make a battery.",
+    "difficulty": "easy",
+    "type": "diagram"
+  },
+  {
+    "id": "p-4.3.1-07",
+    "topic": "4.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is a relay?",
+    "options": [
+      "A switch worked by an electromagnet",
+      "A type of fuse",
+      "A sensor for light",
+      "A source of e.m.f."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "A fuse melts to break a circuit.",
+      "That is an LDR.",
+      "A relay does not produce e.m.f."
+    ],
+    "answer": 0,
+    "explanation": "A relay uses a small current through an electromagnet to switch on a separate circuit, which may carry a big current.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.1-08",
+    "topic": "4.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What does a diode do in a circuit?",
+    "options": [
+      "It lets current flow in one direction only.",
+      "It makes light whatever the current direction.",
+      "It changes resistance with temperature.",
+      "It stores charge."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "An LED lights only with forward current.",
+      "That is a thermistor.",
+      "That is a capacitor."
+    ],
+    "answer": 0,
+    "explanation": "A diode lets current flow in one direction (in the direction of its arrow) and blocks it in the other direction.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.1-09",
+    "topic": "4.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What is a light-emitting diode (LED)?",
+    "options": [
+      "A resistor that changes with light",
+      "A diode that gives out light when current flows through it in the forward direction",
+      "A lamp with a filament",
+      "A sensor that detects light"
+    ],
+    "optionFeedback": [
+      "That is an LDR.",
+      "Correct.",
+      "LEDs have no filament.",
+      "An LED gives out light."
+    ],
+    "answer": 1,
+    "explanation": "An LED is a diode that emits light when current passes through it in the forward direction. It uses much less energy than a filament lamp.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.1-10",
+    "topic": "4.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A diode is placed in a circuit with a lamp and a cell. The lamp does not light. What is the most likely reason?",
+    "options": [
+      "The diode is connected the wrong way round (reverse biased).",
+      "Diodes always stop the current.",
+      "The lamp needs a.c.",
+      "The diode is making the current too big."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Diodes let current through one way.",
+      "A lamp works on d.c.",
+      "A reversed diode blocks current."
+    ],
+    "answer": 0,
+    "explanation": "A diode lets current through only in its forward direction. If it is the wrong way round, it blocks the current and the lamp stays off.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.2-01",
+    "topic": "4.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "In a series circuit, how does the current compare at different points?",
+    "options": [
+      "It is biggest near the positive terminal.",
+      "It gets used up by each component.",
+      "It is biggest after the last component.",
+      "It is the same at every point."
+    ],
+    "optionFeedback": [
+      "The current is the same everywhere in series.",
+      "Current is not used up.",
+      "The current is the same everywhere.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "In a series circuit there is only one path, so the current is the same at every point.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.2-02",
+    "topic": "4.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Resistors of 4.0 Ω and 6.0 Ω are connected in series. What is the combined resistance?",
+    "options": [
+      "2.4 Ω",
+      "24 Ω",
+      "10 Ω",
+      "2.0 Ω"
+    ],
+    "optionFeedback": [
+      "That is the value for them in parallel.",
+      "Multiplying is not the rule.",
+      "Correct. 4.0 + 6.0 = 10 Ω.",
+      "Subtracting is not the rule."
+    ],
+    "answer": 2,
+    "explanation": "Resistances in series add: R = 4.0 + 6.0 = 10 Ω.",
+    "difficulty": "easy",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.3.2-03",
+    "topic": "4.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Three 1.5 V cells are connected in series, all the same way round. What is the total e.m.f.?",
+    "options": [
+      "4.5 V",
+      "1.5 V",
+      "0.5 V",
+      "3.0 V"
+    ],
+    "optionFeedback": [
+      "Correct. 1.5 + 1.5 + 1.5 = 4.5 V.",
+      "That is for cells in parallel.",
+      "The e.m.f.s add in series.",
+      "There are three cells, not two."
+    ],
+    "answer": 0,
+    "explanation": "The e.m.f.s of cells in series (the same way round) add: 3 × 1.5 = 4.5 V.",
+    "difficulty": "easy",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.3.2-04",
+    "topic": "4.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Two resistors are connected in parallel. How does their combined resistance compare with each one?",
+    "options": [
+      "It is bigger than either.",
+      "It equals the bigger one.",
+      "It is less than either one alone.",
+      "It is the sum of the two."
+    ],
+    "optionFeedback": [
+      "That happens in series.",
+      "It is less than the smaller one.",
+      "Correct.",
+      "That is the series rule."
+    ],
+    "answer": 2,
+    "explanation": "Adding a second path in parallel lets more current flow, so the combined resistance is less than either resistor alone.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.2-05",
+    "topic": "4.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why are the lamps in a house lighting circuit connected in parallel?",
+    "options": [
+      "Each lamp can be switched on and off on its own, and if one fails the others stay on.",
+      "So that they share the mains voltage and glow dimly",
+      "So that the same current passes through every lamp",
+      "Because parallel circuits use less wire"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "In parallel each gets the full voltage.",
+      "That is series.",
+      "That is not the reason."
+    ],
+    "answer": 0,
+    "explanation": "In parallel, each lamp gets the full supply voltage, can be switched independently, and keeps working if another lamp fails.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.2-06",
+    "topic": "4.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Two lamps are in parallel with a cell. The currents in the lamps are 0.2 A and 0.3 A. What current flows from the cell?",
+    "options": [
+      "0.1 A",
+      "0.3 A",
+      "0.06 A",
+      "0.5 A"
+    ],
+    "optionFeedback": [
+      "Subtracting is not the rule.",
+      "That is only one branch.",
+      "Multiplying is not the rule.",
+      "Correct. The branch currents add: 0.2 + 0.3 = 0.5 A."
+    ],
+    "answer": 3,
+    "explanation": "In a parallel circuit, the current from the source is bigger than the current in each branch: it is the sum of the branch currents.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.2-07",
+    "topic": "4.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "At a junction in a circuit, 3.0 A flows in. Two wires leave it; one carries 1.2 A. What does the other carry?",
+    "options": [
+      "1.8 A",
+      "4.2 A",
+      "3.0 A",
+      "1.2 A"
+    ],
+    "optionFeedback": [
+      "Correct. Current in = current out: 3.0 − 1.2 = 1.8 A.",
+      "The current out cannot be more than the current in.",
+      "The current splits between the two wires.",
+      "It is not split equally."
+    ],
+    "answer": 0,
+    "explanation": "The sum of the currents into a junction equals the sum of the currents out: 3.0 = 1.2 + I, so I = 1.8 A.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.2-08",
+    "topic": "4.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A 12 V battery is connected to two resistors in series. The p.d. across one is 5.0 V. What is the p.d. across the other?",
+    "options": [
+      "12 V",
+      "17 V",
+      "5.0 V",
+      "7.0 V"
+    ],
+    "optionFeedback": [
+      "The p.d.s across series components share the supply.",
+      "The p.d.s add up to the supply, not more.",
+      "Only if the resistors were equal.",
+      "Correct. 12 − 5.0 = 7.0 V."
+    ],
+    "answer": 3,
+    "explanation": "In series, the p.d.s across the components add up to the e.m.f. of the supply: 12 = 5.0 + V, so V = 7.0 V.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.2-09",
+    "topic": "4.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What is the combined resistance of a 6.0 Ω and a 3.0 Ω resistor in parallel?",
+    "options": [
+      "9.0 Ω",
+      "4.5 Ω",
+      "2.0 Ω",
+      "0.50 Ω"
+    ],
+    "optionFeedback": [
+      "That is the series value.",
+      "This is the average, not the parallel value.",
+      "Correct. R = (6.0 × 3.0) ÷ (6.0 + 3.0) = 2.0 Ω.",
+      "This is 1/6 + 1/3 without turning it upside down."
+    ],
+    "answer": 2,
+    "explanation": "For two in parallel: 1/R = 1/6 + 1/3 = 1/2, so R = 2.0 Ω. (Or R = product ÷ sum = 18 ÷ 9 = 2.0 Ω.)",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.3.2-10",
+    "topic": "4.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Two lamps are in parallel across a 6.0 V battery. What is the p.d. across each lamp?",
+    "options": [
+      "3.0 V each",
+      "6.0 V each",
+      "12 V each",
+      "It depends on which lamp is closer to the battery."
+    ],
+    "optionFeedback": [
+      "That would be for two equal lamps in series.",
+      "Correct. Each parallel branch has the full supply p.d.",
+      "The p.d. cannot be more than the supply.",
+      "Position does not matter in parallel."
+    ],
+    "answer": 1,
+    "explanation": "Components in parallel all have the same p.d. across them, equal to the supply p.d. (6.0 V).",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.3-01",
+    "topic": "4.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "The same current flows through a 2 Ω resistor and a 10 Ω resistor in series. Which has the bigger p.d. across it?",
+    "options": [
+      "The 2 Ω resistor",
+      "They have the same p.d.",
+      "Neither has any p.d.",
+      "The 10 Ω resistor"
+    ],
+    "optionFeedback": [
+      "For the same current, a bigger resistance has a bigger p.d.",
+      "The resistances are different.",
+      "Both have a p.d. across them.",
+      "Correct. V = I × R, so the bigger resistance has the bigger p.d."
+    ],
+    "answer": 3,
+    "explanation": "For a constant current, the p.d. across a component increases as its resistance increases (V = I × R).",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.3-02",
+    "topic": "4.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A current of 0.5 A flows through a 4 Ω and an 8 Ω resistor in series. What is the p.d. across the 8 Ω resistor?",
+    "options": [
+      "2 V",
+      "16 V",
+      "4 V",
+      "6 V"
+    ],
+    "optionFeedback": [
+      "This is the p.d. across the 4 Ω resistor.",
+      "This is 8 ÷ 0.5. V = I × R.",
+      "Correct. V = 0.5 × 8 = 4 V.",
+      "This is for the whole 12 Ω."
+    ],
+    "answer": 2,
+    "explanation": "V = I × R = 0.5 × 8 = 4 V. (Across the 4 Ω it is 2 V: the bigger resistor has the bigger p.d.)",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.3.3-03",
+    "topic": "4.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "The current through a resistor stays constant, but its resistance is doubled. What happens to the p.d. across it?",
+    "options": [
+      "It doubles.",
+      "It halves.",
+      "It stays the same.",
+      "It becomes zero."
+    ],
+    "optionFeedback": [
+      "Correct. V = I × R.",
+      "A bigger resistance gives a bigger p.d.",
+      "The p.d. changes with resistance.",
+      "There is still a p.d."
+    ],
+    "answer": 0,
+    "explanation": "With a constant current, V = I × R, so doubling R doubles V.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.3-04",
+    "topic": "4.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A current of 0.20 A flows through a 30 Ω resistor. What is the p.d. across it?",
+    "options": [
+      "150 V",
+      "6.0 V",
+      "0.0067 V",
+      "30.2 V"
+    ],
+    "optionFeedback": [
+      "This is 30 ÷ 0.20. V = I × R.",
+      "Correct. V = 0.20 × 30 = 6.0 V.",
+      "This is I ÷ R.",
+      "Adding does not give p.d."
+    ],
+    "answer": 1,
+    "explanation": "V = I × R = 0.20 × 30 = 6.0 V.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.3.3-05",
+    "topic": "4.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Two lamps, X and Y, are in series. The p.d. across X is bigger than across Y. What can you say?",
+    "options": [
+      "X has a bigger resistance than Y.",
+      "X has a bigger current than Y.",
+      "Y has a bigger resistance than X.",
+      "They have equal resistance."
+    ],
+    "optionFeedback": [
+      "Correct. Same current, bigger p.d. means bigger resistance.",
+      "In series the current is the same.",
+      "The bigger p.d. is across the bigger resistance.",
+      "Then the p.d.s would be equal."
+    ],
+    "answer": 0,
+    "explanation": "In series the current is the same in both. The component with the bigger p.d. must have the bigger resistance (R = V ÷ I).",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.3-06",
+    "topic": "4.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A potential divider has R₁ = 2.0 kΩ and R₂ = 6.0 kΩ across a 12 V supply. What is the p.d. across R₂?",
+    "options": [
+      "3.0 V",
+      "4.0 V",
+      "6.0 V",
+      "9.0 V"
+    ],
+    "optionFeedback": [
+      "This is the p.d. across R₁.",
+      "Check: R₂ has 6 of the 8 kΩ, so 6/8 of the voltage.",
+      "That would be the case only if the resistors were equal.",
+      "Correct. V₂ = 12 × 6.0 ÷ (2.0 + 6.0) = 9.0 V."
+    ],
+    "answer": 3,
+    "explanation": "The supply p.d. is shared in the ratio of the resistances. V₂ = 12 × 6.0 ÷ 8.0 = 9.0 V, and V₁ = 3.0 V. Check: V₁ ÷ V₂ = 3 ÷ 9 = R₁ ÷ R₂ = 2 ÷ 6.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.3.3-07",
+    "topic": "4.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "In a potential divider, what is the rule linking the p.d.s and the resistances?",
+    "options": [
+      "R₁ ÷ R₂ = V₂ ÷ V₁",
+      "R₁ × R₂ = V₁ × V₂",
+      "R₁ ÷ R₂ = V₁ ÷ V₂",
+      "R₁ + R₂ = V₁ + V₂"
+    ],
+    "optionFeedback": [
+      "This is upside down on one side.",
+      "The rule is a ratio, not a product.",
+      "Correct.",
+      "Resistance and p.d. cannot be added together like this."
+    ],
+    "answer": 2,
+    "explanation": "The bigger resistor gets the bigger share of the p.d.: R₁ ÷ R₂ = V₁ ÷ V₂.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.3-08",
+    "topic": "4.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A potential divider is made from a fixed resistor and a thermistor. As the temperature rises, the thermistor's resistance falls. What happens to the p.d. across the thermistor?",
+    "options": [
+      "It falls.",
+      "It rises.",
+      "It stays the same.",
+      "It becomes equal to the supply p.d."
+    ],
+    "optionFeedback": [
+      "Correct. Its share of the supply p.d. gets smaller.",
+      "A smaller resistance takes a smaller share.",
+      "The share changes with resistance.",
+      "It gets smaller, not bigger."
+    ],
+    "answer": 0,
+    "explanation": "In a potential divider, each resistor's share of the p.d. depends on its resistance. As the thermistor's resistance falls, its p.d. falls and the fixed resistor's p.d. rises.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.3-09",
+    "topic": "4.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "An LDR and a fixed resistor form a potential divider to switch on a street lamp at night. Why does it work?",
+    "options": [
+      "At night the LDR's resistance falls, so its p.d. falls.",
+      "At night the LDR's resistance rises, so the p.d. across it rises and can switch the lamp circuit on.",
+      "The LDR makes light at night.",
+      "The fixed resistor senses the light."
+    ],
+    "optionFeedback": [
+      "In the dark an LDR's resistance rises.",
+      "Correct.",
+      "An LDR does not give out light.",
+      "The LDR is the light sensor."
+    ],
+    "answer": 1,
+    "explanation": "In the dark, the LDR's resistance becomes large, so it takes a bigger share of the p.d. This bigger p.d. is used to switch on the lamp circuit (for example through a relay).",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.3.3-10",
+    "topic": "4.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A 9.0 V supply is connected across two equal resistors in series. What is the p.d. across each?",
+    "options": [
+      "9.0 V",
+      "18 V",
+      "3.0 V",
+      "4.5 V"
+    ],
+    "optionFeedback": [
+      "The supply p.d. is shared between them.",
+      "The p.d.s add up to the supply.",
+      "That would be for three equal resistors.",
+      "Correct. Equal resistors share the p.d. equally."
+    ],
+    "answer": 3,
+    "explanation": "Equal resistors in series share the supply p.d. equally: 9.0 ÷ 2 = 4.5 V each.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.4-01",
+    "topic": "4.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which wire should the fuse and switch be connected in?",
+    "options": [
+      "The live wire",
+      "The neutral wire",
+      "The earth wire",
+      "Any of the three"
+    ],
+    "optionFeedback": [
+      "Correct. This disconnects the appliance from the high voltage.",
+      "The appliance would still be connected to the live wire.",
+      "The earth wire is for safety and normally carries no current.",
+      "It must be the live wire."
+    ],
+    "answer": 0,
+    "explanation": "Fuses and switches go in the live wire. When they break the circuit, the appliance is cut off from the high voltage of the live wire.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.4-02",
+    "topic": "4.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A 920 W toaster works on 230 V. Fuses of 3 A, 5 A and 13 A are available. Which fuse should be used?",
+    "options": [
+      "3 A",
+      "13 A",
+      "5 A",
+      "4 A"
+    ],
+    "optionFeedback": [
+      "The normal current is 4 A, so a 3 A fuse would melt.",
+      "This is much higher than needed; a fault might not blow it quickly.",
+      "Correct. I = 920 ÷ 230 = 4 A; choose the rating just above this.",
+      "4 A is the normal current; the available fuses are 3, 5 and 13 A."
+    ],
+    "answer": 2,
+    "explanation": "Normal current I = P ÷ V = 920 ÷ 230 = 4.0 A. Choose the fuse just above this: 5 A.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.4-03",
+    "topic": "4.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why must a metal-cased kettle have an earth wire?",
+    "options": [
+      "To make the kettle heat faster",
+      "To carry the normal current",
+      "To reduce the electricity bill",
+      "If the live wire touches the case, a large current flows to earth and blows the fuse, so the case is not left live."
+    ],
+    "optionFeedback": [
+      "The earth wire is for safety.",
+      "The earth normally carries no current.",
+      "It does not affect energy use.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "The earth wire connects the metal case to earth. If a fault makes the case live, a large current flows to earth, the fuse melts, and the circuit is cut off.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.4-04",
+    "topic": "4.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which is a hazard with mains electricity?",
+    "options": [
+      "Using a plastic plug",
+      "Damaged insulation on a cable",
+      "Using a correctly rated fuse",
+      "Keeping appliances dry"
+    ],
+    "optionFeedback": [
+      "Plastic plugs are insulators and safe.",
+      "Correct. Live wires could be touched.",
+      "This makes it safer.",
+      "This is safe practice."
+    ],
+    "answer": 1,
+    "explanation": "Hazards include damaged insulation, overheating cables, damp conditions, and overloading plugs, extension leads or sockets.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.4-05",
+    "topic": "4.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What does a double-insulated appliance have instead of an earth wire?",
+    "options": [
+      "A thicker fuse",
+      "A metal case",
+      "An outer case made of an insulator, so it cannot become live",
+      "No insulation at all"
+    ],
+    "optionFeedback": [
+      "The fuse is not the difference.",
+      "Double-insulated appliances have non-conducting cases.",
+      "Correct.",
+      "They have two layers of insulation."
+    ],
+    "answer": 2,
+    "explanation": "A double-insulated appliance has a non-conducting (plastic) case and extra insulation, so the user cannot touch anything that could become live. It does not need an earth wire.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.4-06",
+    "topic": "4.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What does a trip switch (circuit breaker) do?",
+    "options": [
+      "It switches off the circuit automatically if the current gets too large.",
+      "It increases the voltage.",
+      "It measures the energy used.",
+      "It earths the appliance."
+    ],
+    "optionFeedback": [
+      "Correct. It can be reset.",
+      "It does not change the voltage.",
+      "That is an electricity meter.",
+      "That is the earth wire."
+    ],
+    "answer": 0,
+    "explanation": "A trip switch (circuit breaker) cuts off the current quickly when it becomes too large. Unlike a fuse, it can be reset instead of replaced.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.4-07",
+    "topic": "4.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why is it dangerous to plug many appliances into one extension lead?",
+    "options": [
+      "The appliances will work more slowly.",
+      "The total current can be too big, so the lead overheats and may start a fire.",
+      "The voltage becomes too high.",
+      "The fuses become stronger."
+    ],
+    "optionFeedback": [
+      "The danger is overheating.",
+      "Correct. This is overloading.",
+      "The voltage stays the same.",
+      "Fuses do not change."
+    ],
+    "answer": 1,
+    "explanation": "Each appliance draws a current, and they add up. Too much current overheats the cable and socket, which can cause a fire.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.4-08",
+    "topic": "4.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why is it dangerous to use electrical appliances with wet hands?",
+    "options": [
+      "Water makes appliances use more energy.",
+      "Water is an insulator.",
+      "Water conducts, so current could pass through your body.",
+      "Water makes the fuse melt slowly."
+    ],
+    "optionFeedback": [
+      "The danger is to the person.",
+      "Impure water conducts.",
+      "Correct.",
+      "The danger is electric shock."
+    ],
+    "answer": 2,
+    "explanation": "Tap water conducts electricity. Damp conditions make it easier for current to flow through a person, causing an electric shock.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.4-09",
+    "topic": "4.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A fuse melts in a plug. What should you do first?",
+    "options": [
+      "Replace it with a thicker piece of wire.",
+      "Replace it with a higher-rated fuse.",
+      "Keep using the appliance without a fuse.",
+      "Unplug the appliance and find out why the fuse melted."
+    ],
+    "optionFeedback": [
+      "This removes the protection and is very dangerous.",
+      "The fault would still be there.",
+      "This is very dangerous.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "A melted fuse shows something was wrong, such as a fault or overload. Unplug, find and fix the cause, then fit a fuse of the correct rating.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.4-10",
+    "topic": "4.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which statement about the three wires in a mains plug is correct?",
+    "options": [
+      "The neutral wire is at a high voltage.",
+      "The earth wire carries current all the time.",
+      "The live wire carries the alternating high voltage; the neutral completes the circuit near 0 V.",
+      "All three wires carry equal currents."
+    ],
+    "optionFeedback": [
+      "The live wire is at a high voltage.",
+      "It carries current only if there is a fault.",
+      "Correct.",
+      "The earth normally carries none."
+    ],
+    "answer": 2,
+    "explanation": "The live wire is at the high alternating voltage. The neutral wire completes the circuit and is close to 0 V. The earth wire is a safety wire that carries current only in a fault.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.1-01",
+    "topic": "4.5.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A magnet is pushed into a coil connected to a sensitive meter. What does the meter show?",
+    "options": [
+      "A current is induced while the magnet moves.",
+      "Nothing, because there is no battery.",
+      "A steady current that continues after the magnet stops",
+      "The coil becomes hot."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Moving the magnet induces an e.m.f.",
+      "The current flows only while the magnet moves.",
+      "The key effect is an induced e.m.f."
+    ],
+    "answer": 0,
+    "explanation": "When the magnetic field linked with the coil changes, an e.m.f. is induced, and a current flows in the complete circuit. This is electromagnetic induction.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.1-02",
+    "topic": "4.5.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "The magnet is held still inside the coil. What does the meter show now?",
+    "options": [
+      "A large current",
+      "Zero",
+      "A steady current in the same direction",
+      "A current that keeps reversing"
+    ],
+    "optionFeedback": [
+      "The field is not changing.",
+      "Correct. No change in the field, no induced e.m.f.",
+      "Only a changing field induces an e.m.f.",
+      "There is no change, so no current."
+    ],
+    "answer": 1,
+    "explanation": "An e.m.f. is induced only when the magnetic field through the coil is changing. A stationary magnet gives no induced e.m.f.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.1-03",
+    "topic": "4.5.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which change does NOT increase the size of the induced e.m.f. when a magnet moves into a coil?",
+    "options": [
+      "Moving the magnet faster",
+      "Using a stronger magnet",
+      "Using more turns on the coil",
+      "Moving the magnet more slowly"
+    ],
+    "optionFeedback": [
+      "This increases the e.m.f.",
+      "This increases the e.m.f.",
+      "This increases the e.m.f.",
+      "Correct. A slower movement gives a smaller e.m.f."
+    ],
+    "answer": 3,
+    "explanation": "The induced e.m.f. is bigger with faster movement, a stronger magnet and more turns on the coil.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.1-04",
+    "topic": "4.5.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "The magnet is pulled out of the coil instead of pushed in. What happens to the induced current?",
+    "options": [
+      "It flows in the opposite direction.",
+      "It flows in the same direction.",
+      "It does not flow.",
+      "It becomes much bigger."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Reversing the motion reverses the current.",
+      "Pulling out also changes the field.",
+      "Direction changes; size depends on speed."
+    ],
+    "answer": 0,
+    "explanation": "Reversing the motion (or the magnet's poles) reverses the direction of the induced e.m.f. and current.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.1-05",
+    "topic": "4.5.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A wire is moved across a magnetic field. When is an e.m.f. induced in it?",
+    "options": [
+      "Only when it moves along the field lines",
+      "Only when it is held still",
+      "When it moves across (cuts) the field lines",
+      "Never"
+    ],
+    "optionFeedback": [
+      "No e.m.f. is induced moving along the lines.",
+      "No e.m.f. when it is still.",
+      "Correct.",
+      "An e.m.f. is induced when it cuts field lines."
+    ],
+    "answer": 2,
+    "explanation": "An e.m.f. is induced in a conductor that moves across a magnetic field, cutting the field lines.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.1-06",
+    "topic": "4.5.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which equipment is needed to show electromagnetic induction?",
+    "options": [
+      "A battery, a lamp and a switch",
+      "A coil of wire, a magnet and a sensitive ammeter (galvanometer)",
+      "A thermometer and a heater",
+      "A prism and a lamp"
+    ],
+    "optionFeedback": [
+      "There is no moving magnet or coil.",
+      "Correct.",
+      "These do not show induction.",
+      "These are for light experiments."
+    ],
+    "answer": 1,
+    "explanation": "Move a magnet into and out of a coil connected to a sensitive meter. The meter shows a current while the magnet moves.",
+    "difficulty": "medium",
+    "type": "practical"
+  },
+  {
+    "id": "p-4.5.1-07",
+    "topic": "4.5.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "The north pole of a magnet is pushed into a coil. Which pole does the induced current make at that end of the coil?",
+    "options": [
+      "A south pole, to attract the magnet in",
+      "No pole is formed.",
+      "A north pole, to repel the magnet as it comes in",
+      "It depends on how many turns the coil has."
+    ],
+    "optionFeedback": [
+      "That would help the change, which cannot happen.",
+      "The induced current makes the coil an electromagnet.",
+      "Correct. The induced current opposes the change.",
+      "The pole depends on the direction of motion."
+    ],
+    "answer": 2,
+    "explanation": "The induced e.m.f. always opposes the change that causes it (Lenz's law). The coil makes a north pole that pushes against the approaching north pole.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.1-08",
+    "topic": "4.5.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why is work needed to push a magnet into a coil when the coil is part of a complete circuit?",
+    "options": [
+      "The coil is heavy.",
+      "The induced current makes a magnetic field that opposes the motion, so energy must be supplied.",
+      "Air resistance is large.",
+      "The magnet loses its magnetism."
+    ],
+    "optionFeedback": [
+      "The coil's weight is not the reason.",
+      "Correct.",
+      "Air resistance is tiny here.",
+      "It does not."
+    ],
+    "answer": 1,
+    "explanation": "The induced current opposes the change (Lenz's law), so you must do work against this opposing force. This work becomes electrical energy.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.1-09",
+    "topic": "4.5.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "A straight wire moves upwards through a magnetic field that points into the page. Which rule finds the direction of the induced current?",
+    "options": [
+      "Fleming's right-hand rule",
+      "Fleming's left-hand rule",
+      "The right-hand grip rule",
+      "The principle of moments"
+    ],
+    "optionFeedback": [
+      "Correct. Thumb motion, first finger field, second finger current.",
+      "The left-hand rule is for the force on a current (motors).",
+      "That finds the field round a wire or solenoid.",
+      "That is for turning forces."
+    ],
+    "answer": 0,
+    "explanation": "For a generator (motion in, current out), use Fleming's right-hand rule: thumb = motion, first finger = field, second finger = induced current.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.1-10",
+    "topic": "4.5.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "For a wire cutting a magnetic field, how are the directions of motion, field and induced current arranged?",
+    "options": [
+      "All three point the same way.",
+      "All at right angles to each other",
+      "Motion and current are parallel.",
+      "Field and current are parallel."
+    ],
+    "optionFeedback": [
+      "They are at right angles.",
+      "Correct.",
+      "They are at right angles.",
+      "They are at right angles."
+    ],
+    "answer": 1,
+    "explanation": "The motion, the field and the induced current are mutually at right angles, as shown by the thumb and first two fingers of the right hand.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.2-01",
+    "topic": "4.5.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What does an a.c. generator produce?",
+    "options": [
+      "An alternating e.m.f.",
+      "A steady d.c.",
+      "Magnetism only",
+      "Light"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "A simple a.c. generator gives alternating output.",
+      "It produces an e.m.f.",
+      "It produces electricity."
+    ],
+    "answer": 0,
+    "explanation": "A coil rotating in a magnetic field (or a magnet rotating in a coil) has an alternating e.m.f. induced in it.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.2-02",
+    "topic": "4.5.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "In a simple a.c. generator with a rotating coil, what are the slip rings and brushes for?",
+    "options": [
+      "To reverse the current every half turn",
+      "To make the magnet spin",
+      "To connect the rotating coil to the outside circuit without the wires twisting",
+      "To increase the magnetic field"
+    ],
+    "optionFeedback": [
+      "That is a commutator in a d.c. motor.",
+      "They do not drive the magnet.",
+      "Correct.",
+      "They do not affect the field."
+    ],
+    "answer": 2,
+    "explanation": "Slip rings turn with the coil and the brushes press against them, so current passes to the outside circuit without the wires tangling.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.2-03",
+    "topic": "4.5.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "When is the e.m.f. of a rotating-coil generator at its maximum?",
+    "options": [
+      "When the plane of the coil is perpendicular to the field",
+      "When the plane of the coil is parallel to the field lines",
+      "When the coil stops",
+      "At every position equally"
+    ],
+    "optionFeedback": [
+      "Then the sides move along the field lines and the e.m.f. is zero.",
+      "Correct. The sides cut field lines fastest.",
+      "A stopped coil gives no e.m.f.",
+      "The e.m.f. changes as it turns."
+    ],
+    "answer": 1,
+    "explanation": "The e.m.f. is biggest when the coil's plane is parallel to the field, because its sides are cutting across field lines fastest. It is zero when the plane is perpendicular to the field.",
+    "difficulty": "medium",
+    "type": "diagram"
+  },
+  {
+    "id": "p-4.5.2-04",
+    "topic": "4.5.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "How many times does the e.m.f. of a simple a.c. generator become zero in one complete turn of the coil?",
+    "options": [
+      "Once",
+      "Four times",
+      "Never",
+      "Twice"
+    ],
+    "optionFeedback": [
+      "It is zero twice per turn.",
+      "It is zero twice per turn.",
+      "It passes through zero as it reverses.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "In one turn the e.m.f. goes up to a peak, back to zero, down to a negative peak and back to zero. It is zero twice per turn (when the coil is perpendicular to the field).",
+    "difficulty": "medium",
+    "type": "diagram"
+  },
+  {
+    "id": "p-4.5.2-05",
+    "topic": "4.5.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "The coil of a generator is turned faster. What happens to the output?",
+    "options": [
+      "Bigger peak e.m.f. and higher frequency",
+      "Smaller peak e.m.f.",
+      "Same peak e.m.f. but lower frequency",
+      "Nothing changes."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Faster turning gives a bigger e.m.f.",
+      "Both increase.",
+      "Both the peak and the frequency increase."
+    ],
+    "answer": 0,
+    "explanation": "Turning faster cuts field lines faster (bigger e.m.f.) and completes more turns each second (higher frequency).",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.2-06",
+    "topic": "4.5.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Which change would NOT increase the peak e.m.f. of a generator?",
+    "options": [
+      "Using more turns on the coil",
+      "Using a stronger magnet",
+      "Turning the coil faster",
+      "Using longer connecting wires to the lamp"
+    ],
+    "optionFeedback": [
+      "This increases the e.m.f.",
+      "This increases the e.m.f.",
+      "This increases the e.m.f.",
+      "Correct. This does not affect the induced e.m.f."
+    ],
+    "answer": 3,
+    "explanation": "The induced e.m.f. depends on the speed of rotation, the strength of the field, the number of turns and the area of the coil.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.2-07",
+    "topic": "4.5.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Which type of generator is used in most power stations?",
+    "options": [
+      "A rotating coil with a split-ring commutator",
+      "A rotating magnet (electromagnet) inside fixed coils",
+      "A solar cell",
+      "A battery"
+    ],
+    "optionFeedback": [
+      "That would give d.c.",
+      "Correct.",
+      "Solar cells are not generators of this type.",
+      "A battery is not a generator."
+    ],
+    "answer": 1,
+    "explanation": "Large power station generators spin an electromagnet inside fixed coils. The changing field induces an alternating e.m.f. in the coils.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.2-08",
+    "topic": "4.5.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "On the e.m.f.-time graph of an a.c. generator, what does the time for one complete cycle equal?",
+    "options": [
+      "Half the time for one turn",
+      "Two turns",
+      "The time for one complete turn of the coil",
+      "The time between a peak and the next zero"
+    ],
+    "optionFeedback": [
+      "One cycle is one complete turn.",
+      "One cycle is one turn.",
+      "Correct.",
+      "That is a quarter of a turn."
+    ],
+    "answer": 2,
+    "explanation": "One full cycle (positive peak, zero, negative peak, back to the start) matches one complete turn of the coil.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.2-09",
+    "topic": "4.5.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A generator coil turns 50 times every second. What is the frequency of the a.c. it produces?",
+    "options": [
+      "25 Hz",
+      "100 Hz",
+      "0.02 Hz",
+      "50 Hz"
+    ],
+    "optionFeedback": [
+      "Each turn gives one full cycle, not half.",
+      "Each turn gives one cycle, not two.",
+      "This is the period in seconds.",
+      "Correct. One cycle per turn."
+    ],
+    "answer": 3,
+    "explanation": "Each turn of the coil gives one complete cycle, so 50 turns per second gives 50 Hz. The period is 1 ÷ 50 = 0.02 s.",
+    "difficulty": "hard",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.5.2-10",
+    "topic": "4.5.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why does the output of a simple generator alternate?",
+    "options": [
+      "The magnet keeps changing strength.",
+      "Each side of the coil moves up through the field, then down, reversing the direction of the induced current.",
+      "The brushes reverse the current.",
+      "The coil changes size."
+    ],
+    "optionFeedback": [
+      "The magnet's strength is steady.",
+      "Correct.",
+      "With slip rings, the brushes do not reverse it.",
+      "The coil stays the same."
+    ],
+    "answer": 1,
+    "explanation": "As the coil turns, each side moves first one way and then the other way across the field, so the induced e.m.f. reverses every half turn.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.3-01",
+    "topic": "4.5.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is the shape of the magnetic field around a long straight wire carrying a current?",
+    "options": [
+      "Straight lines parallel to the wire",
+      "Lines from one end of the wire to the other",
+      "Concentric circles around the wire",
+      "There is no field."
+    ],
+    "optionFeedback": [
+      "The lines go round the wire.",
+      "The field does not run along the wire.",
+      "Correct.",
+      "A current always makes a magnetic field."
+    ],
+    "answer": 2,
+    "explanation": "The field lines are circles centred on the wire, in planes at right angles to it.",
+    "difficulty": "easy",
+    "type": "diagram"
+  },
+  {
+    "id": "p-4.5.3-02",
+    "topic": "4.5.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What does the magnetic field of a solenoid (a long coil) carrying a current look like?",
+    "options": [
+      "Circles round each end",
+      "Like the field of a bar magnet, with strong, nearly uniform field inside",
+      "No field inside, only outside",
+      "Straight lines outside only"
+    ],
+    "optionFeedback": [
+      "The field outside looks like a bar magnet's.",
+      "Correct.",
+      "The field inside is strong.",
+      "The field is strongest inside."
+    ],
+    "answer": 1,
+    "explanation": "A solenoid's field is like a bar magnet's: one end is a north pole and the other a south pole. Inside, the field is strong and almost uniform.",
+    "difficulty": "medium",
+    "type": "diagram"
+  },
+  {
+    "id": "p-4.5.3-03",
+    "topic": "4.5.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "The current in a solenoid is reversed. What happens to its magnetic field?",
+    "options": [
+      "It disappears.",
+      "Its direction reverses, so the poles swap.",
+      "It becomes stronger.",
+      "Nothing changes."
+    ],
+    "optionFeedback": [
+      "It is still there, but reversed.",
+      "Correct.",
+      "Only the direction changes.",
+      "The direction reverses."
+    ],
+    "answer": 1,
+    "explanation": "Reversing the current reverses the direction of the magnetic field, so the north and south poles swap ends.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.3-04",
+    "topic": "4.5.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How does a relay use the magnetic effect of a current?",
+    "options": [
+      "It uses a permanent magnet to make a current.",
+      "A current in a coil magnetises an iron core, which pulls a switch closed in a second circuit.",
+      "The current heats a wire, which bends and closes a switch.",
+      "It changes a.c. to d.c."
+    ],
+    "optionFeedback": [
+      "A relay uses an electromagnet.",
+      "Correct.",
+      "That is a thermal switch.",
+      "That is a diode or rectifier."
+    ],
+    "answer": 1,
+    "explanation": "A small current in the relay coil makes an electromagnet. It attracts an iron armature, which closes (or opens) contacts in a separate circuit.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.3-05",
+    "topic": "4.5.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How does a loudspeaker produce sound?",
+    "options": [
+      "A varying current in a coil in a magnetic field makes the coil and cone vibrate.",
+      "The magnet heats the air.",
+      "The cone makes its own electricity.",
+      "Light from the coil makes sound."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "The cone moves the air.",
+      "The current comes from the amplifier.",
+      "There is no light involved."
+    ],
+    "answer": 0,
+    "explanation": "A varying current in the coil, placed in the field of a permanent magnet, gives a varying force. The coil and the attached cone vibrate, making sound waves.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.3-06",
+    "topic": "4.5.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How can you show the field pattern around a current-carrying wire?",
+    "options": [
+      "Use a thermometer near the wire",
+      "Use a voltmeter across the wire",
+      "Use a stopwatch",
+      "Pass the wire through card and sprinkle iron filings or use plotting compasses on the card"
+    ],
+    "optionFeedback": [
+      "Temperature does not show the field.",
+      "That measures p.d.",
+      "That measures time.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Put the wire vertically through a horizontal card. Iron filings or plotting compasses on the card show circular field lines around the wire.",
+    "difficulty": "easy",
+    "type": "practical"
+  },
+  {
+    "id": "p-4.5.3-07",
+    "topic": "4.5.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "How does the strength of the magnetic field around a straight wire change with distance from the wire?",
+    "options": [
+      "It gets weaker further from the wire.",
+      "It gets stronger further from the wire.",
+      "It stays the same.",
+      "It is zero close to the wire."
+    ],
+    "optionFeedback": [
+      "Correct. The circles are further apart.",
+      "It is strongest close to the wire.",
+      "It falls with distance.",
+      "It is strongest close to the wire."
+    ],
+    "answer": 0,
+    "explanation": "The field is strongest close to the wire and gets weaker further away, shown by the circles getting further apart.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.3-08",
+    "topic": "4.5.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "How can you make the magnetic field of a solenoid stronger?",
+    "options": [
+      "Use fewer turns.",
+      "Use a smaller current.",
+      "Increase the current, add more turns, or put a soft iron core inside.",
+      "Use a copper core."
+    ],
+    "optionFeedback": [
+      "Fewer turns make it weaker.",
+      "A smaller current makes it weaker.",
+      "Correct.",
+      "Copper is not magnetic."
+    ],
+    "answer": 2,
+    "explanation": "A bigger current, more turns, and a soft iron core all make the field of a solenoid stronger.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.3-09",
+    "topic": "4.5.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "The current in a straight wire is reversed. What happens to the field?",
+    "options": [
+      "The circles get bigger.",
+      "The field disappears.",
+      "The field lines become straight.",
+      "The direction of the circular field lines reverses."
+    ],
+    "optionFeedback": [
+      "The pattern stays the same size.",
+      "It is still there.",
+      "They stay circular.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "The pattern (concentric circles) stays the same, but the direction of the field lines reverses with the current.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.3-10",
+    "topic": "4.5.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "The current in a solenoid is doubled. What happens to the field inside it?",
+    "options": [
+      "It becomes stronger.",
+      "It becomes weaker.",
+      "It reverses direction.",
+      "Its pattern changes to circles."
+    ],
+    "optionFeedback": [
+      "Correct. A bigger current gives a stronger field.",
+      "A bigger current gives a stronger field.",
+      "Only reversing the current does that.",
+      "The pattern stays the same."
+    ],
+    "answer": 0,
+    "explanation": "Increasing the current increases the strength of the magnetic field. The pattern and direction stay the same.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.4-01",
+    "topic": "4.5.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A wire carrying a current is placed between the poles of a magnet, at right angles to the field. What happens?",
+    "options": [
+      "Nothing",
+      "The wire gets hot only.",
+      "A force acts on the wire and it may move.",
+      "The magnet loses its magnetism."
+    ],
+    "optionFeedback": [
+      "A force acts on the wire.",
+      "A force acts on the wire.",
+      "Correct. This is the motor effect.",
+      "The magnet is unaffected."
+    ],
+    "answer": 2,
+    "explanation": "A current-carrying conductor in a magnetic field experiences a force (the motor effect).",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.4-02",
+    "topic": "4.5.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "The direction of the current in the wire is reversed. What happens to the force on it?",
+    "options": [
+      "It reverses direction.",
+      "It stays in the same direction.",
+      "It becomes zero.",
+      "It doubles."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Reversing the current reverses the force.",
+      "There is still a force.",
+      "The size stays the same."
+    ],
+    "answer": 0,
+    "explanation": "Reversing either the current or the magnetic field reverses the direction of the force.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.4-03",
+    "topic": "4.5.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Both the current and the magnetic field are reversed. What happens to the force?",
+    "options": [
+      "It reverses.",
+      "It becomes zero.",
+      "It doubles.",
+      "It stays in the same direction."
+    ],
+    "optionFeedback": [
+      "Reversing both changes it back.",
+      "There is still a force.",
+      "The size is unchanged.",
+      "Correct. Two reversals cancel out."
+    ],
+    "answer": 3,
+    "explanation": "Reversing the current reverses the force; reversing the field reverses it again. So reversing both leaves the force in the original direction.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.4-04",
+    "topic": "4.5.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How can the force on a current-carrying wire in a magnetic field be made bigger?",
+    "options": [
+      "Use a weaker magnet.",
+      "Use a bigger current or a stronger magnet.",
+      "Make the wire parallel to the field.",
+      "Use a smaller current."
+    ],
+    "optionFeedback": [
+      "That makes the force smaller.",
+      "Correct.",
+      "Then there is no force.",
+      "That makes the force smaller."
+    ],
+    "answer": 1,
+    "explanation": "The force is bigger with a bigger current and a stronger magnetic field.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.4-05",
+    "topic": "4.5.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "In the \"catapult\" experiment, a loose copper rod rests on two rails between the poles of a magnet. What happens when a current flows through it?",
+    "options": [
+      "The rod rolls along the rails.",
+      "The rod melts.",
+      "The magnet moves away.",
+      "Nothing happens."
+    ],
+    "optionFeedback": [
+      "Correct. A force acts on it.",
+      "The current is not that large.",
+      "The loose rod moves.",
+      "There is a force on the rod."
+    ],
+    "answer": 0,
+    "explanation": "The current in the rod, in the magnetic field, causes a force that makes the rod roll along the rails. Reversing the current makes it roll the other way.",
+    "difficulty": "medium",
+    "type": "practical"
+  },
+  {
+    "id": "p-4.5.4-06",
+    "topic": "4.5.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "In Fleming's left-hand rule, what does the first finger represent?",
+    "options": [
+      "The current",
+      "The force (thrust)",
+      "The magnetic field",
+      "The speed of the wire"
+    ],
+    "optionFeedback": [
+      "That is the second finger.",
+      "That is the thumb.",
+      "Correct.",
+      "Speed is not part of the rule."
+    ],
+    "answer": 2,
+    "explanation": "Fleming's left-hand rule: thumb = thrust (force), first finger = field, second finger = current. All three are at right angles.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.4-07",
+    "topic": "4.5.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A wire carries current to the right in a magnetic field pointing into the page. Using Fleming's left-hand rule, which way is the force?",
+    "options": [
+      "To the left",
+      "Out of the page",
+      "Downwards (towards the bottom of the page)",
+      "Upwards (towards the top of the page)"
+    ],
+    "optionFeedback": [
+      "The force is at right angles to the current, not opposite to it.",
+      "The force is at right angles to the field too.",
+      "Point first finger into the page and second finger right: the thumb points up, not down.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "First finger into the page (field), second finger to the right (current): the thumb points up the page. The force is upwards.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.4-08",
+    "topic": "4.5.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "A beam of electrons passes through a magnetic field at right angles to it. What happens to the beam?",
+    "options": [
+      "It is deflected (bent) by a force at right angles to its motion.",
+      "It goes straight through.",
+      "It speeds up along the field.",
+      "It stops."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "A moving charge in a field feels a force.",
+      "The force is at right angles, not along the field.",
+      "It is deflected, not stopped."
+    ],
+    "answer": 0,
+    "explanation": "A beam of charged particles is a current, so it feels a force in a magnetic field. The force is at right angles to the motion, so the beam curves.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.4-09",
+    "topic": "4.5.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "When using Fleming's left-hand rule for a beam of electrons, what must you remember?",
+    "options": [
+      "Electrons are not affected by magnetic fields.",
+      "The electron flow is opposite to the conventional current, so the second finger points against the electrons' motion.",
+      "The thumb points along the field.",
+      "Electrons feel a force along the field lines."
+    ],
+    "optionFeedback": [
+      "They are affected.",
+      "Correct.",
+      "The thumb is the force.",
+      "The force is at right angles to the field."
+    ],
+    "answer": 1,
+    "explanation": "The rule uses conventional current. Electrons are negative, so the conventional current is opposite to the direction the electrons move.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.4-10",
+    "topic": "4.5.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "Two long parallel wires carry currents in the same direction. What happens?",
+    "options": [
+      "They repel.",
+      "There is no force.",
+      "They twist round each other.",
+      "They attract."
+    ],
+    "optionFeedback": [
+      "Currents in opposite directions repel.",
+      "Each wire is in the other's magnetic field.",
+      "They are pulled together.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Parallel wires with currents in the same direction attract. With currents in opposite directions they repel.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.5-01",
+    "topic": "4.5.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A coil carrying a current is placed in a magnetic field. What may it feel?",
+    "options": [
+      "A force pulling it into the magnet",
+      "Only an increase in temperature",
+      "No effect at all",
+      "A turning effect"
+    ],
+    "optionFeedback": [
+      "The forces make it turn.",
+      "It feels a turning effect.",
+      "There are forces on the sides of the coil.",
+      "Correct. This is how a motor works."
+    ],
+    "answer": 3,
+    "explanation": "The two sides of the coil carry current in opposite directions, so the forces on them act in opposite directions, giving a turning effect.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.5-02",
+    "topic": "4.5.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which change increases the turning effect on a coil in a motor?",
+    "options": [
+      "Fewer turns on the coil",
+      "A smaller current",
+      "More turns on the coil",
+      "A weaker magnet"
+    ],
+    "optionFeedback": [
+      "Fewer turns reduces it.",
+      "A smaller current reduces it.",
+      "Correct.",
+      "A weaker magnet reduces it."
+    ],
+    "answer": 2,
+    "explanation": "The turning effect increases with more turns on the coil, a bigger current and a stronger magnetic field.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.5-03",
+    "topic": "4.5.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which list gives three ways to make an electric motor turn faster?",
+    "options": [
+      "Smaller current, weaker magnet, fewer turns",
+      "Bigger current, stronger magnet, more turns on the coil",
+      "Reverse the current, reverse the magnet, fewer turns",
+      "Thinner wire, plastic core, a.c. supply"
+    ],
+    "optionFeedback": [
+      "These all make it slower.",
+      "Correct.",
+      "Reversing both changes nothing; fewer turns is slower.",
+      "These do not make a simple d.c. motor faster."
+    ],
+    "answer": 1,
+    "explanation": "A bigger current, a stronger magnetic field and more turns all increase the turning effect, making the motor turn faster.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.5-04",
+    "topic": "4.5.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "The current through a simple motor is reversed. What happens?",
+    "options": [
+      "The motor stops for good.",
+      "The motor turns faster.",
+      "Nothing changes.",
+      "The motor turns the other way."
+    ],
+    "optionFeedback": [
+      "It keeps turning.",
+      "Speed depends on the size of the current.",
+      "The direction changes.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Reversing the current reverses the forces on the coil, so the motor turns in the opposite direction.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.5-05",
+    "topic": "4.5.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why do the forces on the two sides of a coil make it turn?",
+    "options": [
+      "They act in opposite directions on opposite sides of the coil.",
+      "They act in the same direction.",
+      "They are different sizes.",
+      "The coil is heavier on one side."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Then the coil would move, not turn.",
+      "They are equal in size.",
+      "Weight is not the reason."
+    ],
+    "answer": 0,
+    "explanation": "The current flows in opposite directions along the two sides of the coil, so the forces on them are opposite. Together they produce a turning effect (a moment).",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.5-06",
+    "topic": "4.5.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which device uses the turning effect on a current-carrying coil?",
+    "options": [
+      "A transformer",
+      "An electric motor",
+      "A fuse",
+      "A thermistor"
+    ],
+    "optionFeedback": [
+      "A transformer uses induction, not turning.",
+      "Correct.",
+      "A fuse melts when the current is too big.",
+      "A thermistor senses temperature."
+    ],
+    "answer": 1,
+    "explanation": "An electric motor uses the turning effect on a current-carrying coil in a magnetic field.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.5-07",
+    "topic": "4.5.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "In a d.c. motor, what is the job of the split-ring commutator?",
+    "options": [
+      "To reverse the current in the coil every half turn so it keeps turning the same way",
+      "To connect the coil to an a.c. supply",
+      "To increase the magnetic field",
+      "To stop the coil turning"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "A d.c. motor uses a d.c. supply.",
+      "It does not change the field.",
+      "It keeps it turning."
+    ],
+    "answer": 0,
+    "explanation": "Every half turn, the commutator reverses the current in the coil. This keeps the forces turning the coil in the same direction.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.5-08",
+    "topic": "4.5.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What are the brushes in a d.c. motor for?",
+    "options": [
+      "To clean the coil",
+      "To press against the commutator and carry current into and out of the turning coil",
+      "To slow the motor down",
+      "To make the magnetic field"
+    ],
+    "optionFeedback": [
+      "They are electrical contacts.",
+      "Correct.",
+      "They are not brakes.",
+      "The magnets make the field."
+    ],
+    "answer": 1,
+    "explanation": "The brushes (often carbon) press on the commutator, making a sliding electrical contact so current can reach the rotating coil.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.5-09",
+    "topic": "4.5.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Without a commutator, what would a coil in a d.c. supply do?",
+    "options": [
+      "Turn continuously in one direction faster",
+      "Spin and then reverse every quarter turn",
+      "Turn to the vertical position and then rock back and forth to a stop",
+      "Not move at all"
+    ],
+    "optionFeedback": [
+      "The forces would reverse its turning after half a turn.",
+      "That is not what happens.",
+      "Correct.",
+      "It would turn until it is vertical."
+    ],
+    "answer": 2,
+    "explanation": "Without a commutator the current in each side would not reverse. After half a turn the forces would turn the coil back, so it would settle in the vertical position.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.5-10",
+    "topic": "4.5.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "When the plane of a motor coil is vertical (at right angles to the field), why does it keep turning?",
+    "options": [
+      "Its momentum carries it past this position, and the commutator then reverses the current.",
+      "The forces are biggest in this position.",
+      "The magnet pushes it round.",
+      "The brushes push it."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "The turning effect is zero here.",
+      "The magnet is fixed.",
+      "The brushes only make electrical contact."
+    ],
+    "answer": 0,
+    "explanation": "In the vertical position the forces give no turning effect. The coil's momentum carries it on, and the commutator reverses the current so the forces keep it turning.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.6-01",
+    "topic": "4.5.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is a transformer made of?",
+    "options": [
+      "Two coils wound on a soft iron core",
+      "One coil and a permanent magnet",
+      "A battery and a lamp",
+      "Two magnets and a wire"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "That is more like a generator.",
+      "That is a simple circuit.",
+      "That is not a transformer."
+    ],
+    "answer": 0,
+    "explanation": "A simple transformer has a primary coil and a secondary coil wound on the same soft iron core.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.6-02",
+    "topic": "4.5.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What does a step-up transformer do?",
+    "options": [
+      "It lowers the voltage.",
+      "It changes a.c. into d.c.",
+      "It increases the voltage.",
+      "It stores energy."
+    ],
+    "optionFeedback": [
+      "That is a step-down transformer.",
+      "Transformers do not do this.",
+      "Correct. The secondary has more turns.",
+      "It transfers energy, not stores it."
+    ],
+    "answer": 2,
+    "explanation": "A step-up transformer has more turns on the secondary than on the primary, so the output voltage is bigger than the input.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.6-03",
+    "topic": "4.5.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A transformer has 200 turns on its primary coil and 50 turns on its secondary. The input is 240 V. What is the output voltage?",
+    "options": [
+      "960 V",
+      "60 V",
+      "48 V",
+      "240 V"
+    ],
+    "optionFeedback": [
+      "This is step-up. It has fewer secondary turns, so it steps down.",
+      "Correct. Vs = 240 × 50 ÷ 200 = 60 V.",
+      "Check: 50 ÷ 200 = 1/4, and 240 ÷ 4 = 60.",
+      "The voltage changes with the turns ratio."
+    ],
+    "answer": 1,
+    "explanation": "Vp ÷ Vs = Np ÷ Ns, so Vs = Vp × Ns ÷ Np = 240 × 50 ÷ 200 = 60 V.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.5.6-04",
+    "topic": "4.5.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A transformer changes 12 V to 240 V. The primary coil has 100 turns. How many turns are on the secondary?",
+    "options": [
+      "5 turns",
+      "1200 turns",
+      "2000 turns",
+      "240 turns"
+    ],
+    "optionFeedback": [
+      "This divides the wrong way. It is a step-up, so the secondary has more turns.",
+      "This multiplies by 12 instead of by 20.",
+      "Correct. Ns = 100 × 240 ÷ 12 = 2000.",
+      "The turns do not equal the voltage."
+    ],
+    "answer": 2,
+    "explanation": "Ns ÷ Np = Vs ÷ Vp = 240 ÷ 12 = 20. So Ns = 20 × 100 = 2000 turns.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.5.6-05",
+    "topic": "4.5.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why is electricity sent across the country at very high voltages?",
+    "options": [
+      "High voltage is safer near homes.",
+      "High voltage travels faster.",
+      "High voltage makes the cables lighter.",
+      "For the same power, the current is smaller, so less energy is wasted heating the cables."
+    ],
+    "optionFeedback": [
+      "It is stepped down before reaching homes because it is dangerous.",
+      "Speed is not the reason.",
+      "The reason is energy loss.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Transmitting at high voltage means a small current for the same power. A small current wastes much less energy as heat in the cables, so thinner cables can be used too.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.6-06",
+    "topic": "4.5.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why will a transformer not work with a steady d.c. supply?",
+    "options": [
+      "D.c. is too weak.",
+      "A steady current gives a steady magnetic field, so no e.m.f. is induced in the secondary.",
+      "D.c. would melt the coils.",
+      "The iron core only conducts a.c."
+    ],
+    "optionFeedback": [
+      "Strength is not the reason.",
+      "Correct.",
+      "That is not the reason.",
+      "The core carries the magnetic field, not the current."
+    ],
+    "answer": 1,
+    "explanation": "A transformer needs a changing magnetic field to induce an e.m.f. in the secondary. An alternating current provides this; a steady d.c. does not.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.6-07",
+    "topic": "4.5.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "How does a transformer work?",
+    "options": [
+      "The a.c. in the primary makes a changing magnetic field in the core, which induces an alternating e.m.f. in the secondary.",
+      "Current flows from the primary to the secondary through the iron core.",
+      "The core stores charge and releases it into the secondary.",
+      "The secondary coil spins in a magnetic field."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "The coils are not connected by a current path.",
+      "The core carries a magnetic field.",
+      "Nothing moves in a transformer."
+    ],
+    "answer": 0,
+    "explanation": "The alternating current in the primary coil produces a changing magnetic field in the soft iron core. This changing field passes through the secondary coil and induces an alternating e.m.f. in it.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.6-08",
+    "topic": "4.5.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why is the core of a transformer made of soft iron?",
+    "options": [
+      "It is a good electrical conductor.",
+      "It is cheap and heavy.",
+      "It is easily magnetised and demagnetised, so it carries the changing field well.",
+      "It keeps its magnetism permanently."
+    ],
+    "optionFeedback": [
+      "The core is not meant to carry current.",
+      "The reason is magnetic.",
+      "Correct.",
+      "That would be steel; the field must keep changing."
+    ],
+    "answer": 2,
+    "explanation": "Soft iron is easily magnetised and demagnetised, so it follows the alternating field and links it strongly from the primary to the secondary coil.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.5.6-09",
+    "topic": "4.5.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "A 100% efficient transformer steps 230 V down to 11.5 V. The secondary current is 4.0 A. What is the primary current?",
+    "options": [
+      "80 A",
+      "0.20 A",
+      "4.0 A",
+      "2.0 A"
+    ],
+    "optionFeedback": [
+      "The primary current is smaller in a step-down transformer.",
+      "Correct. Ip = (11.5 × 4.0) ÷ 230 = 0.20 A.",
+      "The currents are not the same on both sides.",
+      "Check: 46 W ÷ 230 V = 0.20 A."
+    ],
+    "answer": 1,
+    "explanation": "For 100% efficiency, IpVp = IsVs. Ip × 230 = 4.0 × 11.5 = 46, so Ip = 46 ÷ 230 = 0.20 A.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.5.6-10",
+    "topic": "4.5.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "A current of 50 A flows through a cable of resistance 2.0 Ω. How much power is wasted as heat? (P = I²R)",
+    "options": [
+      "100 W",
+      "2500 W",
+      "5000 W",
+      "200 W"
+    ],
+    "optionFeedback": [
+      "This is I × R. Square the current.",
+      "This is I² without R.",
+      "Correct. P = 50² × 2.0 = 5000 W.",
+      "Check: 50² = 2500, and 2500 × 2.0 = 5000."
+    ],
+    "answer": 2,
+    "explanation": "P = I²R = 50 × 50 × 2.0 = 5000 W. Halving the current would cut this loss to a quarter, which is why high-voltage, low-current transmission is used.",
+    "difficulty": "hard",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.6-01",
+    "topic": "4.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "What does an oscilloscope display?",
+    "options": [
+      "How a p.d. changes with time",
+      "The resistance of a component",
+      "The temperature of a circuit",
+      "The mass of the electrons"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "An ohmmeter does that.",
+      "A thermometer does that.",
+      "It shows a waveform."
+    ],
+    "answer": 0,
+    "explanation": "An oscilloscope shows a graph of p.d. (up the screen) against time (across the screen).",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.6-02",
+    "topic": "4.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "What does the Y-gain control of an oscilloscope set?",
+    "options": [
+      "How many seconds each division across the screen stands for",
+      "How many volts each division up the screen stands for",
+      "The brightness of the trace",
+      "The frequency of the signal"
+    ],
+    "optionFeedback": [
+      "That is the timebase.",
+      "Correct.",
+      "That is a different control.",
+      "The signal sets its own frequency."
+    ],
+    "answer": 1,
+    "explanation": "The Y-gain (V/div) sets the vertical scale: how many volts one division up the screen represents.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.6-03",
+    "topic": "4.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "The peak of a wave is 3 divisions above the centre line. The Y-gain is 2 V/div. What is the peak p.d.?",
+    "options": [
+      "1.5 V",
+      "5 V",
+      "6 V",
+      "12 V"
+    ],
+    "optionFeedback": [
+      "This divides. p.d. = divisions × Y-gain.",
+      "Adding is not the rule.",
+      "Correct. 3 × 2 = 6 V.",
+      "This uses the whole height, peak to peak."
+    ],
+    "answer": 2,
+    "explanation": "Peak p.d. = number of divisions × Y-gain = 3 × 2 V/div = 6 V.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.6-04",
+    "topic": "4.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "One complete wave is 4 divisions wide. The timebase is 5 ms/div. What is the period?",
+    "options": [
+      "1.25 ms",
+      "9 ms",
+      "0.020 ms",
+      "20 ms"
+    ],
+    "optionFeedback": [
+      "This divides. Time = divisions × timebase.",
+      "Adding is not the rule.",
+      "The unit is ms: 20 ms.",
+      "Correct. 4 × 5 = 20 ms."
+    ],
+    "answer": 3,
+    "explanation": "Period = number of divisions × timebase = 4 × 5 ms/div = 20 ms.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.6-05",
+    "topic": "4.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "The period of a wave on an oscilloscope is 20 ms. What is its frequency?",
+    "options": [
+      "50 Hz",
+      "20 Hz",
+      "0.050 Hz",
+      "200 Hz"
+    ],
+    "optionFeedback": [
+      "Correct. f = 1 ÷ 0.020 = 50 Hz.",
+      "Frequency is 1 ÷ period.",
+      "Change 20 ms to 0.020 s first.",
+      "Check: 1 ÷ 0.020 = 50."
+    ],
+    "answer": 0,
+    "explanation": "Change the period to seconds: 20 ms = 0.020 s. f = 1 ÷ T = 1 ÷ 0.020 = 50 Hz.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.6-06",
+    "topic": "4.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "The timebase is switched off and a d.c. p.d. is connected. What is seen?",
+    "options": [
+      "A horizontal line",
+      "A dot moved up from the centre",
+      "A sine wave",
+      "Nothing at all"
+    ],
+    "optionFeedback": [
+      "With the timebase on, a steady p.d. gives a horizontal line.",
+      "Correct. The dot moves up but not across.",
+      "A steady d.c. does not vary.",
+      "A dot is still seen."
+    ],
+    "answer": 1,
+    "explanation": "With the timebase off, the spot does not sweep across. A steady d.c. p.d. moves the spot up (or down) to a fixed position.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.6-07",
+    "topic": "4.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "An a.c. signal shows only a tiny wave on the screen. What should be changed to make it taller?",
+    "options": [
+      "Turn the Y-gain to fewer volts per division.",
+      "Turn the Y-gain to more volts per division.",
+      "Change the timebase.",
+      "Switch off the timebase."
+    ],
+    "optionFeedback": [
+      "Correct. Each division then stands for fewer volts.",
+      "That makes the trace smaller.",
+      "That changes the width, not the height.",
+      "That would show a vertical line."
+    ],
+    "answer": 0,
+    "explanation": "Fewer volts per division means the same p.d. covers more divisions, so the trace is taller and easier to read.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.6-08",
+    "topic": "4.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "The waves on an oscilloscope screen are too close together to measure. What should be changed?",
+    "options": [
+      "The Y-gain",
+      "The brightness",
+      "The input signal",
+      "The timebase, to fewer ms per division"
+    ],
+    "optionFeedback": [
+      "That changes the height.",
+      "That does not change the spacing.",
+      "The signal is what you are measuring.",
+      "Correct. The waves spread out across the screen."
+    ],
+    "answer": 3,
+    "explanation": "Setting the timebase to fewer milliseconds per division spreads each wave over more divisions, so it is easier to measure.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-4.6-09",
+    "topic": "4.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "Three complete waves fill 12 divisions across the screen. The timebase is 2 ms/div. What is the frequency?",
+    "options": [
+      "125 Hz",
+      "42 Hz",
+      "8 Hz",
+      "250 Hz"
+    ],
+    "optionFeedback": [
+      "Correct. 12 × 2 = 24 ms for 3 waves; T = 8 ms; f = 1 ÷ 0.008 = 125 Hz.",
+      "This uses 24 ms as one period. Divide by 3 waves first.",
+      "8 ms is the period, not the frequency.",
+      "Check: T = 8 ms, and 1 ÷ 0.008 = 125."
+    ],
+    "answer": 0,
+    "explanation": "Time for 3 waves = 12 × 2 = 24 ms. Period T = 24 ÷ 3 = 8 ms = 0.008 s. f = 1 ÷ 0.008 = 125 Hz.",
+    "difficulty": "hard",
+    "type": "calculation"
+  },
+  {
+    "id": "p-4.6-10",
+    "topic": "4.6",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "Why is it more accurate to measure the time for several complete waves and divide?",
+    "options": [
+      "The waves get shorter after a while.",
+      "The screen is more accurate in the middle.",
+      "Reading errors are spread over a longer length, so the period is more accurate.",
+      "The Y-gain is more accurate."
+    ],
+    "optionFeedback": [
+      "The waves stay the same.",
+      "That is not the reason.",
+      "Correct.",
+      "The Y-gain is not involved in measuring time."
+    ],
+    "answer": 2,
+    "explanation": "Measuring several waves makes the reading error a smaller fraction of the length measured, so dividing gives a more accurate period.",
+    "difficulty": "medium",
+    "type": "practical"
   }
 ];
 
