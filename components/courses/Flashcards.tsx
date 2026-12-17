@@ -255,7 +255,7 @@ export default function Flashcards({
         </div>
       )}
       <p className="hidden sm:block text-[11px] text-efe-muted text-center">
-        Keyboard: Space to flip · ← → to move · 1 Again · 2 Got it
+        Keyboard: Space to flip · Left / Right arrows to move · 1 Again · 2 Got it
       </p>
     </div>
   );

@@ -61,7 +61,7 @@ export default function HowItWorks({
 
       <div className="mt-7 flex flex-wrap items-center gap-3">
         <Link href={startHref} className="efe-btn efe-btn-primary">
-          {startLabel} →
+          {startLabel}
         </Link>
         <span className="text-sm text-efe-muted">or pick any topic from the list below.</span>
       </div>

@@ -200,9 +200,9 @@ export default function AccountingHubClient({ sections }: AccountingHubClientPro
         {/* 7 Syllabus Sections */}
         <section aria-labelledby="syllabus-sections-heading" className="space-y-10">
           <SectionHeader
-            eyebrow="2027–2029 Syllabus"
+            eyebrow="2027 to 2029 Syllabus"
             title={<span id="syllabus-sections-heading" className="scroll-mt-24">Accounting Syllabus Topics</span>}
-            description="28 topics across 7 sections, with 336 original multiple-choice practice questions."
+            description={`${totalTopics} topics across ${sections.length} sections, with multiple-choice practice questions on every topic.`}
           />
 
           <div className="space-y-8">
@@ -308,12 +308,18 @@ function TopicRowCard({
           </h4>
         </div>
       </div>
-      <span
+      <svg
         aria-hidden="true"
-        className="text-efe-muted group-hover:text-efe-accent group-hover:translate-x-0.5 transition-all text-sm font-bold flex-shrink-0"
+        className="w-4 h-4 text-efe-muted group-hover:text-efe-accent group-hover:translate-x-0.5 transition-all flex-shrink-0"
+        viewBox="0 0 20 20"
+        fill="currentColor"
       >
-        →
-      </span>
+        <path
+          fillRule="evenodd"
+          d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z"
+          clipRule="evenodd"
+        />
+      </svg>
     </Link>
   );
 }

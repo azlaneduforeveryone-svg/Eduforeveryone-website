@@ -21,11 +21,11 @@ export const SEARCH_DATA: SearchItem[] = [
 
   // ── Notes ─────────────────────────────────────────────────────────────────
   { title:"Algebra Cheat Sheet",  description:"Quick reference for algebra formulas, rules and equations.",                   href:"/notes/algebra-cheatsheet",      category:"Notes",    emoji:"📝", tags:["math","algebra","formula","cheat sheet","reference"] },
-  { title:"Cell Biology Notes",   description:"Key concepts in cell biology — organelles, mitosis, photosynthesis.",          href:"/notes/cell-biology-notes",      category:"Notes",    emoji:"🔬", tags:["science","biology","cells","organelles","mitosis"] },
+  { title:"Cell Biology Notes",   description:"Key concepts in cell biology: organelles, mitosis, photosynthesis.",          href:"/notes/cell-biology-notes",      category:"Notes",    emoji:"🔬", tags:["science","biology","cells","organelles","mitosis"] },
   { title:"Essay Writing Guide",  description:"Step by step guide to writing perfect essays with examples.",                  href:"/notes/essay-writing-guide",     category:"Notes",    emoji:"📝", tags:["english","essay","writing","guide","grammar"] },
 
   // ── Quizzes ───────────────────────────────────────────────────────────────
-  { title:"Algebra Quiz",         description:"Test your algebra knowledge — variables, equations and functions.",            href:"/quiz/algebra-quiz",             category:"Quiz",     emoji:"🧠", tags:["math","algebra","quiz","test","equations"] },
+  { title:"Algebra Quiz",         description:"Test your algebra knowledge: variables, equations and functions.",            href:"/quiz/algebra-quiz",             category:"Quiz",     emoji:"🧠", tags:["math","algebra","quiz","test","equations"] },
   { title:"Cell Biology Quiz",    description:"Quiz on cell structure, organelles and biological processes.",                 href:"/quiz/cell-biology-quiz",        category:"Quiz",     emoji:"🔬", tags:["science","biology","quiz","cells","test"] },
   { title:"World War II Quiz",    description:"Test your knowledge of WWII causes, events and outcomes.",                    href:"/quiz/wwii-quiz",                category:"Quiz",     emoji:"🌍", tags:["history","ww2","world war","quiz","test"] },
   { title:"Islamic Quiz",         description:"Test Islamic knowledge in English, Urdu and Hindi. 7 categories.",            href:"/quiz/islamic-quiz",             category:"Quiz",     emoji:"☪️", tags:["islam","quran","hadith","seerah","pillars","fiqh","urdu","hindi"] },
@@ -36,7 +36,7 @@ export const SEARCH_DATA: SearchItem[] = [
   { title:"Quiz Battle",          description:"Answer 10 questions with 3 lives and powerups. All subjects.",               href:"/games/quiz-battle",             category:"Game",     emoji:"🧠", tags:["quiz","game","battle","trivia","all subjects","fun"] },
 
   // ── Tools ─────────────────────────────────────────────────────────────────
-  { title:"Simple Calculator",    description:"Basic arithmetic calculator — add, subtract, multiply, divide.",              href:"/tools/simple-calculator",       category:"Tool",     emoji:"🔢", tags:["calculator","math","arithmetic","basic","free"] },
+  { title:"Simple Calculator",    description:"Basic arithmetic calculator: add, subtract, multiply, divide.",              href:"/tools/simple-calculator",       category:"Tool",     emoji:"🔢", tags:["calculator","math","arithmetic","basic","free"] },
   { title:"Scientific Calculator",description:"Full scientific calculator with DEG/RAD, trigonometry, logarithms.",         href:"/tools/scientific-calculator",   category:"Tool",     emoji:"🔬", tags:["calculator","scientific","sin","cos","tan","log","math"] },
   { title:"Financial Calculator", description:"TVM, NPV, IRR and Bond Pricing calculator. Physical and form modes.",        href:"/tools/cfa-calculator",          category:"Tool",     emoji:"📊", tags:["calculator","finance","tvm","npv","irr","bond","investment"] },
   { title:"Number to Words",      description:"Convert numbers to words in 8 languages including Arabic and Urdu.",         href:"/tools/number-to-words",         category:"Tool",     emoji:"🔡", tags:["number","words","convert","arabic","urdu","english","tafqeet"] },
@@ -46,9 +46,9 @@ export const SEARCH_DATA: SearchItem[] = [
   { title:"Islamic Studies",      description:"Quran, Islamic Quiz and more Islamic educational resources.",               href:"/islamic-studies",               category:"Islamic",  emoji:"☪️", tags:["islamic","studies","quran","quiz","hadith","seerah"] },
 
   // ── Pages ─────────────────────────────────────────────────────────────────
-  { title:"All Courses",          description:"Browse all free courses — Math, Science, English and History.",             href:"/courses",                       category:"Page",     emoji:"📚", tags:["courses","learn","free","education"] },
-  { title:"All Games",            description:"Play free educational games — Math Puzzle, WordWise, Quiz Battle.",         href:"/games",                         category:"Page",     emoji:"🎮", tags:["games","fun","learn","free","educational"] },
+  { title:"All Courses",          description:"Browse all free courses: Math, Science, English and History.",             href:"/courses",                       category:"Page",     emoji:"📚", tags:["courses","learn","free","education"] },
+  { title:"All Games",            description:"Play free educational games: Math Puzzle, WordWise, Quiz Battle.",         href:"/games",                         category:"Page",     emoji:"🎮", tags:["games","fun","learn","free","educational"] },
   { title:"All Tools",            description:"Free calculators and educational tools for students and professionals.",    href:"/tools",                         category:"Page",     emoji:"🔧", tags:["tools","calculator","free","students"] },
   { title:"Study Notes",          description:"Free study notes and cheat sheets for all subjects.",                      href:"/notes",                         category:"Page",     emoji:"📝", tags:["notes","study","cheat sheet","free"] },
-  { title:"About EduForEveryone", description:"Our mission — free, high quality education for every student worldwide.",  href:"/about",                         category:"Page",     emoji:"👋", tags:["about","mission","free","education"] },
+  { title:"About EduForEveryone", description:"Our mission: free, high quality education for every student worldwide.",  href:"/about",                         category:"Page",     emoji:"👋", tags:["about","mission","free","education"] },
 ];

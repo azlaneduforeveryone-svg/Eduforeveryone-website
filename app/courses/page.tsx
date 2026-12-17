@@ -62,7 +62,7 @@ export default function CoursesPage() {
           </div>
           <div className="flex-shrink-0">
             <span className="efe-btn efe-btn-on-hero efe-btn-sm whitespace-nowrap">
-              Start Accounting →
+              Start Accounting
             </span>
           </div>
         </Link>
@@ -87,7 +87,7 @@ export default function CoursesPage() {
           </div>
           <div className="flex-shrink-0">
             <span className="efe-btn efe-btn-on-hero efe-btn-sm whitespace-nowrap">
-              Start Biology →
+              Start Biology
             </span>
           </div>
         </Link>
@@ -112,7 +112,7 @@ export default function CoursesPage() {
           </div>
           <div className="flex-shrink-0">
             <span className="efe-btn efe-btn-on-hero efe-btn-sm whitespace-nowrap">
-              Start Mathematics →
+              Start Mathematics
             </span>
           </div>
         </Link>
