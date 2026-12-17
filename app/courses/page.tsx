@@ -20,6 +20,14 @@ export const metadata: Metadata = {
   },
 };
 
+function tutorSummary(c: (typeof COURSE_STATS)[keyof typeof COURSE_STATS]) {
+  if (!c.hasAiTutor) return "";
+  if (c.hasNotes && c.hasFlashcards && c.hasMcqs) {
+    return " Notes, flashcards, MCQs and a free AI tutor on every topic.";
+  }
+  return " Notes, flashcards and a free AI tutor on every topic.";
+}
+
 export default function CoursesPage() {
   const courses = getAllCourses();
   const subjects = getAllSubjects();
@@ -49,7 +57,7 @@ export default function CoursesPage() {
             </div>
             <h2 className="text-xl font-bold text-white mb-1">Cambridge O Level and IGCSE Accounting</h2>
             <p className="text-white/85 text-sm leading-relaxed">
-              One course for O Level 7707 and IGCSE 0452 (same syllabus content, exams from 2027). {COURSE_STATS.accounting.topics} topics across all {COURSE_STATS.accounting.sections} sections, with notes, mind maps, flashcards and {COURSE_STATS.accounting.mcqs} practice multiple-choice questions with option-by-option feedback.
+              One course for O Level 7707 and IGCSE 0452 (same syllabus content, exams from 2027). {COURSE_STATS.accounting.topics} topics across all {COURSE_STATS.accounting.sections} sections, with notes, mind maps, flashcards and {COURSE_STATS.accounting.mcqs} practice multiple-choice questions with option-by-option feedback.{tutorSummary(COURSE_STATS.accounting)}
             </p>
           </div>
           <div className="flex-shrink-0">
@@ -74,7 +82,7 @@ export default function CoursesPage() {
             </div>
             <h2 className="text-xl font-bold text-white mb-1">Cambridge O Level and IGCSE Biology</h2>
             <p className="text-white/85 text-sm leading-relaxed">
-              One course for O Level 5090 and IGCSE 0610 (Core and Extended), exams 2026 to 2028. {COURSE_STATS.biology.topics} topics with notes, labelled diagrams, mind maps, flashcards and {COURSE_STATS.biology.mcqs} exam-style practice questions, each tagged to your syllabus.
+              One course for O Level 5090 and IGCSE 0610 (Core and Extended), exams 2026 to 2028. {COURSE_STATS.biology.topics} topics with notes, labelled diagrams, mind maps, flashcards and {COURSE_STATS.biology.mcqs} exam-style practice questions, each tagged to your syllabus.{tutorSummary(COURSE_STATS.biology)}
             </p>
           </div>
           <div className="flex-shrink-0">
@@ -99,7 +107,7 @@ export default function CoursesPage() {
             </div>
             <h2 className="text-xl font-bold text-white mb-1">Cambridge O Level and IGCSE Mathematics</h2>
             <p className="text-white/85 text-sm leading-relaxed">
-              One course for O Level 4024 ({COURSE_STATS.mathematics.oLevelTopics} topics) and IGCSE 0580 ({COURSE_STATS.mathematics.coreTopics} Core, {COURSE_STATS.mathematics.extendedTopics} Extended topics). Plain English notes, real-life examples solved step by step, diagrams, mind maps, flashcards and {COURSE_STATS.mathematics.mcqs} exam-style practice questions, each tagged to your syllabus.
+              One course for O Level 4024 ({COURSE_STATS.mathematics.oLevelTopics} topics) and IGCSE 0580 ({COURSE_STATS.mathematics.coreTopics} Core, {COURSE_STATS.mathematics.extendedTopics} Extended topics). Plain English notes, real-life examples solved step by step, diagrams, mind maps, flashcards and {COURSE_STATS.mathematics.mcqs} exam-style practice questions, each tagged to your syllabus.{tutorSummary(COURSE_STATS.mathematics)}
             </p>
           </div>
           <div className="flex-shrink-0">
@@ -124,7 +132,7 @@ export default function CoursesPage() {
             </div>
             <h2 className="text-xl font-bold text-white mb-1">Cambridge O Level and IGCSE Physics</h2>
             <p className="text-white/85 text-sm leading-relaxed">
-              One course for O Level 5054 ({COURSE_STATS.physics.oLevelTopics} topics) and IGCSE 0625 ({COURSE_STATS.physics.coreTopics} Core, {COURSE_STATS.physics.extendedTopics} Extended topics). Plain English notes with labelled diagrams and real-life examples solved step by step. Sections 1 to 3 (motion, forces and energy, thermal physics, and waves) are ready. The other sections are being added.
+              One course for O Level 5054 ({COURSE_STATS.physics.oLevelTopics} topics) and IGCSE 0625 ({COURSE_STATS.physics.coreTopics} Core, {COURSE_STATS.physics.extendedTopics} Extended topics). Plain English notes with labelled diagrams and real-life examples solved step by step. Sections 1 to 3 (motion, forces and energy, thermal physics, and waves) are ready. The other sections are being added.{tutorSummary(COURSE_STATS.physics)}
             </p>
           </div>
           <div className="flex-shrink-0">

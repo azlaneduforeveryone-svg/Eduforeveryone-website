@@ -48,7 +48,7 @@ const SECTIONS: HomeSectionInput[] = [
     id: "courses",
     title: "Courses",
     chipIcon: "graduation-cap",
-    description: "Cambridge O Level courses with notes, mind maps, flashcards and exam-style practice questions.",
+    description: "Cambridge O Level and IGCSE courses with notes, mind maps, flashcards, exam-style practice questions and a free AI tutor.",
     countLabel: "courses",
     tiles: [
       { name: "O Level and IGCSE Accounting", href: "/courses/accounting", icon: "calculator", isNew: true },

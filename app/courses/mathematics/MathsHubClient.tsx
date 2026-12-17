@@ -108,7 +108,7 @@ export default function MathsHubClient({ sections }: MathsHubClientProps) {
       <PageHeader
         eyebrow="Cambridge O Level 4024 · IGCSE 0580"
         title="Mathematics"
-        description="One free course for Cambridge O Level Mathematics (4024) and IGCSE Mathematics (0580), Core and Extended. Plain English notes with real-life examples, solved step by step."
+        description="One free course for Cambridge O Level Mathematics (4024) and IGCSE Mathematics (0580), Core and Extended. Plain English notes with real-life examples, solved step by step. Notes, flashcards, MCQs and a free AI tutor on every topic."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Courses", href: "/courses" },

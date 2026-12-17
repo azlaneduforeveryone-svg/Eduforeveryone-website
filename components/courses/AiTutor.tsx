@@ -19,16 +19,27 @@ const STARTERS = [
   "What mistakes do students make here?",
 ];
 
+const PLACEHOLDERS: Record<"accounting" | "biology" | "maths" | "physics", string> = {
+  accounting: "Why is drawings not an expense?",
+  biology: "Why is the left ventricle wall thicker?",
+  maths: "When do I use sine instead of cosine?",
+  physics: "Why does a heavier object not fall faster?",
+};
+
 export default function AiTutor({
   course = "accounting",
   topic,
   topicTitle,
   onNeedSignIn,
+  prefill,
+  prefillNonce,
 }: {
   course?: "accounting" | "biology" | "maths" | "physics";
   topic: string;
   topicTitle: string;
   onNeedSignIn: () => void;
+  prefill?: string;
+  prefillNonce?: number;
 }) {
   const { user, loading } = useAuth();
   const [turns, setTurns] = useState<Turn[]>([]);
@@ -37,12 +48,20 @@ export default function AiTutor({
   const [error, setError] = useState<string | null>(null);
   const [remaining, setRemaining] = useState<number | null>(null);
   const endRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLTextAreaElement>(null);
 
   // New topic, new conversation
   useEffect(() => {
     setTurns([]);
     setError(null);
   }, [topic]);
+
+  useEffect(() => {
+    if (prefill) {
+      setQuestion(prefill.slice(0, MAX_LEN));
+      inputRef.current?.focus();
+    }
+  }, [prefill, prefillNonce]);
 
   useEffect(() => {
     if (turns.length) endRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -175,6 +194,7 @@ export default function AiTutor({
           Your question
         </label>
         <textarea
+          ref={inputRef}
           id={`tutor-q-${topic}`}
           value={question}
           onChange={(e) => setQuestion(e.target.value.slice(0, MAX_LEN))}
@@ -189,14 +209,14 @@ export default function AiTutor({
           placeholder={
             limitReached
               ? "You have used today's questions. Come back tomorrow."
-              : "Type your question, for example: Why is drawings not an expense?"
+              : `Type your question, for example: ${PLACEHOLDERS[course]}`
           }
           className="w-full rounded-xl border border-efe-line bg-efe-bg px-4 py-3 text-sm text-efe-fg placeholder:text-efe-muted focus:outline-none focus:ring-2 focus:ring-efe-accent disabled:opacity-60"
         />
         <div className="flex flex-wrap items-center justify-between gap-2">
           <span className="text-xs text-efe-muted">
             {question.length}/{MAX_LEN}
-            {remaining !== null && <> · {remaining} question{remaining === 1 ? "" : "s"} left today</>}
+            {remaining !== null && <> · {remaining} of 10 left today across all subjects</>}
           </span>
           <div className="flex gap-2">
             {turns.length > 0 && (
@@ -224,7 +244,7 @@ export default function AiTutor({
       </form>
 
       <p className="text-[11px] text-efe-muted">
-        AI answers can be wrong. Always check against the notes above. Up to 10 questions a day. Do not share personal
+        AI answers can be wrong. Always check against the notes above. Up to 10 questions a day across all subjects. Do not share personal
         information.
       </p>
     </div>

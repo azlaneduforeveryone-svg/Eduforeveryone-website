@@ -103,7 +103,7 @@ export default function BiologyHubClient({ sections }: BiologyHubClientProps) {
       <PageHeader
         eyebrow="Cambridge O Level 5090 and IGCSE 0610"
         title="Biology"
-        description="One course for O Level Biology 5090 and IGCSE Biology 0610 (Core and Extended), for exams in 2026, 2027 and 2028. Learn topic by topic, from cells and enzymes to genetics, ecology and biotechnology."
+        description="One course for O Level Biology 5090 and IGCSE Biology 0610 (Core and Extended), for exams in 2026, 2027 and 2028. Learn topic by topic, from cells and enzymes to genetics, ecology and biotechnology. Notes, flashcards, MCQs and a free AI tutor on every topic."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Courses", href: "/courses" },

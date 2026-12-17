@@ -74,6 +74,7 @@ export default function TopicPageClient({
   // Sign-up prompt state
   const [showAuthPrompt, setShowAuthPrompt] = useState(false);
   const [authFromTutor, setAuthFromTutor] = useState(false);
+  const [tutorPrefill, setTutorPrefill] = useState<{ text: string; nonce: number } | null>(null);
 
   const hasVideo = Boolean(topicMeta.videoId);
   const hasNotes = Boolean(topicMeta.notes);
@@ -767,6 +768,21 @@ export default function TopicPageClient({
                             {picked === q.answer ? "✓ Correct!" : "✗ Not quite:"}
                           </p>
                           <p>{q.optionFeedback[picked]}</p>
+                          {picked !== q.answer && user && score !== null && score < quizSet.length && (
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setTutorPrefill({
+                                  text: `I got this wrong: ${q.question}. Why is ${q.options[q.answer]} right?`,
+                                  nonce: Date.now(),
+                                });
+                                document.getElementById("ask-tutor")?.scrollIntoView({ behavior: "smooth" });
+                              }}
+                              className="mt-2.5 text-xs font-bold text-efe-accent-ink underline hover:no-underline"
+                            >
+                              Ask the AI tutor about this
+                            </button>
+                          )}
                         </div>
                       )}
                     </fieldset>
@@ -789,32 +805,48 @@ export default function TopicPageClient({
                       </button>
                     </>
                   ) : (
-                    <div className="w-full p-5 rounded-2xl border border-efe-line bg-efe-bg flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                      <div>
-                        <p className="text-lg font-bold font-display text-efe-fg">
-                          {score === quizSet.length
-                            ? `🎉 ${quizSet.length} out of ${quizSet.length} — Topic Quiz Passed!`
-                            : `You scored ${score} out of ${quizSet.length}`}
-                        </p>
-                        <p className="text-sm text-efe-muted mt-0.5">
-                          {score === quizSet.length
-                            ? "Great work! This topic is now marked as mastered."
-                            : `You need ${quizSet.length} out of ${quizSet.length} to master this topic. Review the feedback above and try a fresh set of questions.`}
-                        </p>
+                    <div className="w-full space-y-3">
+                      <div className="w-full p-5 rounded-2xl border border-efe-line bg-efe-bg flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div>
+                          <p className="text-lg font-bold font-display text-efe-fg">
+                            {score === quizSet.length
+                              ? `${quizSet.length} out of ${quizSet.length}: Topic Quiz Passed!`
+                              : `You scored ${score} out of ${quizSet.length}`}
+                          </p>
+                          <p className="text-sm text-efe-muted mt-0.5">
+                            {score === quizSet.length
+                              ? "Great work! This topic is now marked as mastered."
+                              : `You need ${quizSet.length} out of ${quizSet.length} to master this topic. Review the feedback above and try a fresh set of questions.`}
+                          </p>
+                        </div>
+                        <button
+                          type="button"
+                          onClick={handleTryNewSet}
+                          className={
+                            score !== quizSet.length
+                              ? "efe-btn efe-btn-primary whitespace-nowrap"
+                              : "efe-btn efe-btn-secondary efe-btn-sm whitespace-nowrap"
+                          }
+                        >
+                          {score !== quizSet.length
+                            ? `Try a new set of ${quizLength}`
+                            : `Practice another set of ${quizLength}`}
+                        </button>
                       </div>
-                      <button
-                        type="button"
-                        onClick={handleTryNewSet}
-                        className={
-                          score !== quizSet.length
-                            ? "efe-btn efe-btn-primary whitespace-nowrap"
-                            : "efe-btn efe-btn-secondary efe-btn-sm whitespace-nowrap"
-                        }
-                      >
-                        {score !== quizSet.length
-                          ? `Try a new set of ${quizLength}`
-                          : `Practice another set of ${quizLength}`}
-                      </button>
+                      {!user && (
+                        <div className="w-full p-4 rounded-xl border border-efe-line bg-efe-accent-soft flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                          <p className="text-sm text-efe-fg">
+                            Sign in to save your progress on every device and ask the AI tutor about the questions you missed
+                          </p>
+                          <button
+                            type="button"
+                            onClick={() => setShowAuthPrompt(true)}
+                            className="efe-btn efe-btn-primary efe-btn-sm whitespace-nowrap"
+                          >
+                            Sign in
+                          </button>
+                        </div>
+                      )}
                     </div>
                   )}
                 </div>
@@ -848,6 +880,8 @@ export default function TopicPageClient({
               course="biology"
               topic={topicMeta.topic}
               topicTitle={topicMeta.topicTitle}
+              prefill={tutorPrefill?.text}
+              prefillNonce={tutorPrefill?.nonce}
               onNeedSignIn={() => {
                 setAuthFromTutor(true);
                 setShowAuthPrompt(true);

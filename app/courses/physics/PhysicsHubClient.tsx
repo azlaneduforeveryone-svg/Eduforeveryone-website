@@ -108,7 +108,7 @@ export default function PhysicsHubClient({ sections }: PhysicsHubClientProps) {
       <PageHeader
         eyebrow="Cambridge O Level 5054 · IGCSE 0625"
         title="Physics"
-        description="One free course for Cambridge O Level Physics (5054) and IGCSE Physics (0625), Core and Extended. Plain English notes, labelled diagrams and real-life examples, solved step by step."
+        description={`One free course for Cambridge O Level Physics (5054) and IGCSE Physics (0625), Core and Extended. Plain English notes, labelled diagrams and real-life examples, solved step by step. ${allTopics.some((t) => t.hasQuiz) ? "Notes, flashcards, MCQs and a free AI tutor on every topic." : "Notes, flashcards and a free AI tutor on every topic."}`}
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Courses", href: "/courses" },

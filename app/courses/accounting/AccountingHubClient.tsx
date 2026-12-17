@@ -91,7 +91,7 @@ export default function AccountingHubClient({ sections }: AccountingHubClientPro
       <PageHeader
         eyebrow="Cambridge O Level 7707 and IGCSE 0452"
         title="Accounting"
-        description="One course for O Level Accounting 7707 and IGCSE Accounting 0452, which share the same syllabus content for exams from 2027. Learn topic by topic, from the accounting equation and double-entry book-keeping to financial statements and ratio analysis."
+        description="One course for O Level Accounting 7707 and IGCSE Accounting 0452, which share the same syllabus content for exams from 2027. Learn topic by topic, from the accounting equation and double-entry book-keeping to financial statements and ratio analysis. Notes, flashcards, MCQs and a free AI tutor on every topic."
         breadcrumbs={[
           { label: "Home", href: "/" },
           { label: "Courses", href: "/courses" },
