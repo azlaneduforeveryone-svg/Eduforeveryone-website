@@ -42,6 +42,23 @@ export type AnalyticsEventMap = {
   login: {
     method: 'google' | 'email';
   };
+  quiz_complete: {
+    subject: string;
+    topic: string;
+    score: number;
+  };
+  quiz_mastered: {
+    subject: string;
+    topic: string;
+  };
+  tutor_question: {
+    subject: string;
+    topic: string;
+  };
+  flashcards_started: {
+    subject: string;
+    topic: string;
+  };
 };
 
 export type AnalyticsEventName = keyof AnalyticsEventMap;

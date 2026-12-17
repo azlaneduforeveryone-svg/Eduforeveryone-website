@@ -23,6 +23,7 @@ import YouTubeWatchedPlayer from "@/components/courses/YouTubeWatchedPlayer";
 import SaveProgressPrompt from "@/components/courses/SaveProgressPrompt";
 import NotesContent from "@/components/courses/NotesContent";
 import Flashcards from "@/components/courses/Flashcards";
+import { track } from "@/lib/analytics";
 import MindMap from "@/components/courses/MindMap";
 import AiTutor from "@/components/courses/AiTutor";
 import TopicNav, { type TopicNavLink } from "@/components/courses/TopicNav";
@@ -179,6 +180,10 @@ export default function TopicPageClient({
     setScore(correctCount);
 
     const passedNow = correctCount === 5;
+    track("quiz_complete", { subject: "accounting", topic: topicMeta.topic, score: correctCount });
+    if (passedNow) {
+      track("quiz_mastered", { subject: "accounting", topic: topicMeta.topic });
+    }
     const currentIds = quizSet.map((q) => q.id);
     const wasFirstQuizAttempt = progress.attempts === 0;
 
@@ -491,7 +496,12 @@ export default function TopicPageClient({
                 Say the answer in your head first, then flip. Mark the ones you missed and go through them again.
               </p>
             </div>
-            <Flashcards cards={revision.flashcards} />
+            <Flashcards
+              cards={revision.flashcards}
+              onFirstFlip={() =>
+                track("flashcards_started", { subject: "accounting", topic: topicMeta.topic })
+              }
+            />
           </section>
         )}
 

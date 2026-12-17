@@ -6,7 +6,7 @@
 //
 // Keyboard: Space or Enter flips, Left/Right arrows move, 1 = Again, 2 = Got it.
 
-import { useCallback, useEffect, useMemo, useState, type KeyboardEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent } from "react";
 
 export interface Flashcard {
   front: string;
@@ -23,13 +23,27 @@ function shuffled(n: number): number[] {
   return a;
 }
 
-export default function Flashcards({ cards }: { cards: Flashcard[] }) {
+export default function Flashcards({
+  cards,
+  onFirstFlip,
+}: {
+  cards: Flashcard[];
+  onFirstFlip?: () => void;
+}) {
   const [order, setOrder] = useState<number[]>(() => cards.map((_, i) => i));
   const [pos, setPos] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [known, setKnown] = useState<Set<number>>(new Set());
   const [again, setAgain] = useState<Set<number>>(new Set());
   const [finished, setFinished] = useState(false);
+  const firstFlippedRef = useRef(false);
+
+  const notifyFirstFlip = useCallback(() => {
+    if (!firstFlippedRef.current) {
+      firstFlippedRef.current = true;
+      onFirstFlip?.();
+    }
+  }, [onFirstFlip]);
 
   // Reset if the topic (and so the cards) changes
   useEffect(() => {
@@ -95,7 +109,10 @@ export default function Flashcards({ cards }: { cards: Flashcard[] }) {
     if (finished) return;
     if (e.key === " " || e.key === "Enter") {
       e.preventDefault();
-      setFlipped((f) => !f);
+      setFlipped((f) => {
+        if (!f) notifyFirstFlip();
+        return !f;
+      });
     } else if (e.key === "ArrowRight") {
       e.preventDefault();
       go(1);
@@ -167,7 +184,12 @@ export default function Flashcards({ cards }: { cards: Flashcard[] }) {
       {/* Card */}
       <button
         type="button"
-        onClick={() => setFlipped((f) => !f)}
+        onClick={() =>
+          setFlipped((f) => {
+            if (!f) notifyFirstFlip();
+            return !f;
+          })
+        }
         aria-label={flipped ? "Answer shown. Click to see the question." : "Question shown. Click to see the answer."}
         className={`w-full min-h-[220px] sm:min-h-[240px] rounded-2xl border-2 p-6 sm:p-8 text-left transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-efe-accent ${
           flipped ? "border-efe-gold bg-efe-gold-soft" : "border-efe-line bg-efe-bg hover:border-efe-accent"
@@ -217,7 +239,14 @@ export default function Flashcards({ cards }: { cards: Flashcard[] }) {
           >
             ‹ Previous
           </button>
-          <button type="button" className="efe-btn efe-btn-primary" onClick={() => setFlipped(true)}>
+          <button
+            type="button"
+            className="efe-btn efe-btn-primary"
+            onClick={() => {
+              notifyFirstFlip();
+              setFlipped(true);
+            }}
+          >
             Show answer
           </button>
           <button type="button" className="efe-btn efe-btn-secondary efe-btn-sm" onClick={() => go(1)}>

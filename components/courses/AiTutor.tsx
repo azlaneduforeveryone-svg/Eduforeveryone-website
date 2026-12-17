@@ -7,6 +7,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { useAuth } from "@/contexts/AuthContext";
 import { getAppCheckHeader } from "@/lib/appCheck";
+import { track } from "@/lib/analytics";
 import NotesContent from "@/components/courses/NotesContent";
 
 type Turn = { role: "user" | "assistant"; content: string };
@@ -76,6 +77,7 @@ export default function AiTutor({
     }
     setBusy(true);
     setError(null);
+    track("tutor_question", { subject: course, topic });
     const history = turns.slice(-8);
     setTurns((t) => [...t, { role: "user", content: q }]);
     setQuestion("");

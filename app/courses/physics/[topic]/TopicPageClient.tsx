@@ -33,6 +33,7 @@ import SaveProgressPrompt from "@/components/courses/SaveProgressPrompt";
 import NotesContent from "@/components/courses/NotesContent";
 import MindMap from "@/components/courses/MindMap";
 import Flashcards from "@/components/courses/Flashcards";
+import { track } from "@/lib/analytics";
 import AiTutor from "@/components/courses/AiTutor";
 import TopicNav, { type TopicNavLink } from "@/components/courses/TopicNav";
 import FloatingTopicActions from "@/components/courses/FloatingTopicActions";
@@ -235,6 +236,10 @@ export default function TopicPageClient({
     setScore(correctCount);
 
     const passedNow = correctCount === quizSet.length;
+    track("quiz_complete", { subject: "physics", topic: topicMeta.topic, score: correctCount });
+    if (passedNow) {
+      track("quiz_mastered", { subject: "physics", topic: topicMeta.topic });
+    }
     const currentIds = quizSet.map((q) => q.id);
     const wasFirstQuizAttempt = progress.attempts === 0;
 
@@ -576,7 +581,12 @@ export default function TopicPageClient({
                 Say the answer in your head first, then flip. Mark the ones you missed and go through them again.
               </p>
             </div>
-            <Flashcards cards={revision.flashcards} />
+            <Flashcards
+              cards={revision.flashcards}
+              onFirstFlip={() =>
+                track("flashcards_started", { subject: "physics", topic: topicMeta.topic })
+              }
+            />
           </section>
         )}
 
