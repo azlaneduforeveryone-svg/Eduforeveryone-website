@@ -118,6 +118,14 @@ export default function AccountingHubClient({ sections }: AccountingHubClientPro
       />
 
       <main className="max-w-6xl mx-auto px-4 sm:px-6 py-12 flex-1 w-full space-y-14">
+        <p className="text-sm text-efe-muted -mt-6">
+          Written by{" "}
+          <Link href="/about" className="font-semibold text-efe-accent-ink underline hover:no-underline">
+            Azlan Mahmood, ACCA member
+          </Link>
+          .
+        </p>
+
         {/* How it works (not clickable on purpose; one real start link) */}
         <HowItWorks
           id="how-it-works-heading"
