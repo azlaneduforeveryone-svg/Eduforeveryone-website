@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
-  { q: "Is EduForEveryone really free?", a: "Yes. There are no subscriptions, hidden fees or paywalls. Every course, practice test, quiz, calculator and game is free to use. The site is supported by non-intrusive ads, and the Quran and Islamic Studies pages have no ads." },
+  { q: "Is EduForEveryone really free?", a: "Yes. There are no subscriptions, hidden fees or paywalls. Every course, practice test, quiz, calculator and game is free to use." },
   { q: "Do I need to create an account?", a: "No. You can use everything without an account. Without one, your progress is saved on your own device. If you sign in, your course progress is saved to your account so you can carry on from another phone or computer." },
   { q: "Are the Cambridge O Level and IGCSE courses free?", a: `Yes. All ${CAMBRIDGE_COURSES.length} Cambridge courses (${CAMBRIDGE_COURSES.map((c) => c.name).join(", ")}) are free, with plain-English notes, diagrams, mind maps and flashcards${CAMBRIDGE_COURSES.some((c) => c.hasMcqs) ? ", plus practice questions where available" : ""}. EduForEveryone is not affiliated with Cambridge University Press & Assessment.` },
   { q: "What is the AI tutor?", a: "It answers questions about the topic you are on, using that topic's notes. It is free, but you need to sign in. There is a daily limit of 10 questions a day across all subjects, and its answers can be wrong, so always check them against the notes." },
@@ -54,10 +54,9 @@ export default function AboutPage() {
           </div>
           <p className="text-efe-muted text-base leading-relaxed">
             Everything on EduForEveryone is <strong>completely free</strong>, with no sign-up
-            required to practise. There are no subscriptions and no paywalls. The site is
-            supported by non-intrusive advertising so that students, especially those in
-            developing countries learning on a mobile phone, can access high-quality
-            learning without ever paying a fee.
+            required to practise. There are no subscriptions and no paywalls, so students,
+            especially those in developing countries learning on a mobile phone, can access
+            high-quality learning without ever paying a fee.
           </p>
         </div>
 
