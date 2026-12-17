@@ -15,22 +15,17 @@ export const PHYSICS_PAPERS: Record<PhysicsLevel, { paper: string; questions: nu
   extended: { paper: "IGCSE 0625 Paper 2 (Extended)", questions: 40, minutes: 45 },
 };
 
-export interface ExamOptions {
-  level: PhysicsLevel;
-  /** Number of questions in the paper. */
-  count: number;
-  /** Section numbers to include (1 to 6). Empty means all sections. */
-  sections: number[];
-  /** Random number source in [0, 1). Defaults to Math.random. */
-  random?: () => number;
-}
-
 export interface ExamQuestion {
+  /** The question as shown in this attempt: options may be in a new order, with `answer` updated to match. */
   q: PhysicsMcq;
+  /** The question as written in the bank. */
+  original: PhysicsMcq;
   topic: PhysicsTopicMeta;
 }
 
-function shuffle<T>(items: T[], random: () => number): T[] {
+type Random = () => number;
+
+function shuffle<T>(items: T[], random: Random): T[] {
   const a = items.slice();
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(random() * (i + 1));
@@ -39,44 +34,82 @@ function shuffle<T>(items: T[], random: () => number): T[] {
   return a;
 }
 
+/** Shuffle, trying a few times to get an order different from `avoid` (when one is given). */
+function shuffleAvoiding<T>(items: T[], random: Random, avoid?: T[]): T[] {
+  let a = shuffle(items, random);
+  for (let tries = 0; avoid && items.length > 1 && tries < 10; tries++) {
+    if (a.some((x, i) => x !== avoid[i])) break;
+    a = shuffle(items, random);
+  }
+  return a;
+}
+
+// Options that point at other options ("A and B", "none of the above") must keep their order.
+const REFERS_TO_OTHER_OPTIONS =
+  /\b(options? [A-D]|[A-D] and [A-D]|[A-D] or [A-D]|both [A-D]|all of the above|none of the above|all of these|none of these)\b/i;
+
+/** True when the options can be put in a new order without changing the meaning of the question. */
+export function canShuffleOptions(q: PhysicsMcq): boolean {
+  return !q.options.some((o) => REFERS_TO_OTHER_OPTIONS.test(o));
+}
+
+/** A copy of the question with its options (and their feedback) in a new order. */
+export function withShuffledOptions(q: PhysicsMcq, random: Random, avoid?: number[]): PhysicsMcq {
+  if (!canShuffleOptions(q)) return q;
+  const order = shuffleAvoiding(
+    q.options.map((_, i) => i),
+    random,
+    avoid
+  );
+  return {
+    ...q,
+    options: order.map((i) => q.options[i]) as PhysicsMcq["options"],
+    optionFeedback: order.map((i) => q.optionFeedback[i]) as PhysicsMcq["optionFeedback"],
+    answer: order.indexOf(q.answer) as PhysicsMcq["answer"],
+  };
+}
+
+/** The order of the original options as they appear in a shown question. */
+function optionOrder(shown: PhysicsMcq, original: PhysicsMcq): number[] {
+  return shown.options.map((o) => original.options.indexOf(o));
+}
+
 /**
- * Topics in the student's syllabus (and chosen sections) that have questions for their level,
- * with those questions.
+ * Topics in the student's syllabus that have questions for their level, with those questions.
  */
-export function examPool(pool: PhysicsMcq[], level: PhysicsLevel, sections: number[]) {
-  return ALL_PHYSICS_TOPICS.filter(
-    (t) => inLevel(t, level) && (sections.length === 0 || sections.includes(t.section))
-  )
+export function examPool(pool: PhysicsMcq[], level: PhysicsLevel) {
+  return ALL_PHYSICS_TOPICS.filter((t) => inLevel(t, level))
     .map((topic) => ({ topic, questions: pool.filter((q) => q.topic === topic.topic && q.levels.includes(level)) }))
     .filter((x) => x.questions.length > 0);
 }
 
 /**
- * Picks questions spread across as many topics as possible: topics are taken in a random
- * order, one question each, and only when every topic has given one does a topic give a
- * second. No question repeats. The paper is then put in syllabus order, as in the real papers.
+ * A new paper with the same number of questions as the real one. Questions are spread across
+ * as many topics as possible: topics are taken in a random order, one question each, and only
+ * when every topic has given one does a topic give a second. No question repeats. The questions
+ * are then put in a random order, and each question's options are shuffled.
  */
-export function buildPhysicsExam(pool: PhysicsMcq[], opts: ExamOptions): ExamQuestion[] {
-  const random = opts.random ?? Math.random;
-  const topics = examPool(pool, opts.level, opts.sections).map((x) => ({
-    topic: x.topic,
-    left: shuffle(x.questions, random),
-  }));
-  const total = Math.min(opts.count, topics.reduce((n, x) => n + x.left.length, 0));
-  const picked: ExamQuestion[] = [];
+export function buildPhysicsExam(pool: PhysicsMcq[], level: PhysicsLevel, random: Random = Math.random): ExamQuestion[] {
+  const topics = examPool(pool, level).map((x) => ({ topic: x.topic, left: shuffle(x.questions, random) }));
+  const total = Math.min(PHYSICS_PAPERS[level].questions, topics.reduce((n, x) => n + x.left.length, 0));
+  const picked: { original: PhysicsMcq; topic: PhysicsTopicMeta }[] = [];
   while (picked.length < total) {
     for (const x of shuffle(topics, random)) {
       if (picked.length >= total) break;
       const q = x.left.pop();
-      if (q) picked.push({ q, topic: x.topic });
+      if (q) picked.push({ original: q, topic: x.topic });
     }
   }
-  const order = new Map(ALL_PHYSICS_TOPICS.map((t, i) => [t.topic, i]));
-  return picked.sort((a, b) => order.get(a.topic.topic)! - order.get(b.topic.topic)!);
+  return shuffle(picked, random).map((x) => ({ ...x, q: withShuffledOptions(x.original, random) }));
 }
 
-/** Time allowed, scaled from the real paper for shorter papers, rounded up to whole minutes. */
-export function examMinutes(level: PhysicsLevel, count: number): number {
-  const p = PHYSICS_PAPERS[level];
-  return Math.ceil((p.minutes * count) / p.questions);
+/**
+ * The same questions again for another attempt: a new question order and new option orders,
+ * each different from the previous attempt wherever possible.
+ */
+export function reshuffleExam(previous: ExamQuestion[], random: Random = Math.random): ExamQuestion[] {
+  return shuffleAvoiding(previous, random, previous).map((x) => ({
+    ...x,
+    q: withShuffledOptions(x.original, random, optionOrder(x.q, x.original)),
+  }));
 }

@@ -11,8 +11,8 @@ import type { PhysicsMcq } from "@/lib/courses/physicsMcqs";
 import {
   PHYSICS_PAPERS,
   buildPhysicsExam,
-  examMinutes,
   examPool,
+  reshuffleExam,
   type ExamQuestion,
 } from "@/lib/courses/physicsExam";
 
@@ -29,11 +29,6 @@ export default function PracticeExamClient() {
   const [level, setLevel] = usePhysicsLevel();
   const levelInfo = PHYSICS_LEVELS.find((l) => l.id === level)!;
   const paper = PHYSICS_PAPERS[level];
-
-  // Setup choices
-  const [count, setCount] = useState<number>(40);
-  const [sections, setSections] = useState<number[]>([]);
-  const [timed, setTimed] = useState(true);
 
   // The question bank is loaded only when needed, so this page stays small.
   const [pool, setPool] = useState<PhysicsMcq[] | null>(null);
@@ -57,32 +52,40 @@ export default function PracticeExamClient() {
   const [secondsLeft, setSecondsLeft] = useState(0);
   const [timeUp, setTimeUp] = useState(false);
   const [confirming, setConfirming] = useState(false);
+  const [attempt, setAttempt] = useState(1);
   const topRef = useRef<HTMLDivElement>(null);
 
   const available = useMemo(() => {
     if (!pool) return 0;
-    return examPool(pool, level, sections).reduce((n, x) => n + x.questions.length, 0);
-  }, [pool, level, sections]);
-  const realCount = Math.min(count, available);
-  const minutes = examMinutes(level, realCount);
-
-  const toggleSection = (n: number) =>
-    setSections((s) => (s.includes(n) ? s.filter((x) => x !== n) : [...s, n].sort()));
+    return examPool(pool, level).reduce((n, x) => n + x.questions.length, 0);
+  }, [pool, level]);
+  const realCount = Math.min(paper.questions, available);
 
   const scrollTop = () => topRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
 
-  const start = () => {
-    if (!pool) return;
-    const qs = buildPhysicsExam(pool, { level, count, sections });
+  const begin = (qs: ExamQuestion[]) => {
     setPaperQs(qs);
     setAnswers({});
     setFlags({});
     setCurrent(0);
     setTimeUp(false);
     setConfirming(false);
-    setSecondsLeft(examMinutes(level, qs.length) * 60);
+    setSecondsLeft(paper.minutes * 60);
     setStage("exam");
     scrollTop();
+  };
+
+  // A brand new paper: new questions, in a random order, with shuffled options.
+  const startNew = () => {
+    if (!pool) return;
+    setAttempt(1);
+    begin(buildPhysicsExam(pool, level));
+  };
+
+  // Try the same paper again: same questions, new question order and new option order.
+  const retry = () => {
+    setAttempt((a) => a + 1);
+    begin(reshuffleExam(paperQs));
   };
 
   const finish = useCallback(() => {
@@ -93,7 +96,7 @@ export default function PracticeExamClient() {
 
   // Countdown. When time runs out the paper is handed in, as in the real exam.
   useEffect(() => {
-    if (stage !== "exam" || !timed) return;
+    if (stage !== "exam") return;
     if (secondsLeft <= 0) {
       setTimeUp(true);
       finish();
@@ -101,7 +104,7 @@ export default function PracticeExamClient() {
     }
     const id = window.setTimeout(() => setSecondsLeft((s) => s - 1), 1000);
     return () => window.clearTimeout(id);
-  }, [stage, timed, secondsLeft, finish]);
+  }, [stage, secondsLeft, finish]);
 
   // Warn before leaving the page mid-paper.
   useEffect(() => {
@@ -156,76 +159,16 @@ export default function PracticeExamClient() {
 
             <LevelSwitch level={level} onChange={setLevel} />
 
-            <div>
-              <p className="text-xs font-bold uppercase tracking-wider text-efe-muted mb-2">Length</p>
-              <div className="flex flex-wrap gap-2">
-                {[
-                  { n: 40, label: `Full paper (40 questions)` },
-                  { n: 20, label: "Half paper (20 questions)" },
-                  { n: 10, label: "Quick check (10 questions)" },
-                ].map((o) => (
-                  <button
-                    key={o.n}
-                    type="button"
-                    aria-pressed={count === o.n}
-                    onClick={() => setCount(o.n)}
-                    className={`px-4 py-2 rounded-full text-sm font-semibold border transition-colors ${
-                      count === o.n
-                        ? "bg-efe-accent text-white border-efe-accent"
-                        : "bg-efe-surface text-efe-fg border-efe-line hover:border-efe-accent"
-                    }`}
-                  >
-                    {o.label}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <p className="text-xs font-bold uppercase tracking-wider text-efe-muted mb-2">
-                Sections (leave all unticked for the whole syllabus)
+            <div className="rounded-xl bg-efe-bg border border-efe-line p-4 text-sm text-efe-fg space-y-2">
+              <p className="font-semibold">
+                {paper.paper}: {paper.questions} questions in {paper.minutes} minutes
               </p>
-              <div className="grid sm:grid-cols-2 gap-2">
-                {PHYSICS_SECTIONS.map((s) => (
-                  <label
-                    key={s.number}
-                    className="flex items-center gap-3 px-3 py-2 rounded-xl border border-efe-line bg-efe-surface cursor-pointer hover:border-efe-accent"
-                  >
-                    <input
-                      type="checkbox"
-                      checked={sections.includes(s.number)}
-                      onChange={() => toggleSection(s.number)}
-                      className="h-4 w-4 accent-[var(--efe-accent)]"
-                    />
-                    <span className="text-sm text-efe-fg">
-                      {s.number}. {s.title}
-                    </span>
-                  </label>
-                ))}
-              </div>
-            </div>
-
-            <label className="flex items-center gap-3 cursor-pointer">
-              <input
-                type="checkbox"
-                checked={timed}
-                onChange={(e) => setTimed(e.target.checked)}
-                className="h-4 w-4 accent-[var(--efe-accent)]"
-              />
-              <span className="text-sm text-efe-fg">
-                Timed, like the real exam ({minutes} minutes for {realCount} questions)
-              </span>
-            </label>
-
-            <div className="rounded-xl bg-efe-bg border border-efe-line p-4 text-sm text-efe-muted space-y-1">
-              <p>
-                The real {paper.paper} has {paper.questions} questions in {paper.minutes} minutes. This practice paper
-                uses the same time per question.
-              </p>
-              <p>
-                Questions come from as many different topics as possible, then appear in syllabus order. Every paper is
-                different.
-              </p>
+              <ul className="list-disc pl-5 space-y-1 text-efe-muted">
+                <li>Same number of questions and same time as the real paper. The paper is handed in when the time runs out.</li>
+                <li>Questions come from as many different topics in your syllabus as possible.</li>
+                <li>Questions and answer options are shuffled. Every new paper has different questions.</li>
+                <li>Try the same paper again and the questions and options come in a new order.</li>
+              </ul>
             </div>
 
             {loadError ? (
@@ -233,11 +176,11 @@ export default function PracticeExamClient() {
             ) : (
               <button
                 type="button"
-                onClick={start}
+                onClick={startNew}
                 disabled={!pool || realCount === 0}
                 className="efe-btn efe-btn-primary efe-btn-lg disabled:opacity-50"
               >
-                {!pool ? "Loading questions…" : `Start the paper (${realCount} questions)`}
+                {!pool ? "Loading questions…" : `Start the paper (${realCount} questions, ${paper.minutes} minutes)`}
               </button>
             )}
           </section>
@@ -252,18 +195,17 @@ export default function PracticeExamClient() {
               {/* Status bar */}
               <div className="efe-card p-4 flex flex-wrap items-center justify-between gap-3 sticky top-16 z-10">
                 <span className="text-sm font-semibold text-efe-fg">
-                  {levelInfo.short} · {answeredCount} of {paperQs.length} answered
+                  {levelInfo.short}
+                  {attempt > 1 ? ` · Attempt ${attempt}` : ""} · {answeredCount} of {paperQs.length} answered
                 </span>
-                {timed && (
-                  <span
+                <span
                     className={`text-sm font-bold tabular-nums px-3 py-1 rounded-full ${
                       secondsLeft <= 300 ? "bg-red-50 text-red-700" : "bg-efe-bg text-efe-fg"
                     }`}
                     aria-live={secondsLeft <= 60 ? "polite" : "off"}
                   >
-                    Time left {clock(secondsLeft)}
-                  </span>
-                )}
+                  Time left {clock(secondsLeft)}
+                </span>
               </div>
 
               {/* Question */}
@@ -425,6 +367,7 @@ export default function PracticeExamClient() {
               )}
               <h2 id="score-heading" className="text-2xl font-bold font-display text-efe-fg">
                 You scored {score} out of {paperQs.length} ({Math.round((score / paperQs.length) * 100)}%)
+                {attempt > 1 ? ` on attempt ${attempt}` : ""}
               </h2>
               <p className="text-sm text-efe-muted mt-1">
                 {levelInfo.label}. Grade thresholds change every exam series, so use this score to find your weak topics
@@ -468,11 +411,14 @@ export default function PracticeExamClient() {
               )}
 
               <div className="mt-6 flex flex-wrap gap-3">
-                <button type="button" onClick={start} className="efe-btn efe-btn-primary">
-                  Try a new paper
+                <button type="button" onClick={retry} className="efe-btn efe-btn-primary">
+                  Try this paper again (shuffled)
+                </button>
+                <button type="button" onClick={startNew} className="efe-btn efe-btn-secondary">
+                  New paper
                 </button>
                 <button type="button" onClick={() => setStage("setup")} className="efe-btn efe-btn-secondary">
-                  Change settings
+                  Change level
                 </button>
               </div>
             </section>
