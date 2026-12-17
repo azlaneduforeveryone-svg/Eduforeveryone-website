@@ -3476,6 +3476,2684 @@ export const physicsMcqs: PhysicsMcq[] = [
     "explanation": "The atmosphere pushes on the mercury in the dish and holds up the column. The height of the column measures atmospheric pressure: lower pressure, shorter column.",
     "difficulty": "hard",
     "type": "concept"
+  },
+  {
+    "id": "p-2.1.1-01",
+    "topic": "2.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which state of matter has a fixed shape and a fixed volume?",
+    "options": [
+      "Solid",
+      "Liquid",
+      "Gas",
+      "Liquid and gas"
+    ],
+    "optionFeedback": [
+      "Correct. A solid keeps its shape and its volume.",
+      "A liquid has a fixed volume but takes the shape of its container.",
+      "A gas has no fixed shape and no fixed volume.",
+      "Neither has a fixed shape."
+    ],
+    "answer": 0,
+    "explanation": "Solids have a fixed shape and a fixed volume. Liquids have a fixed volume but flow to fill the bottom of a container. Gases fill the whole container.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.1-02",
+    "topic": "2.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which state of matter can be easily compressed (squashed into a smaller volume)?",
+    "options": [
+      "Solid",
+      "Liquid",
+      "Gas",
+      "All three equally"
+    ],
+    "optionFeedback": [
+      "Solids are very hard to compress.",
+      "Liquids are very hard to compress.",
+      "Correct. There is lots of space between gas particles.",
+      "Only gases compress easily."
+    ],
+    "answer": 2,
+    "explanation": "Gases can be compressed easily. Solids and liquids are almost impossible to compress.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.1-03",
+    "topic": "2.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is the change of state from gas to liquid called?",
+    "options": [
+      "Evaporation",
+      "Melting",
+      "Freezing",
+      "Condensation"
+    ],
+    "optionFeedback": [
+      "Evaporation is liquid to gas.",
+      "Melting is solid to liquid.",
+      "Freezing is liquid to solid.",
+      "Correct. Gas to liquid is condensation."
+    ],
+    "answer": 3,
+    "explanation": "Gas to liquid is condensation, for example steam forming droplets on a cold window.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.1-04",
+    "topic": "2.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Ice cream left in the sun turns into a liquid. What is this change called?",
+    "options": [
+      "Melting",
+      "Boiling",
+      "Condensation",
+      "Solidification"
+    ],
+    "optionFeedback": [
+      "Correct. Solid to liquid is melting.",
+      "Boiling is liquid to gas.",
+      "Condensation is gas to liquid.",
+      "Solidification is liquid to solid."
+    ],
+    "answer": 0,
+    "explanation": "A solid turning into a liquid is melting.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.1-05",
+    "topic": "2.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which state of matter has a fixed volume but no fixed shape?",
+    "options": [
+      "Solid",
+      "Liquid",
+      "Gas",
+      "None of the states"
+    ],
+    "optionFeedback": [
+      "A solid also has a fixed shape.",
+      "Correct. A liquid takes the shape of its container but keeps its volume.",
+      "A gas has no fixed volume.",
+      "Liquids fit this description."
+    ],
+    "answer": 1,
+    "explanation": "A liquid has a fixed volume, but it flows and takes the shape of the bottom of its container.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.1-06",
+    "topic": "2.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which two changes of state take a substance from liquid to gas?",
+    "options": [
+      "Melting and freezing",
+      "Condensation and melting",
+      "Boiling and evaporation",
+      "Freezing and condensation"
+    ],
+    "optionFeedback": [
+      "These are between solid and liquid.",
+      "Condensation is gas to liquid.",
+      "Correct. Both turn a liquid into a gas.",
+      "These go towards solid and liquid."
+    ],
+    "answer": 2,
+    "explanation": "Boiling and evaporation both change a liquid into a gas. Boiling happens throughout the liquid at the boiling point; evaporation happens only at the surface, at any temperature.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.1-07",
+    "topic": "2.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Another name for freezing is",
+    "options": [
+      "condensation",
+      "evaporation",
+      "sublimation",
+      "solidification"
+    ],
+    "optionFeedback": [
+      "Condensation is gas to liquid.",
+      "Evaporation is liquid to gas.",
+      "This term is not used for liquid to solid.",
+      "Correct. Freezing (liquid to solid) is also called solidification."
+    ],
+    "answer": 3,
+    "explanation": "Freezing is also called solidification: a liquid turning into a solid.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.1-08",
+    "topic": "2.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A gas is put into a closed jar. What happens to the gas?",
+    "options": [
+      "It spreads out to fill the whole jar.",
+      "It collects at the bottom of the jar.",
+      "It keeps its own shape in the middle of the jar.",
+      "It turns into a liquid."
+    ],
+    "optionFeedback": [
+      "Correct. A gas has no fixed volume.",
+      "That is what a liquid does.",
+      "That is what a solid does.",
+      "Being in a jar does not make it condense."
+    ],
+    "answer": 0,
+    "explanation": "A gas has no fixed shape or volume. It spreads out to fill any container it is in.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.1-09",
+    "topic": "2.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why can liquids be poured but solids cannot?",
+    "options": [
+      "Liquids are heavier.",
+      "Liquids flow because they have no fixed shape.",
+      "Liquids can be compressed.",
+      "Solids have no fixed volume."
+    ],
+    "optionFeedback": [
+      "Weight is not the reason.",
+      "Correct.",
+      "Liquids are hard to compress.",
+      "Solids do have a fixed volume."
+    ],
+    "answer": 1,
+    "explanation": "Liquids flow and take the shape of their container, so they can be poured. Solids keep a fixed shape.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.1-10",
+    "topic": "2.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Water vapour in the air touches a cold glass and forms drops of water. Which change of state is this?",
+    "options": [
+      "Evaporation",
+      "Freezing",
+      "Condensation",
+      "Boiling"
+    ],
+    "optionFeedback": [
+      "Evaporation is liquid to gas.",
+      "Freezing is liquid to solid.",
+      "Correct. Gas to liquid.",
+      "Boiling is liquid to gas."
+    ],
+    "answer": 2,
+    "explanation": "Water vapour (a gas) cools on the cold glass and turns into liquid water. This is condensation.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.2-01",
+    "topic": "2.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How are the particles arranged in a solid?",
+    "options": [
+      "Far apart and moving randomly",
+      "Close together in a regular pattern, vibrating about fixed positions",
+      "Close together, moving around each other",
+      "Far apart in a regular pattern"
+    ],
+    "optionFeedback": [
+      "That describes a gas.",
+      "Correct.",
+      "That describes a liquid.",
+      "Solid particles are close together."
+    ],
+    "answer": 1,
+    "explanation": "In a solid the particles are packed closely in a regular pattern (a lattice). They vibrate about fixed positions but do not move around.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.2-02",
+    "topic": "2.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How do the particles of a gas move?",
+    "options": [
+      "They vibrate about fixed positions.",
+      "They slide past each other while staying close.",
+      "They do not move at all.",
+      "They move quickly and randomly in all directions, far apart from each other."
+    ],
+    "optionFeedback": [
+      "That is a solid.",
+      "That is a liquid.",
+      "Gas particles move fast all the time.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Gas particles are far apart and move quickly and randomly, colliding with each other and the walls of the container.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.2-03",
+    "topic": "2.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What happens to the particles of a gas when its temperature rises?",
+    "options": [
+      "They move faster on average.",
+      "They get bigger.",
+      "They move more slowly.",
+      "They stop colliding."
+    ],
+    "optionFeedback": [
+      "Correct. Higher temperature means more kinetic energy.",
+      "The particles themselves do not change size.",
+      "They move faster, not slower.",
+      "They collide more often, not less."
+    ],
+    "answer": 0,
+    "explanation": "A higher temperature means the particles have a higher average kinetic energy, so they move faster.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.2-04",
+    "topic": "2.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is absolute zero?",
+    "options": [
+      "0 °C, where water freezes",
+      "−273 °C, the lowest possible temperature, where particles have the least kinetic energy",
+      "−100 °C",
+      "The temperature at which gases boil"
+    ],
+    "optionFeedback": [
+      "Water freezes at 0 °C, but particles still move there.",
+      "Correct.",
+      "The lowest possible temperature is −273 °C.",
+      "Absolute zero has nothing to do with boiling."
+    ],
+    "answer": 1,
+    "explanation": "Absolute zero is −273 °C (0 K). It is the lowest possible temperature, at which the particles have the least possible kinetic energy.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.2-05",
+    "topic": "2.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How does a gas exert pressure on the walls of its container?",
+    "options": [
+      "The particles stick to the walls.",
+      "The particles push each other towards the walls.",
+      "The particles collide with the walls and exert a force on them.",
+      "The gas is heavier than the walls."
+    ],
+    "optionFeedback": [
+      "The particles bounce off; they do not stick.",
+      "It is collisions with the walls that matter.",
+      "Correct.",
+      "Weight is not the cause of gas pressure."
+    ],
+    "answer": 2,
+    "explanation": "Gas particles move fast and hit the walls many times each second. Each collision exerts a small force; together these forces cause the pressure.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.2-06",
+    "topic": "2.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "core",
+      "extended"
+    ],
+    "question": "Smoke particles in air are seen under a microscope. They move in a jerky, random way. What causes this?",
+    "options": [
+      "The smoke particles are alive.",
+      "Light from the microscope pushes them.",
+      "Air currents carry them in straight lines.",
+      "Fast-moving air molecules, too small to see, hit them unevenly."
+    ],
+    "optionFeedback": [
+      "They are not alive.",
+      "The light is not the cause.",
+      "The motion is jerky and random, not in straight lines.",
+      "Correct. This is Brownian motion."
+    ],
+    "answer": 3,
+    "explanation": "This is Brownian motion. The tiny, fast air molecules bombard the much bigger smoke particles unevenly, making them move randomly. It is evidence that air particles are moving.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.2-07",
+    "topic": "2.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why are gases easy to compress but solids are not?",
+    "options": [
+      "Gas particles are smaller.",
+      "Gas particles are far apart with weak forces between them; solid particles are close together.",
+      "Solid particles move faster.",
+      "Gases have stronger forces between particles."
+    ],
+    "optionFeedback": [
+      "The particle size is not the reason.",
+      "Correct.",
+      "Solid particles only vibrate.",
+      "The forces in a gas are very weak."
+    ],
+    "answer": 1,
+    "explanation": "In a gas the particles are far apart and the forces between them are very weak, so they can be pushed closer. In a solid the particles are already touching, with strong forces holding them.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.2-08",
+    "topic": "2.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why does a solid keep its shape?",
+    "options": [
+      "Strong forces between particles hold them in fixed positions.",
+      "Its particles do not move at all.",
+      "Its particles are far apart.",
+      "It has no forces between its particles."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "They vibrate; the forces keep them in place.",
+      "They are close together.",
+      "The forces are strong."
+    ],
+    "answer": 0,
+    "explanation": "In a solid, strong forces of attraction hold the particles in fixed positions, so the solid has a fixed shape.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.2-09",
+    "topic": "2.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A gas exerts a force of 500 N on a wall of area 0.25 m². What is the pressure?",
+    "options": [
+      "125 Pa",
+      "0.0005 Pa",
+      "500 Pa",
+      "2000 Pa"
+    ],
+    "optionFeedback": [
+      "This multiplies instead of dividing.",
+      "This is area ÷ force.",
+      "The area must be used.",
+      "Correct. p = F ÷ A = 500 ÷ 0.25 = 2000 Pa."
+    ],
+    "answer": 3,
+    "explanation": "Pressure is force per unit area: p = F ÷ A = 500 ÷ 0.25 = 2000 Pa.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-2.1.2-10",
+    "topic": "2.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why does a liquid flow but keep a fixed volume?",
+    "options": [
+      "Its particles are close together with forces that hold them near each other, but not in fixed positions.",
+      "Its particles are far apart with no forces between them.",
+      "Its particles are fixed in a regular lattice.",
+      "Its particles do not move."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "That is closer to a gas, which has no fixed volume.",
+      "That is a solid, which does not flow.",
+      "Liquid particles move around each other."
+    ],
+    "answer": 0,
+    "explanation": "In a liquid the particles are close together and attract each other, so the volume is fixed. But they can move past each other, so the liquid flows.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.3-01",
+    "topic": "2.1.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A sealed can of gas is heated. Its volume stays the same. What happens to the pressure?",
+    "options": [
+      "It decreases.",
+      "It stays the same.",
+      "It drops to zero.",
+      "It increases."
+    ],
+    "optionFeedback": [
+      "Heating makes the particles hit the walls harder and more often.",
+      "The pressure rises when the temperature rises at constant volume.",
+      "The pressure increases.",
+      "Correct. The particles move faster and hit the walls harder and more often."
+    ],
+    "answer": 3,
+    "explanation": "At constant volume, a higher temperature means faster particles, which hit the walls harder and more often, so the pressure increases.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.3-02",
+    "topic": "2.1.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A gas is squashed into a smaller volume at constant temperature. Why does its pressure increase?",
+    "options": [
+      "The particles move faster.",
+      "The particles hit the walls more often.",
+      "The particles get bigger.",
+      "The particles hit the walls less often."
+    ],
+    "optionFeedback": [
+      "The temperature is constant, so the particles' speed is the same.",
+      "Correct. The same particles are in a smaller space.",
+      "Particles do not change size.",
+      "In a smaller space they hit the walls more often."
+    ],
+    "answer": 1,
+    "explanation": "With a smaller volume, the particles have less space, so they hit the walls more often. More collisions each second means a bigger pressure.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.3-03",
+    "topic": "2.1.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is 27 °C in kelvin?",
+    "options": [
+      "300 K",
+      "246 K",
+      "27 K",
+      "273 K"
+    ],
+    "optionFeedback": [
+      "Correct. 27 + 273 = 300 K.",
+      "This subtracts. Add 273 to change °C to K.",
+      "You must add 273.",
+      "This is 0 °C in kelvin."
+    ],
+    "answer": 0,
+    "explanation": "T (in K) = θ (in °C) + 273 = 27 + 273 = 300 K.",
+    "difficulty": "easy",
+    "type": "calculation"
+  },
+  {
+    "id": "p-2.1.3-04",
+    "topic": "2.1.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is 373 K in degrees Celsius?",
+    "options": [
+      "646 °C",
+      "273 °C",
+      "100 °C",
+      "−100 °C"
+    ],
+    "optionFeedback": [
+      "This adds 273. To change K to °C, subtract 273.",
+      "Subtract 273 from 373.",
+      "Correct. 373 − 273 = 100 °C.",
+      "373 K is above 273 K, so the answer is positive."
+    ],
+    "answer": 2,
+    "explanation": "θ (in °C) = T (in K) − 273 = 373 − 273 = 100 °C. This is the boiling point of water.",
+    "difficulty": "easy",
+    "type": "calculation"
+  },
+  {
+    "id": "p-2.1.3-05",
+    "topic": "2.1.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why should an aerosol can not be thrown into a fire?",
+    "options": [
+      "The gas inside would get colder and the can would collapse.",
+      "The gas would leak out slowly.",
+      "The can would get lighter.",
+      "The gas inside gets hotter, its pressure rises and the can may explode."
+    ],
+    "optionFeedback": [
+      "The gas gets hotter, not colder.",
+      "The danger is a sudden burst.",
+      "Mass is not the danger.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Heating gas in a sealed can (constant volume) raises its pressure. The pressure can become high enough to burst the can.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.3-06",
+    "topic": "2.1.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A gas has a volume of 2.0 m³ at a pressure of 100 kPa. At constant temperature it is compressed to 0.50 m³. What is the new pressure?",
+    "options": [
+      "25 kPa",
+      "400 kPa",
+      "200 kPa",
+      "100 kPa"
+    ],
+    "optionFeedback": [
+      "The pressure must rise when the volume falls.",
+      "Correct. p₂ = (100 × 2.0) ÷ 0.50 = 400 kPa.",
+      "Check: p₁V₁ = 200, and 200 ÷ 0.50 = 400.",
+      "The pressure changes when the volume changes."
+    ],
+    "answer": 1,
+    "explanation": "At constant temperature, p₁V₁ = p₂V₂. 100 × 2.0 = p₂ × 0.50, so p₂ = 200 ÷ 0.50 = 400 kPa.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-2.1.3-07",
+    "topic": "2.1.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A gas at 150 kPa has a volume of 40 cm³. At constant temperature, its volume increases to 60 cm³. What is the new pressure?",
+    "options": [
+      "100 kPa",
+      "225 kPa",
+      "90 kPa",
+      "150 kPa"
+    ],
+    "optionFeedback": [
+      "Correct. (150 × 40) ÷ 60 = 100 kPa.",
+      "The pressure must fall when the volume increases.",
+      "Check: 150 × 40 = 6000, and 6000 ÷ 60 = 100.",
+      "The pressure changes when the volume changes."
+    ],
+    "answer": 0,
+    "explanation": "p₁V₁ = p₂V₂: 150 × 40 = p₂ × 60, so p₂ = 6000 ÷ 60 = 100 kPa.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-2.1.3-08",
+    "topic": "2.1.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "For a fixed mass of gas at constant temperature, what does a graph of pressure p against volume V look like?",
+    "options": [
+      "A straight line through the origin",
+      "A horizontal line",
+      "A curve where p falls as V increases, with pV the same at every point",
+      "A straight line sloping upwards"
+    ],
+    "optionFeedback": [
+      "That would mean p increases with V.",
+      "That would mean p does not change with V.",
+      "Correct.",
+      "p falls as V increases."
+    ],
+    "answer": 2,
+    "explanation": "pV = constant, so as V doubles, p halves. The graph is a curve that falls steeply at first and then levels off.",
+    "difficulty": "medium",
+    "type": "diagram"
+  },
+  {
+    "id": "p-2.1.3-09",
+    "topic": "2.1.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "A balloon is taken from a cold room into warm sunshine. The pressure stays about the same. What happens?",
+    "options": [
+      "It gets bigger.",
+      "It gets smaller.",
+      "It stays the same size.",
+      "It bursts straight away."
+    ],
+    "optionFeedback": [
+      "Correct. At constant pressure, a gas expands when heated.",
+      "Heating makes the gas expand, not shrink.",
+      "The volume increases with temperature.",
+      "It expands; it bursts only if stretched too far."
+    ],
+    "answer": 0,
+    "explanation": "At constant pressure, heating a gas makes its particles move faster and push the walls out, so its volume increases.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.1.3-10",
+    "topic": "2.1.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "Why does a hot-air balloon rise?",
+    "options": [
+      "Hot air is heavier than cold air.",
+      "The burner pushes the balloon up.",
+      "Heating makes the air inside expand, so it becomes less dense than the cold air outside.",
+      "The air inside contracts when heated."
+    ],
+    "optionFeedback": [
+      "Hot air is less dense.",
+      "The burner heats the air; it does not push.",
+      "Correct.",
+      "Heated air expands."
+    ],
+    "answer": 2,
+    "explanation": "The burner heats the air in the balloon. The air expands at constant pressure, so its density falls. Air less dense than the surrounding air rises.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.1-01",
+    "topic": "2.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which state of matter expands the most when heated by the same amount?",
+    "options": [
+      "Solid",
+      "Gas",
+      "Liquid",
+      "They all expand by the same amount."
+    ],
+    "optionFeedback": [
+      "Solids expand the least.",
+      "Correct. Gases expand the most.",
+      "Liquids expand more than solids but less than gases.",
+      "Gases expand much more."
+    ],
+    "answer": 1,
+    "explanation": "For the same temperature rise, gases expand the most, liquids less, and solids the least.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.1-02",
+    "topic": "2.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why are small gaps left between sections of a railway track?",
+    "options": [
+      "To let rainwater drain away",
+      "To make the train quieter",
+      "To save metal",
+      "To leave room for the rails to expand in hot weather"
+    ],
+    "optionFeedback": [
+      "Drainage is not the reason.",
+      "The gaps make it noisier if anything.",
+      "The amount saved is tiny.",
+      "Correct. Otherwise they could buckle."
+    ],
+    "answer": 3,
+    "explanation": "Steel rails expand on hot days. Gaps (or special joints) give them room to expand without buckling.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.1-03",
+    "topic": "2.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How does a liquid-in-glass thermometer work?",
+    "options": [
+      "The liquid expands when heated and moves up the narrow tube.",
+      "The glass expands and pushes the liquid up.",
+      "The liquid evaporates and pushes up the tube.",
+      "The liquid gets heavier when heated."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "The liquid expands much more than the glass.",
+      "The liquid expands; it does not evaporate.",
+      "The mass does not change."
+    ],
+    "answer": 0,
+    "explanation": "The liquid (alcohol or mercury) expands as it warms and rises up the narrow tube. The higher it goes, the higher the temperature.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.1-04",
+    "topic": "2.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Overhead power cables are hung so they sag in summer. Why?",
+    "options": [
+      "To make them easier to repair",
+      "So that in winter, when they contract, they do not become too tight and snap",
+      "To make the electricity flow faster",
+      "To keep birds off"
+    ],
+    "optionFeedback": [
+      "The sag is about temperature.",
+      "Correct.",
+      "Sag does not affect this.",
+      "This is not the reason."
+    ],
+    "answer": 1,
+    "explanation": "Cables contract in cold weather. Leaving them slack in summer means they will not be pulled too tight and snap in winter.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.1-05",
+    "topic": "2.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A metal lid is stuck tight on a glass jar. Why does holding it under hot water help to open it?",
+    "options": [
+      "The hot water makes the glass expand more than the lid.",
+      "The hot water dissolves the glue.",
+      "The metal lid expands more than the glass, so it becomes looser.",
+      "The hot water makes the lid contract."
+    ],
+    "optionFeedback": [
+      "Metal expands more than glass.",
+      "There is no glue involved.",
+      "Correct.",
+      "Heating makes it expand."
+    ],
+    "answer": 2,
+    "explanation": "Metals expand more than glass when heated. The lid gets slightly bigger and loosens.",
+    "difficulty": "medium",
+    "type": "practical"
+  },
+  {
+    "id": "p-2.2.1-06",
+    "topic": "2.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What happens to a metal bar when it is heated?",
+    "options": [
+      "Its length increases.",
+      "Its length decreases.",
+      "Its mass increases.",
+      "Nothing changes."
+    ],
+    "optionFeedback": [
+      "Correct. Solids expand when heated.",
+      "Heating makes it expand, not shrink.",
+      "The mass stays the same.",
+      "It expands slightly."
+    ],
+    "answer": 0,
+    "explanation": "Solids expand when heated: a metal bar gets slightly longer, wider and taller. Its mass does not change.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.1-07",
+    "topic": "2.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why do bridges have expansion joints?",
+    "options": [
+      "To let the bridge move sideways in the wind",
+      "To let traffic drive more smoothly",
+      "To save materials",
+      "To allow the bridge to expand and contract with temperature without cracking"
+    ],
+    "optionFeedback": [
+      "Expansion joints are for temperature changes.",
+      "Smooth driving is not their purpose.",
+      "That is not the reason.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "A bridge gets longer on hot days and shorter on cold days. Expansion joints let it change length without damage.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.1-08",
+    "topic": "2.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Using the particle model, why does a solid expand when heated?",
+    "options": [
+      "The particles get bigger.",
+      "The particles vibrate more, so on average they take up more space.",
+      "New particles are made.",
+      "The forces between particles get stronger."
+    ],
+    "optionFeedback": [
+      "The particles stay the same size.",
+      "Correct.",
+      "No new particles are made.",
+      "The particles move further apart."
+    ],
+    "answer": 1,
+    "explanation": "Heating gives the particles more kinetic energy. They vibrate more and push each other slightly further apart, so the solid expands.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.1-09",
+    "topic": "2.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why do gases expand much more than solids for the same temperature rise?",
+    "options": [
+      "Gas particles are much bigger.",
+      "Gases are always hotter.",
+      "The forces between gas particles are very weak, so little holds them together.",
+      "Solid particles do not move."
+    ],
+    "optionFeedback": [
+      "Size of particles is not the reason.",
+      "Both get the same temperature rise.",
+      "Correct.",
+      "Solid particles vibrate."
+    ],
+    "answer": 2,
+    "explanation": "In a solid, strong forces hold the particles close, so they move apart only slightly. In a gas, the forces are very weak, so the particles spread out much more.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.1-10",
+    "topic": "2.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "When a liquid is heated, what happens to the particles?",
+    "options": [
+      "They move faster and spread slightly further apart.",
+      "They get bigger.",
+      "They move more slowly.",
+      "They lose mass."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Particles do not grow.",
+      "They move faster.",
+      "Mass does not change."
+    ],
+    "answer": 0,
+    "explanation": "Heating gives the particles more kinetic energy, so they move faster and push slightly further apart: the liquid expands.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.2-01",
+    "topic": "2.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A pan of water is heated and its temperature rises. What happens to its internal energy?",
+    "options": [
+      "It increases.",
+      "It decreases.",
+      "It stays the same.",
+      "It becomes zero."
+    ],
+    "optionFeedback": [
+      "Correct. A temperature rise means more internal energy.",
+      "Heating adds energy.",
+      "The temperature rise shows the internal energy has increased.",
+      "Internal energy is never removed by heating."
+    ],
+    "answer": 0,
+    "explanation": "When the temperature of an object rises, its internal energy increases.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.2-02",
+    "topic": "2.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A hot drink cools down on a table. What happens to its internal energy?",
+    "options": [
+      "It increases.",
+      "It decreases.",
+      "It stays the same.",
+      "It turns into mass."
+    ],
+    "optionFeedback": [
+      "Cooling means energy is leaving the drink.",
+      "Correct. Energy is transferred to the surroundings.",
+      "The temperature fall shows it has decreased.",
+      "Energy does not turn into mass here."
+    ],
+    "answer": 1,
+    "explanation": "As the drink cools, it transfers energy to the cooler surroundings, so its internal energy decreases.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.2-03",
+    "topic": "2.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Two identical cups hold the same mass of water, one at 20 °C and one at 70 °C. Which has more internal energy?",
+    "options": [
+      "The cup at 20 °C",
+      "They have the same.",
+      "The cup at 70 °C",
+      "It cannot be decided."
+    ],
+    "optionFeedback": [
+      "Lower temperature means less internal energy for the same mass.",
+      "The temperatures are different.",
+      "Correct. Same mass, higher temperature, more internal energy.",
+      "With the same mass of the same substance, the hotter one has more."
+    ],
+    "answer": 2,
+    "explanation": "For the same mass of the same substance, the one at higher temperature has more internal energy.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.2-04",
+    "topic": "2.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Where does the electrical energy supplied to a kettle mainly go?",
+    "options": [
+      "Into the internal (thermal) store of the water",
+      "Into the kinetic store of the kettle",
+      "Into the chemical store of the water",
+      "It is destroyed."
+    ],
+    "optionFeedback": [
+      "Correct. The water gets hotter.",
+      "The kettle does not move.",
+      "The water's chemicals are unchanged.",
+      "Energy cannot be destroyed."
+    ],
+    "answer": 0,
+    "explanation": "The electrical energy is transferred to the water, increasing its internal energy, so its temperature rises.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.2-05",
+    "topic": "2.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "The same amount of energy is given to 1 kg of water and to 2 kg of water. Which has the bigger temperature rise?",
+    "options": [
+      "The 2 kg of water",
+      "The 1 kg of water",
+      "Both rise by the same amount",
+      "Neither changes temperature"
+    ],
+    "optionFeedback": [
+      "The energy is shared among more water, so its rise is smaller.",
+      "Correct. The same energy goes into less water.",
+      "The masses are different.",
+      "Energy added raises the temperature."
+    ],
+    "answer": 1,
+    "explanation": "The same energy spread over a smaller mass gives a bigger temperature rise. Twice the mass needs twice the energy for the same rise.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.2-06",
+    "topic": "2.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What is specific heat capacity?",
+    "options": [
+      "The energy needed to melt 1 kg of a substance",
+      "The temperature at which a substance boils",
+      "The energy needed to raise the temperature of 1 kg of a substance by 1 °C",
+      "The total internal energy of an object"
+    ],
+    "optionFeedback": [
+      "That is latent heat.",
+      "That is the boiling point.",
+      "Correct.",
+      "That depends on the mass and temperature too."
+    ],
+    "answer": 2,
+    "explanation": "Specific heat capacity is the energy required per unit mass per unit temperature increase: the energy to raise 1 kg by 1 °C.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.2-07",
+    "topic": "2.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "How much energy is needed to heat 2.0 kg of water from 20 °C to 70 °C? (c of water = 4200 J/(kg °C))",
+    "options": [
+      "420 000 J",
+      "588 000 J",
+      "168 000 J",
+      "8400 J"
+    ],
+    "optionFeedback": [
+      "Correct. ΔE = mcΔθ = 2.0 × 4200 × 50 = 420 000 J.",
+      "This uses 70 °C instead of the change, 50 °C.",
+      "This uses 20 °C instead of the change, 50 °C.",
+      "This leaves out the temperature change."
+    ],
+    "answer": 0,
+    "explanation": "Δθ = 70 − 20 = 50 °C. ΔE = mcΔθ = 2.0 × 4200 × 50 = 420 000 J.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-2.2.2-08",
+    "topic": "2.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A 0.50 kg block of metal gains 9000 J and its temperature rises by 20 °C. What is its specific heat capacity?",
+    "options": [
+      "180 000 J/(kg °C)",
+      "450 J/(kg °C)",
+      "225 J/(kg °C)",
+      "900 J/(kg °C)"
+    ],
+    "optionFeedback": [
+      "This multiplies instead of dividing.",
+      "Check: m × Δθ = 10, and 9000 ÷ 10 = 900.",
+      "This uses mass × 40. Use m × Δθ = 0.50 × 20.",
+      "Correct. c = 9000 ÷ (0.50 × 20) = 900 J/(kg °C)."
+    ],
+    "answer": 3,
+    "explanation": "c = ΔE ÷ (mΔθ) = 9000 ÷ (0.50 × 20) = 9000 ÷ 10 = 900 J/(kg °C). This is about right for aluminium.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-2.2.2-09",
+    "topic": "2.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What does a rise in temperature tell you about the particles of an object?",
+    "options": [
+      "Their average kinetic energy has increased.",
+      "They have become bigger.",
+      "There are more of them.",
+      "They have stopped vibrating."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Particles do not grow.",
+      "The number of particles is the same.",
+      "They vibrate more."
+    ],
+    "answer": 0,
+    "explanation": "Temperature is linked to the average kinetic energy of the particles. A higher temperature means they move faster on average.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.2-10",
+    "topic": "2.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "In an experiment to find the specific heat capacity of a metal block using an electric heater, the value found is too high. What is the most likely reason?",
+    "options": [
+      "The thermometer was read too early.",
+      "Some energy from the heater was lost to the surroundings.",
+      "The block was too small.",
+      "The heater was too powerful."
+    ],
+    "optionFeedback": [
+      "This would not systematically raise c.",
+      "Correct. The block got less energy than measured, so its temperature rise was smaller.",
+      "A small block would still give a correct value if no energy were lost.",
+      "Power is measured, so this does not cause an error."
+    ],
+    "answer": 1,
+    "explanation": "c = ΔE ÷ (mΔθ). If energy is lost to the surroundings, Δθ is smaller than it should be for the energy supplied, so c comes out too high. Insulating the block reduces this.",
+    "difficulty": "hard",
+    "type": "practical"
+  },
+  {
+    "id": "p-2.2.3-01",
+    "topic": "2.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What are the melting point and boiling point of pure water at standard atmospheric pressure?",
+    "options": [
+      "0 °C and 100 °C",
+      "100 °C and 0 °C",
+      "0 °C and 50 °C",
+      "−273 °C and 100 °C"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "These are the wrong way round.",
+      "Water boils at 100 °C.",
+      "−273 °C is absolute zero."
+    ],
+    "answer": 0,
+    "explanation": "Pure water melts (and freezes) at 0 °C and boils at 100 °C at standard atmospheric pressure.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.3-02",
+    "topic": "2.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Ice at 0 °C is heated and melts. What happens to the temperature while it melts?",
+    "options": [
+      "It rises steadily.",
+      "It falls.",
+      "It stays at 0 °C.",
+      "It jumps to 100 °C."
+    ],
+    "optionFeedback": [
+      "The temperature stays at 0 °C until all the ice has melted.",
+      "Heating does not make it colder.",
+      "Correct. Energy goes into changing state, not raising temperature.",
+      "100 °C is the boiling point."
+    ],
+    "answer": 2,
+    "explanation": "While melting, the energy taken in is used to change the state, so the temperature stays constant at the melting point.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.3-03",
+    "topic": "2.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why does sweating cool you down?",
+    "options": [
+      "Sweat is colder than your skin.",
+      "Sweat blocks heat from the Sun.",
+      "The most energetic water particles escape from the sweat, so the rest is cooler and takes energy from your skin.",
+      "Sweat makes your skin shiny, so it reflects heat."
+    ],
+    "optionFeedback": [
+      "Sweat comes out at body temperature.",
+      "That is not how sweating works.",
+      "Correct.",
+      "Reflection is not the main effect."
+    ],
+    "answer": 2,
+    "explanation": "Evaporation is the escape of the more energetic particles from the surface. The particles left behind have less energy on average, so the sweat cools and takes energy from your skin.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.3-04",
+    "topic": "2.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Steam condenses on a cold window. Using particles, what happens?",
+    "options": [
+      "The particles gain energy and move apart.",
+      "The particles split into smaller particles.",
+      "The particles stop moving completely.",
+      "The particles lose energy, slow down and move closer together to form a liquid."
+    ],
+    "optionFeedback": [
+      "In condensation they lose energy and move closer.",
+      "Particles do not split.",
+      "Liquid particles still move.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "When a gas condenses, its particles transfer energy to the cold surface, slow down and come close enough for the forces between them to hold them together as a liquid.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.3-05",
+    "topic": "2.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is evaporation?",
+    "options": [
+      "A liquid turning to gas only at its boiling point",
+      "The escape of more energetic particles from the surface of a liquid",
+      "A gas turning into a liquid",
+      "A solid turning into a liquid"
+    ],
+    "optionFeedback": [
+      "That is boiling.",
+      "Correct.",
+      "That is condensation.",
+      "That is melting."
+    ],
+    "answer": 1,
+    "explanation": "Evaporation is the escape of the more energetic particles from the surface of a liquid. It can happen at any temperature.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.3-06",
+    "topic": "2.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Which is a difference between boiling and evaporation?",
+    "options": [
+      "Boiling happens throughout the liquid at one temperature; evaporation happens only at the surface at any temperature.",
+      "Boiling happens only at the surface.",
+      "Evaporation needs a heater.",
+      "There is no difference."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Boiling happens throughout the liquid.",
+      "Evaporation happens without heating, for example puddles drying.",
+      "They are different in where and when they happen."
+    ],
+    "answer": 0,
+    "explanation": "Boiling happens throughout the liquid (bubbles form inside) at the boiling point. Evaporation happens only at the surface, at any temperature.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.3-07",
+    "topic": "2.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Which change makes wet clothes on a line dry fastest?",
+    "options": [
+      "A cold, still, humid day",
+      "Folding the clothes up tightly",
+      "A warm, windy day with the clothes spread out",
+      "Hanging them in a closed room"
+    ],
+    "optionFeedback": [
+      "Each of these slows evaporation.",
+      "This reduces the surface area.",
+      "Correct. Higher temperature, more surface area and moving air all speed up evaporation.",
+      "Still air near the clothes fills with vapour, slowing evaporation."
+    ],
+    "answer": 2,
+    "explanation": "Evaporation is faster at a higher temperature, with a larger surface area, and with air moving over the surface to carry the vapour away.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.3-08",
+    "topic": "2.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A little ethanol is put on the bulb of a thermometer. As it evaporates, what happens to the reading?",
+    "options": [
+      "It rises, because ethanol is warm.",
+      "It stays the same.",
+      "It jumps to the boiling point of ethanol.",
+      "It falls, because evaporation takes energy from the bulb."
+    ],
+    "optionFeedback": [
+      "Evaporation cools the bulb.",
+      "Evaporation takes energy from the bulb.",
+      "The reading falls, not rises.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "The evaporating ethanol loses its most energetic particles and cools. It takes energy from the bulb it is touching, so the thermometer reading falls.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.3-09",
+    "topic": "2.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "During boiling, the temperature of water stays at 100 °C even though energy is still supplied. Where does this energy go?",
+    "options": [
+      "Into separating the particles against the forces between them",
+      "Into making the particles move faster",
+      "It is destroyed.",
+      "Into making the particles bigger"
+    ],
+    "optionFeedback": [
+      "Correct. This is latent heat.",
+      "The temperature is constant, so the average kinetic energy is not rising.",
+      "Energy cannot be destroyed.",
+      "Particles do not grow."
+    ],
+    "answer": 0,
+    "explanation": "The latent heat supplied during boiling is used to overcome the forces between the particles and separate them, not to raise their kinetic energy. So the temperature stays the same.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.2.3-10",
+    "topic": "2.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "Why does steam at 100 °C cause a worse burn than water at 100 °C?",
+    "options": [
+      "Steam is hotter.",
+      "Steam is denser.",
+      "Steam releases extra energy (latent heat) when it condenses on the skin.",
+      "Water does not transfer energy."
+    ],
+    "optionFeedback": [
+      "Both are at 100 °C.",
+      "Steam is much less dense.",
+      "Correct.",
+      "Hot water does burn, just less than steam."
+    ],
+    "answer": 2,
+    "explanation": "When steam condenses on skin, it releases its latent heat, as well as the energy from cooling as hot water. So it transfers more energy to the skin.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.1-01",
+    "topic": "2.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which material is the best thermal conductor?",
+    "options": [
+      "Copper",
+      "Wood",
+      "Plastic",
+      "Air"
+    ],
+    "optionFeedback": [
+      "Correct. Metals are the best thermal conductors.",
+      "Wood is a poor conductor (an insulator).",
+      "Plastic is an insulator.",
+      "Air is a very poor conductor."
+    ],
+    "answer": 0,
+    "explanation": "Metals such as copper are the best thermal conductors. Wood, plastic and air are insulators.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.1-02",
+    "topic": "2.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why do saucepans often have plastic or wooden handles?",
+    "options": [
+      "They are good conductors, so the pan heats faster.",
+      "They look nicer.",
+      "They are poor conductors (insulators), so the handle stays cool.",
+      "They are good at absorbing heat."
+    ],
+    "optionFeedback": [
+      "They are insulators.",
+      "The reason is about heat.",
+      "Correct.",
+      "The aim is to stop heat reaching your hand."
+    ],
+    "answer": 2,
+    "explanation": "Plastic and wood are thermal insulators. Energy is conducted slowly through them, so the handle stays cool enough to hold.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.1-03",
+    "topic": "2.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Rods of copper, iron and glass have wax at one end and the other end in hot water. On which rod does the wax melt first?",
+    "options": [
+      "Glass",
+      "Iron",
+      "All at the same time",
+      "Copper"
+    ],
+    "optionFeedback": [
+      "Glass is a poor conductor.",
+      "Iron conducts, but less well than copper.",
+      "They conduct at different rates.",
+      "Correct. Copper is the best conductor of the three."
+    ],
+    "answer": 3,
+    "explanation": "The wax melts first on the rod that conducts thermal energy fastest. Copper is the best conductor of the three.",
+    "difficulty": "medium",
+    "type": "practical"
+  },
+  {
+    "id": "p-2.3.1-04",
+    "topic": "2.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A metal bench and a wooden bench are both at 10 °C. Why does the metal feel colder?",
+    "options": [
+      "The metal conducts energy away from your hand faster.",
+      "The metal is at a lower temperature.",
+      "Wood gives out heat.",
+      "Metal absorbs cold."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Both are at 10 °C.",
+      "Wood is not a source of heat.",
+      "Cold is not a thing that flows; energy flows from your hand."
+    ],
+    "answer": 0,
+    "explanation": "Both are at the same temperature, but metal is a good conductor. It takes energy from your hand quickly, so it feels colder.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.1-05",
+    "topic": "2.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why are winter clothes made with lots of trapped air?",
+    "options": [
+      "Air is a good conductor.",
+      "Trapped air is a poor conductor, so it reduces energy loss.",
+      "Air makes clothes heavier.",
+      "Air gives out heat."
+    ],
+    "optionFeedback": [
+      "Air is a poor conductor.",
+      "Correct.",
+      "It does the opposite.",
+      "Air does not produce heat."
+    ],
+    "answer": 1,
+    "explanation": "Air is a very poor conductor. Trapping it in layers stops it moving (no convection), so it is a good insulator.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.1-06",
+    "topic": "2.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "How is thermal energy conducted through a non-metal solid?",
+    "options": [
+      "Particles move from the hot end to the cold end.",
+      "Hot air flows through it.",
+      "Particles at the hot end vibrate more and pass the vibration on to their neighbours.",
+      "Infrared waves travel through it."
+    ],
+    "optionFeedback": [
+      "In a solid, particles stay in place.",
+      "A solid has no air flowing through it.",
+      "Correct. These are lattice vibrations.",
+      "That is radiation, not conduction."
+    ],
+    "answer": 2,
+    "explanation": "Particles at the hot end vibrate more. Through the bonds between them, they make their neighbours vibrate more, passing energy along the lattice.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.1-07",
+    "topic": "2.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why are metals much better thermal conductors than non-metals?",
+    "options": [
+      "Metals are heavier.",
+      "Metal atoms do not vibrate.",
+      "Metals have free (delocalised) electrons that carry energy quickly through the metal.",
+      "Metals contain air."
+    ],
+    "optionFeedback": [
+      "Mass is not the reason.",
+      "They do vibrate.",
+      "Correct.",
+      "Metals do not contain air."
+    ],
+    "answer": 2,
+    "explanation": "As well as lattice vibrations, metals have free electrons. These gain energy at the hot end and move fast through the metal, carrying energy quickly to colder parts.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.1-08",
+    "topic": "2.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Which statement about conduction is correct?",
+    "options": [
+      "Conduction can happen through a vacuum.",
+      "Conduction is the main way energy passes through solids.",
+      "Conduction only happens in gases.",
+      "Conduction needs a fluid to flow."
+    ],
+    "optionFeedback": [
+      "Conduction needs particles.",
+      "Correct.",
+      "Gases are very poor conductors.",
+      "That describes convection."
+    ],
+    "answer": 1,
+    "explanation": "Conduction passes energy through materials by particle vibrations (and free electrons in metals). It is the main way energy passes through solids. It cannot happen in a vacuum.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.1-09",
+    "topic": "2.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "Why are gases poor thermal conductors?",
+    "options": [
+      "Their particles move too fast.",
+      "Their particles are far apart, so collisions that pass energy on are rare.",
+      "They have free electrons.",
+      "They are always cold."
+    ],
+    "optionFeedback": [
+      "Fast-moving particles are not the problem.",
+      "Correct.",
+      "Gases do not have free electrons.",
+      "Temperature is not the reason."
+    ],
+    "answer": 1,
+    "explanation": "In a gas the particles are far apart, so they collide with each other much less often than particles in a solid. Energy is passed on slowly.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.1-10",
+    "topic": "2.3.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "Water is heated at the top of a test tube, with ice held at the bottom. The water at the top boils, but the ice does not melt. What does this show?",
+    "options": [
+      "Water is a poor thermal conductor.",
+      "Ice is a good conductor.",
+      "Convection carries energy downwards.",
+      "Water is a better conductor than metal."
+    ],
+    "optionFeedback": [
+      "Correct. Little energy is conducted down to the ice.",
+      "The experiment tests the water.",
+      "Hot water rises; convection does not carry energy down.",
+      "Metals are much better conductors."
+    ],
+    "answer": 0,
+    "explanation": "Heating at the top prevents convection (hot water stays at the top). The ice stays frozen, showing that water conducts energy very poorly.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.2-01",
+    "topic": "2.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "In which states of matter can convection happen?",
+    "options": [
+      "Solids only",
+      "Liquids and gases",
+      "Solids and liquids",
+      "A vacuum"
+    ],
+    "optionFeedback": [
+      "Particles in solids cannot flow.",
+      "Correct. Convection needs a fluid that can flow.",
+      "Solids cannot flow.",
+      "Convection needs particles to move."
+    ],
+    "answer": 1,
+    "explanation": "Convection needs a fluid that can flow, so it happens in liquids and gases.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.2-02",
+    "topic": "2.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why does warm air rise?",
+    "options": [
+      "Warm air is lighter because it has no mass.",
+      "Warm air contracts and floats.",
+      "Warm air is pulled up by the Sun.",
+      "Warm air expands, becomes less dense, and rises above cooler, denser air."
+    ],
+    "optionFeedback": [
+      "Warm air still has mass.",
+      "Warm air expands.",
+      "The Sun does not pull air.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "When air is heated, its particles move apart and it expands, so its density falls. Less dense air rises; cooler, denser air sinks to take its place.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.2-03",
+    "topic": "2.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Where is the heating element placed in an electric kettle, and why?",
+    "options": [
+      "At the bottom, so hot water rises and convection heats all the water",
+      "At the top, so the steam escapes faster",
+      "In the handle, to keep it warm",
+      "It does not matter where."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Heat at the top would stay at the top.",
+      "The handle should stay cool.",
+      "Position matters for convection."
+    ],
+    "answer": 0,
+    "explanation": "The element is at the bottom. Water heated there becomes less dense and rises; cooler water sinks to be heated. This convection current heats all the water.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.2-04",
+    "topic": "2.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why is the freezer compartment of an old fridge at the top?",
+    "options": [
+      "Cold air rises.",
+      "The freezer is lighter.",
+      "Cold air from the top sinks and cools the whole fridge, setting up a convection current.",
+      "Heat can escape through the top."
+    ],
+    "optionFeedback": [
+      "Cold air is denser and sinks.",
+      "Weight is not the reason.",
+      "Correct.",
+      "The aim is to cool the inside by convection."
+    ],
+    "answer": 2,
+    "explanation": "Air cooled at the top becomes denser and sinks, while warmer air rises to be cooled. This convection current cools the whole fridge.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.2-05",
+    "topic": "2.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A purple crystal is placed at the bottom corner of a beaker of water, and that corner is heated. What is seen?",
+    "options": [
+      "The colour spreads evenly in all directions at once.",
+      "Purple streams rise above the heated corner, move across the top and sink on the other side.",
+      "The colour stays at the bottom.",
+      "The colour sinks to the bottom."
+    ],
+    "optionFeedback": [
+      "It rises above the heat first.",
+      "Correct. This shows a convection current.",
+      "The heated water rises and carries the colour.",
+      "Heated water rises."
+    ],
+    "answer": 1,
+    "explanation": "Water heated at the corner becomes less dense and rises, carrying the dye. It moves across the top, cools, becomes denser and sinks: a convection current.",
+    "difficulty": "medium",
+    "type": "practical"
+  },
+  {
+    "id": "p-2.3.2-06",
+    "topic": "2.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What happens to the density of a liquid when it is heated?",
+    "options": [
+      "It increases.",
+      "It stays the same.",
+      "It decreases.",
+      "It becomes zero."
+    ],
+    "optionFeedback": [
+      "Heating makes the liquid expand.",
+      "The volume increases, so density changes.",
+      "Correct. The same mass takes up more volume.",
+      "It falls only a little."
+    ],
+    "answer": 2,
+    "explanation": "A heated liquid expands. The same mass in a larger volume means a lower density.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.2-07",
+    "topic": "2.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why is a room heater (radiator) usually placed low down, near the floor?",
+    "options": [
+      "So that hot air can rise from it and set up a convection current round the room",
+      "So that it heats the floor only",
+      "Because hot air sinks",
+      "So that it is out of sight"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "The aim is to heat the whole room.",
+      "Hot air rises.",
+      "The position is for convection."
+    ],
+    "answer": 0,
+    "explanation": "Air warmed near the floor rises; cooler air from the rest of the room sinks and moves in to be heated. The convection current heats the whole room.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.2-08",
+    "topic": "2.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why does convection not happen in a solid?",
+    "options": [
+      "Solids are too hot.",
+      "Solids have no particles.",
+      "The particles in a solid cannot flow from place to place.",
+      "Solids are always good conductors."
+    ],
+    "optionFeedback": [
+      "Temperature is not the reason.",
+      "Solids are made of particles.",
+      "Correct.",
+      "Many solids are insulators."
+    ],
+    "answer": 2,
+    "explanation": "Convection needs the heated part of a fluid to move. Particles in a solid only vibrate about fixed positions, so they cannot flow.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.2-09",
+    "topic": "2.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "On a sunny day at the beach, the land heats faster than the sea. Which way does the breeze blow near the ground?",
+    "options": [
+      "From the land towards the sea",
+      "From the sea towards the land",
+      "Straight upwards everywhere",
+      "There is no breeze."
+    ],
+    "optionFeedback": [
+      "Warm air over the land rises, so air flows in from the sea.",
+      "Correct. Cooler air from over the sea moves in to replace the rising warm air over the land.",
+      "Air must flow in to replace the rising air.",
+      "A convection current forms."
+    ],
+    "answer": 1,
+    "explanation": "Air over the hot land rises. Cooler, denser air from over the sea moves in to replace it, giving a sea breeze.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.2-10",
+    "topic": "2.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Hot water is fed into a hot-water tank. Where should the hot water be taken out for use?",
+    "options": [
+      "From the top, where the hottest water collects",
+      "From the bottom",
+      "From the middle",
+      "It does not matter."
+    ],
+    "optionFeedback": [
+      "Correct. Hot water is less dense and rises.",
+      "The coolest water sinks to the bottom.",
+      "The hottest water is at the top.",
+      "Convection separates hot and cold water."
+    ],
+    "answer": 0,
+    "explanation": "Hot water is less dense, so it rises to the top of the tank. The hot water supply is taken from the top.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.2-11",
+    "topic": "2.3.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is a convection current?",
+    "options": [
+      "An electric current in a fluid",
+      "The flow of energy through a solid",
+      "Infrared waves",
+      "A circulating flow of a fluid caused by differences in density"
+    ],
+    "optionFeedback": [
+      "It has nothing to do with electricity.",
+      "That is conduction.",
+      "That is radiation.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "A convection current is a circulating movement of a liquid or gas: warmer, less dense fluid rises and cooler, denser fluid sinks.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.3-01",
+    "topic": "2.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What type of radiation is thermal radiation?",
+    "options": [
+      "Ultraviolet",
+      "Infrared",
+      "Gamma",
+      "Visible light"
+    ],
+    "optionFeedback": [
+      "Thermal radiation is infrared.",
+      "Correct.",
+      "Gamma comes from nuclei.",
+      "Hot objects can glow, but thermal radiation is infrared."
+    ],
+    "answer": 1,
+    "explanation": "Thermal radiation is infrared radiation, part of the electromagnetic spectrum. All objects give it out.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.3-02",
+    "topic": "2.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How does energy from the Sun reach the Earth?",
+    "options": [
+      "By conduction",
+      "By convection",
+      "By radiation",
+      "By all three equally"
+    ],
+    "optionFeedback": [
+      "Conduction needs particles; space is a vacuum.",
+      "Convection needs a fluid; space is a vacuum.",
+      "Correct. Radiation needs no medium.",
+      "Only radiation can cross the vacuum of space."
+    ],
+    "answer": 2,
+    "explanation": "Space is almost a vacuum, so only radiation (electromagnetic waves, including infrared) can carry energy from the Sun to the Earth.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.3-03",
+    "topic": "2.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which surface is the best emitter of infrared radiation?",
+    "options": [
+      "Shiny white",
+      "Shiny silver",
+      "Dull white",
+      "Dull black"
+    ],
+    "optionFeedback": [
+      "Shiny and white surfaces are poor emitters.",
+      "Shiny surfaces are poor emitters.",
+      "Dull helps, but black is better than white.",
+      "Correct. Dull black surfaces are the best emitters."
+    ],
+    "answer": 3,
+    "explanation": "Dull black surfaces are the best emitters and absorbers of infrared. Shiny white or silver surfaces are the worst emitters and the best reflectors.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.3-04",
+    "topic": "2.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why are houses in hot countries often painted white?",
+    "options": [
+      "White surfaces reflect infrared, so the houses absorb less energy.",
+      "White surfaces emit more infrared.",
+      "White surfaces absorb more infrared.",
+      "White paint is a good conductor."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "White is a poor emitter.",
+      "White is a poor absorber.",
+      "The effect is about radiation."
+    ],
+    "answer": 0,
+    "explanation": "White surfaces are good reflectors and poor absorbers of infrared, so the house stays cooler.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.3-05",
+    "topic": "2.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which objects give out infrared radiation?",
+    "options": [
+      "Only very hot objects",
+      "Only black objects",
+      "All objects",
+      "Only the Sun"
+    ],
+    "optionFeedback": [
+      "Cool objects give out infrared too.",
+      "All colours emit infrared.",
+      "Correct. Hotter objects give out more.",
+      "Every object emits some infrared."
+    ],
+    "answer": 2,
+    "explanation": "All objects emit infrared radiation. The hotter the object, the more it emits.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.3-06",
+    "topic": "2.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A Leslie cube has four faces: dull black, shiny black, dull white and shiny silver. It is filled with hot water. Which face gives the highest reading on an infrared detector held the same distance from each face?",
+    "options": [
+      "Shiny silver",
+      "Dull white",
+      "Dull black",
+      "All faces give the same reading."
+    ],
+    "optionFeedback": [
+      "This is the poorest emitter.",
+      "White is a poorer emitter than black.",
+      "Correct. It is the best emitter.",
+      "The faces emit at different rates."
+    ],
+    "answer": 2,
+    "explanation": "All faces are at the same temperature, so the difference comes from the surface. Dull black emits infrared fastest; shiny silver emits slowest.",
+    "difficulty": "medium",
+    "type": "practical"
+  },
+  {
+    "id": "p-2.3.3-07",
+    "topic": "2.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "How does the surface temperature of an object affect the rate at which it emits infrared?",
+    "options": [
+      "A higher surface temperature gives a higher rate of emission.",
+      "A higher temperature gives a lower rate.",
+      "Temperature has no effect.",
+      "Only colour matters."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Hotter objects emit more.",
+      "Temperature has a big effect.",
+      "Temperature and surface area matter too."
+    ],
+    "answer": 0,
+    "explanation": "The hotter the surface, the more infrared it emits each second.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.3-08",
+    "topic": "2.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why do car radiators and computer heat sinks have many thin fins?",
+    "options": [
+      "To make them heavier",
+      "To make them darker",
+      "To trap air for insulation",
+      "To increase the surface area, so they emit (and lose) energy faster"
+    ],
+    "optionFeedback": [
+      "Mass does not help emission.",
+      "The fins are about area.",
+      "The aim is to lose energy, not keep it in.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "A larger surface area means a higher rate of emission of radiation (and more contact with air for convection), so energy is lost faster.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.3-09",
+    "topic": "2.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "An object stays at a constant temperature. What is true?",
+    "options": [
+      "It is not absorbing any radiation.",
+      "It is absorbing energy at the same rate as it loses energy.",
+      "It is emitting more than it absorbs.",
+      "It is not emitting any radiation."
+    ],
+    "optionFeedback": [
+      "It absorbs and emits.",
+      "Correct.",
+      "Then it would cool down.",
+      "All objects emit radiation."
+    ],
+    "answer": 1,
+    "explanation": "An object stays at a constant temperature when it transfers energy away at the same rate as it receives energy.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.3-10",
+    "topic": "2.3.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "More carbon dioxide in the atmosphere reduces the rate at which the Earth radiates energy into space. What happens to the Earth's temperature?",
+    "options": [
+      "It falls until the Earth absorbs less.",
+      "It stays exactly the same.",
+      "It rises until the Earth again radiates energy as fast as it receives it.",
+      "It rises without limit."
+    ],
+    "optionFeedback": [
+      "The Earth is losing energy more slowly, so it warms.",
+      "The balance has been upset.",
+      "Correct.",
+      "A higher temperature increases emission, so a new balance is reached."
+    ],
+    "answer": 2,
+    "explanation": "If energy is radiated away more slowly than it is received, the Earth warms. As it warms it radiates more, until a new balance is reached at a higher temperature.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.4-01",
+    "topic": "2.3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which method of energy transfer can happen through a vacuum?",
+    "options": [
+      "Conduction",
+      "Convection",
+      "Evaporation",
+      "Radiation"
+    ],
+    "optionFeedback": [
+      "Conduction needs particles.",
+      "Convection needs a fluid.",
+      "Evaporation needs a liquid.",
+      "Correct. Electromagnetic waves need no medium."
+    ],
+    "answer": 3,
+    "explanation": "Radiation is the only transfer that does not need a medium, so it can cross a vacuum.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.4-02",
+    "topic": "2.3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A metal pan of water is heated on an electric hot plate. How does the energy get through the base of the pan?",
+    "options": [
+      "Conduction",
+      "Convection",
+      "Radiation only",
+      "Evaporation"
+    ],
+    "optionFeedback": [
+      "Correct. Energy passes through the solid metal base by conduction.",
+      "Convection happens in the water, not the solid base.",
+      "Contact with the plate means conduction is the main transfer through the base.",
+      "Evaporation is at the water surface."
+    ],
+    "answer": 0,
+    "explanation": "The hot plate touches the pan, and energy passes through the solid metal base by conduction. Then convection carries it through the water.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.4-03",
+    "topic": "2.3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "In a pan of water on a cooker, how is energy spread through the water?",
+    "options": [
+      "By conduction only",
+      "By convection currents",
+      "By radiation only",
+      "The water does not heat up."
+    ],
+    "optionFeedback": [
+      "Water is a poor conductor.",
+      "Correct. Hot water rises, cool water sinks.",
+      "Convection is the main process in the water.",
+      "The water does heat."
+    ],
+    "answer": 1,
+    "explanation": "Water at the bottom is heated, expands, becomes less dense and rises. Cooler water sinks to be heated. Convection currents spread the energy.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.4-04",
+    "topic": "2.3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How does a heater near the floor warm the whole room?",
+    "options": [
+      "By conduction through the air",
+      "By heating the walls first",
+      "Warm air rises, spreads across the ceiling, cools and sinks: a convection current",
+      "Cold air rises and warm air sinks."
+    ],
+    "optionFeedback": [
+      "Air is a very poor conductor.",
+      "The main process is in the air.",
+      "Correct.",
+      "Warm air rises and cold air sinks."
+    ],
+    "answer": 2,
+    "explanation": "Air near the heater warms, becomes less dense and rises. It cools near the ceiling and far walls, becomes denser and sinks back towards the heater.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.4-05",
+    "topic": "2.3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which method of energy transfer is the main one in a metal spoon left in hot soup?",
+    "options": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "Evaporation"
+    ],
+    "optionFeedback": [
+      "Correct. Energy passes along the solid spoon.",
+      "The spoon is solid; it cannot flow.",
+      "Conduction is the main process in the spoon.",
+      "The spoon does not evaporate."
+    ],
+    "answer": 0,
+    "explanation": "Energy passes along the solid metal spoon by conduction, so the handle gets warm.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.4-06",
+    "topic": "2.3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why does a frying pan often have a copper base?",
+    "options": [
+      "Copper is a good insulator.",
+      "Copper reflects infrared.",
+      "Copper is a very good conductor, so it passes energy quickly to the food.",
+      "Copper is cheap."
+    ],
+    "optionFeedback": [
+      "Copper is a very good conductor.",
+      "The reason is conduction.",
+      "Correct.",
+      "Copper is quite expensive; it is chosen for conduction."
+    ],
+    "answer": 2,
+    "explanation": "Copper conducts thermal energy very well, so energy from the cooker passes quickly and evenly through the base to the food.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.4-07",
+    "topic": "2.3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "A coal fire heats a room. Which statement is correct?",
+    "options": [
+      "It heats the room only by conduction.",
+      "It heats the room only by convection.",
+      "It heats the room only by radiation.",
+      "Radiation warms people and objects in front of it, and convection carries hot air up the chimney and round the room."
+    ],
+    "optionFeedback": [
+      "Air is a poor conductor.",
+      "People in front of the fire feel its radiation.",
+      "Hot air from the fire also rises.",
+      "Correct. More than one transfer matters."
+    ],
+    "answer": 3,
+    "explanation": "A fire gives out a lot of infrared radiation, which warms people facing it. It also heats air, which rises (much of it up the chimney) by convection.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.4-08",
+    "topic": "2.3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "How does a car radiator get rid of energy from the engine?",
+    "options": [
+      "Hot water from the engine passes through the radiator; energy is conducted through the metal and carried away by air by convection.",
+      "Only by radiation from the black paint",
+      "By evaporating the coolant",
+      "By conduction into the road"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Radiation helps, but convection to the air flow is the main process.",
+      "The coolant stays liquid in a sealed system.",
+      "The radiator does not touch the road."
+    ],
+    "answer": 0,
+    "explanation": "Hot coolant flows through thin metal tubes and fins. Energy is conducted through the metal, then air flowing past carries it away by convection. Some is also radiated.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.4-09",
+    "topic": "2.3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "How does an infrared thermometer measure temperature without touching the object?",
+    "options": [
+      "It measures the sound the object makes.",
+      "It sends out heat to the object.",
+      "It measures the infrared radiation given out by the object.",
+      "It uses a long liquid column."
+    ],
+    "optionFeedback": [
+      "It detects infrared.",
+      "It only receives radiation.",
+      "Correct. Hotter objects emit more infrared.",
+      "That is a liquid-in-glass thermometer."
+    ],
+    "answer": 2,
+    "explanation": "All objects emit infrared, and hotter objects emit more. An infrared thermometer detects this radiation and shows the temperature.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-2.3.4-10",
+    "topic": "2.3.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "In a vacuum flask, what does the vacuum between the two glass walls stop?",
+    "options": [
+      "Radiation only",
+      "Conduction and convection",
+      "All energy transfer",
+      "Evaporation only"
+    ],
+    "optionFeedback": [
+      "Radiation can cross a vacuum; the silvered walls reduce it.",
+      "Correct. Both need particles.",
+      "Some energy still leaves by radiation and through the stopper.",
+      "The stopper stops evaporation."
+    ],
+    "answer": 1,
+    "explanation": "Conduction and convection need particles, so they cannot happen across a vacuum. The silvered surfaces reduce radiation, and the stopper reduces convection and evaporation at the top.",
+    "difficulty": "hard",
+    "type": "concept"
   }
 ];
 
