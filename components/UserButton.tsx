@@ -51,6 +51,10 @@ export default function UserButton() {
                 className="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 font-medium">
                 👤 My Profile
               </Link>
+              <Link href="/my-results" onClick={() => setShowDropdown(false)}
+                className="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 font-medium">
+                📝 My exam results
+              </Link>
               <Link href="/leaderboard" onClick={() => setShowDropdown(false)}
                 className="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 font-medium">
                 🏆 Leaderboard

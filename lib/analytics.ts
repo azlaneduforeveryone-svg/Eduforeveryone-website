@@ -59,6 +59,18 @@ export type AnalyticsEventMap = {
     subject: string;
     topic: string;
   };
+  exam_start: {
+    subject: string;
+    level: string;
+    attempt: number;
+  };
+  exam_complete: {
+    subject: string;
+    level: string;
+    score: number;
+    total: number;
+    timed_out: boolean;
+  };
 };
 
 export type AnalyticsEventName = keyof AnalyticsEventMap;

@@ -134,7 +134,7 @@ const shuffle = <T,>(items: T[]): T[] => {
   return a;
 };
 
-const isNumericOption = (s: string) =>
+export const isNumericOption = (s: string) =>
   /^\$?[\d ,.]+(%| days| : 1)?( debit| credit)?$/.test(s.trim());
 
 import type { BiologyMcq } from "./oLevelBiologyMcqs";

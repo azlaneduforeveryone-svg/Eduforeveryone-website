@@ -197,6 +197,21 @@ export default function BiologyHubClient({ sections }: BiologyHubClientProps) {
           </div>
         </section>
 
+        {/* Exam-style practice across the whole syllabus */}
+        <section aria-labelledby="practice-exam-heading" className="efe-card p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <h2 id="practice-exam-heading" className="text-lg font-bold font-display text-efe-fg">
+              Practice exam
+            </h2>
+            <p className="text-sm text-efe-muted">
+              A random multiple-choice paper from every topic in your syllabus, timed like the real Paper 1 for O Level 5090 or IGCSE 0610. Answers and explanations at the end. Free account needed so your scores are saved.
+            </p>
+          </div>
+          <Link href="/courses/biology/practice-exam" className="efe-btn efe-btn-primary whitespace-nowrap self-start sm:self-center">
+            Start a paper
+          </Link>
+        </section>
+
         {/* 19 Syllabus Sections */}
         <section aria-labelledby="syllabus-sections-heading" className="space-y-10">
           <SectionHeader

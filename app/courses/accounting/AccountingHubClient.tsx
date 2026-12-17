@@ -197,6 +197,21 @@ export default function AccountingHubClient({ sections }: AccountingHubClientPro
           </div>
         </section>
 
+        {/* Exam-style practice across the whole syllabus */}
+        <section aria-labelledby="practice-exam-heading" className="efe-card p-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <h2 id="practice-exam-heading" className="text-lg font-bold font-display text-efe-fg">
+              Practice exam
+            </h2>
+            <p className="text-sm text-efe-muted">
+              A random 40-question multiple-choice paper from every topic, timed like the real Paper 1 (1 hour 30 minutes). Answers and explanations at the end. Free account needed so your scores are saved.
+            </p>
+          </div>
+          <Link href="/courses/accounting/practice-exam" className="efe-btn efe-btn-primary whitespace-nowrap self-start sm:self-center">
+            Start a paper
+          </Link>
+        </section>
+
         {/* 7 Syllabus Sections */}
         <section aria-labelledby="syllabus-sections-heading" className="space-y-10">
           <SectionHeader

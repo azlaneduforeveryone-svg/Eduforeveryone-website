@@ -204,7 +204,7 @@ export default function PhysicsHubClient({ sections }: PhysicsHubClientProps) {
               Practice exam
             </h2>
             <p className="text-sm text-efe-muted">
-              A random multiple-choice paper from every topic in your syllabus, timed like the real {levelInfo.short} paper. Answers and explanations at the end.
+              A random multiple-choice paper from every topic in your syllabus, timed like the real {levelInfo.short} paper. Answers and explanations at the end. Free account needed so your scores are saved.
             </p>
           </div>
           <Link href="/courses/physics/practice-exam" className="efe-btn efe-btn-primary whitespace-nowrap self-start sm:self-center">

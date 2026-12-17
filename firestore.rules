@@ -17,7 +17,40 @@ service cloud.firestore {
     }
 
     function isAdmin() {
-      return isSignedIn() && request.auth.uid == 'Vbw90jysj8c4X4R02sPmdNKjvrf2';
+      return isSignedIn() && (
+        request.auth.uid == 'Vbw90jysj8c4X4R02sPmdNKjvrf2'
+        || (request.auth.token.email == 'azlaneduforeveryone@gmail.com'
+            && request.auth.token.email_verified == true)
+      );
+    }
+
+    // Practice exam result: written once by the student who took the paper, never changed.
+    function isValidExamAttempt() {
+      let d = request.resource.data;
+      return isSignedIn()
+        && d.keys().hasOnly(['uid', 'displayName', 'email', 'course', 'level', 'levelLabel', 'paper',
+             'total', 'score', 'answered', 'timeLimitSec', 'durationSec', 'timedOut', 'attempt',
+             'paperId', 'sections', 'questions', 'startedAt', 'finishedAt'])
+        && d.keys().hasAll(['uid', 'course', 'level', 'total', 'score', 'answered', 'questions', 'finishedAt'])
+        && d.uid == request.auth.uid
+        && d.displayName is string && d.displayName.size() <= 100
+        && d.email is string && d.email.size() <= 200
+        && d.course is string && d.course.matches('[a-z0-9-]{2,40}')
+        && d.level is string && d.level.size() <= 40
+        && d.levelLabel is string && d.levelLabel.size() <= 100
+        && d.paper is string && d.paper.size() <= 200
+        && d.total is int && d.total >= 1 && d.total <= 100
+        && d.answered is int && d.answered >= 0 && d.answered <= d.total
+        && d.score is int && d.score >= 0 && d.score <= d.answered
+        && d.timeLimitSec is int && d.timeLimitSec > 0 && d.timeLimitSec <= 14400
+        && d.durationSec is int && d.durationSec >= 0 && d.durationSec <= d.timeLimitSec
+        && d.timedOut is bool
+        && d.attempt is int && d.attempt >= 1 && d.attempt <= 1000
+        && d.paperId is string && d.paperId.size() <= 60
+        && d.sections is map
+        && d.questions is list && d.questions.size() == d.total
+        && d.startedAt is int
+        && d.finishedAt == request.time;
     }
 
     // Validates global & category leaderboard entry payloads:
@@ -65,8 +98,10 @@ service cloud.firestore {
 
     // ── 1. Users & Subcollections (including courseProgress) ────────────────
     // users/{uid} and any subcollections: only the signed-in owner can read & write.
+    // The admin may read user profiles (for the student results dashboard), never write them.
     match /users/{uid} {
-      allow read, write: if isOwner(uid);
+      allow read: if isOwner(uid) || isAdmin();
+      allow write: if isOwner(uid);
 
       match /courseProgress/{topicId} {
         allow read, write: if isOwner(uid);
@@ -75,6 +110,15 @@ service cloud.firestore {
       match /{subcollection}/{docId} {
         allow read, write: if isOwner(uid);
       }
+    }
+
+    // ── 1b. Practice exam results ───────────────────────────────────────────
+    // A student reads only their own results. The admin reads all of them.
+    // Results are created once and can never be edited or deleted from the site.
+    match /examAttempts/{attemptId} {
+      allow read: if isAdmin() || (isSignedIn() && resource.data.uid == request.auth.uid);
+      allow create: if isValidExamAttempt();
+      allow update, delete: if false;
     }
 
     // ── 2. Leaderboards (global + category leaderboards) ────────────────────

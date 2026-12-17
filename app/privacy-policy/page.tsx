@@ -55,10 +55,21 @@ export default function PrivacyPolicyPage() {
                 <strong>Cookies:</strong> Small data files stored on your device to improve your experience.
                 See Section 5 for more details.
               </li>
+              <li>
+                <strong>Account Information:</strong> If you choose to sign in (with Google or with an email and
+                password), we keep your name, email address and profile picture so we can show your account.
+              </li>
+              <li>
+                <strong>Practice Exam Results:</strong> If you take a practice exam while signed in, we save your
+                score, your answers and the time you took. You can see your own results on the My exam results
+                page. The site admin can also see them, to see which subjects are used most and to improve the
+                questions. We never sell them or show them to other students.
+              </li>
             </ul>
             <p className="mt-3">
-              We do <strong>not</strong> collect your name, email address, or any personal information unless
-              you voluntarily contact us.
+              Apart from this, we do <strong>not</strong> collect your name, email address, or any personal
+              information unless you voluntarily contact us. You can use the notes and topic quizzes without an
+              account. To delete your account and results, contact us (see Section 11).
             </p>
           </section>
 
