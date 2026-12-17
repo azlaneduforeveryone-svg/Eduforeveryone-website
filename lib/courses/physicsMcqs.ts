@@ -12506,6 +12506,3226 @@ export const physicsMcqs: PhysicsMcq[] = [
     "explanation": "Measuring several waves makes the reading error a smaller fraction of the length measured, so dividing gives a more accurate period.",
     "difficulty": "medium",
     "type": "practical"
+  },
+  {
+    "id": "p-5.1.1-01",
+    "topic": "5.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is at the centre of an atom?",
+    "options": [
+      "Electrons",
+      "A tiny, positively charged nucleus",
+      "Empty space only",
+      "A negatively charged nucleus"
+    ],
+    "optionFeedback": [
+      "Electrons orbit outside the nucleus.",
+      "Correct.",
+      "There is a nucleus at the centre.",
+      "The nucleus is positive."
+    ],
+    "answer": 1,
+    "explanation": "An atom has a tiny, positively charged nucleus at its centre, with negatively charged electrons orbiting around it.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.1-02",
+    "topic": "5.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Where is most of the mass of an atom?",
+    "options": [
+      "In the electrons",
+      "Spread evenly through the atom",
+      "In the empty space",
+      "In the nucleus"
+    ],
+    "optionFeedback": [
+      "Electrons have a very small mass.",
+      "The mass is concentrated.",
+      "Empty space has no mass.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Almost all of an atom's mass is in its tiny nucleus. The electrons have very little mass.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.1-03",
+    "topic": "5.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What forms when a neutral atom loses an electron?",
+    "options": [
+      "A positive ion",
+      "A negative ion",
+      "A different element",
+      "An isotope"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Gaining electrons makes a negative ion.",
+      "The number of protons is unchanged.",
+      "Isotopes differ in neutrons."
+    ],
+    "answer": 0,
+    "explanation": "Losing a negative electron leaves more positive charge than negative, so the atom becomes a positive ion.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.1-04",
+    "topic": "5.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A neutral atom gains two electrons. What is it now?",
+    "options": [
+      "A positive ion with charge +2",
+      "A neutral atom",
+      "A negative ion with charge −2",
+      "A new element"
+    ],
+    "optionFeedback": [
+      "Gaining electrons makes it negative.",
+      "It now has extra negative charge.",
+      "Correct.",
+      "The number of protons decides the element."
+    ],
+    "answer": 2,
+    "explanation": "Each extra electron adds one negative charge. Two extra electrons give a negative ion with charge −2.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.1-05",
+    "topic": "5.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What fills most of the volume of an atom?",
+    "options": [
+      "The nucleus",
+      "Protons",
+      "Neutrons",
+      "Empty space"
+    ],
+    "optionFeedback": [
+      "The nucleus is tiny.",
+      "Protons are in the tiny nucleus.",
+      "Neutrons are in the tiny nucleus.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "The nucleus is tiny compared with the whole atom, so an atom is mostly empty space.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.1-06",
+    "topic": "5.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why is a normal atom electrically neutral?",
+    "options": [
+      "It has the same number of electrons as protons.",
+      "It has no charged particles.",
+      "It has the same number of neutrons as protons.",
+      "Its electrons are positive."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Protons and electrons are charged.",
+      "Neutrons have no charge.",
+      "Electrons are negative."
+    ],
+    "answer": 0,
+    "explanation": "Each proton has a charge of +1 and each electron −1. In a neutral atom the numbers are equal, so the charges cancel.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.1-07",
+    "topic": "5.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "In the gold foil experiment, most alpha particles went straight through the foil. What does this show?",
+    "options": [
+      "The nucleus is very large.",
+      "Gold is not made of atoms.",
+      "Atoms are mostly empty space.",
+      "Alpha particles have no charge."
+    ],
+    "optionFeedback": [
+      "It shows the nucleus is small.",
+      "Gold is made of atoms.",
+      "Correct.",
+      "Alpha particles are positive."
+    ],
+    "answer": 2,
+    "explanation": "Most alpha particles passed straight through without touching anything, so most of the atom must be empty space.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.1-08",
+    "topic": "5.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A very few alpha particles bounced almost straight back from the gold foil. What does this show?",
+    "options": [
+      "The nucleus is tiny, dense and positively charged.",
+      "Electrons are very heavy.",
+      "The atom is mostly solid.",
+      "The nucleus is negative."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Electrons are too light to bounce alpha particles back.",
+      "Most particles went straight through.",
+      "A negative nucleus would attract, not repel, alpha particles."
+    ],
+    "answer": 0,
+    "explanation": "Only something tiny, very massive and positively charged could strongly repel the positive alpha particles and turn them back.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.1-09",
+    "topic": "5.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why were some alpha particles deflected by small angles?",
+    "options": [
+      "They hit electrons head-on.",
+      "They passed close to a positive nucleus and were repelled a little.",
+      "The foil was too thick.",
+      "Gravity pulled them."
+    ],
+    "optionFeedback": [
+      "Electrons are too light to deflect them much.",
+      "Correct.",
+      "The foil was very thin.",
+      "Gravity is far too weak here."
+    ],
+    "answer": 1,
+    "explanation": "Alpha particles passing close to a nucleus were repelled by its positive charge, so their paths bent slightly.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.1-10",
+    "topic": "5.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What charge does an alpha particle have, and why does this matter in the scattering experiment?",
+    "options": [
+      "Negative, so it is attracted to the nucleus",
+      "No charge, so it is not affected",
+      "Positive, so it is repelled by the positive nucleus",
+      "Positive, so it is attracted by the nucleus"
+    ],
+    "optionFeedback": [
+      "Alpha particles are positive.",
+      "Alpha particles are charged.",
+      "Correct.",
+      "Like charges repel."
+    ],
+    "answer": 2,
+    "explanation": "Alpha particles are positive (+2). The positive nucleus repels them, which is why some were deflected or bounced back.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.2-01",
+    "topic": "5.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which particle has no charge?",
+    "options": [
+      "Proton",
+      "Electron",
+      "Neutron",
+      "Alpha particle"
+    ],
+    "optionFeedback": [
+      "A proton has charge +1.",
+      "An electron has charge −1.",
+      "Correct.",
+      "An alpha particle has charge +2."
+    ],
+    "answer": 2,
+    "explanation": "Protons have a relative charge of +1, electrons −1 and neutrons 0.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.2-02",
+    "topic": "5.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is the proton number (Z) of an atom?",
+    "options": [
+      "The number of neutrons in its nucleus",
+      "The number of protons in its nucleus",
+      "The total number of protons and neutrons",
+      "The number of electron shells"
+    ],
+    "optionFeedback": [
+      "That is A − Z.",
+      "Correct.",
+      "That is the nucleon number A.",
+      "That is not the proton number."
+    ],
+    "answer": 1,
+    "explanation": "The proton number Z is the number of protons in the nucleus. It decides which element the atom is.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.2-03",
+    "topic": "5.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "An atom of sodium has a nucleon number of 23 and a proton number of 11. How many neutrons does it have?",
+    "options": [
+      "23",
+      "11",
+      "34",
+      "12"
+    ],
+    "optionFeedback": [
+      "This is the total number of nucleons.",
+      "This is the number of protons.",
+      "This adds instead of subtracting.",
+      "Correct. 23 − 11 = 12."
+    ],
+    "answer": 3,
+    "explanation": "Number of neutrons = A − Z = 23 − 11 = 12.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-5.1.2-04",
+    "topic": "5.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What are isotopes?",
+    "options": [
+      "Atoms of different elements with the same mass",
+      "Atoms of the same element with different numbers of neutrons",
+      "Atoms with different numbers of protons",
+      "Atoms that have lost electrons"
+    ],
+    "optionFeedback": [
+      "Isotopes are the same element.",
+      "Correct.",
+      "That would make different elements.",
+      "Those are ions."
+    ],
+    "answer": 1,
+    "explanation": "Isotopes of an element have the same number of protons but different numbers of neutrons, so different nucleon numbers.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.2-05",
+    "topic": "5.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Carbon-12 and carbon-14 are isotopes. Which statement is correct?",
+    "options": [
+      "They have the same number of protons but different numbers of neutrons.",
+      "They have different numbers of protons.",
+      "Carbon-14 has 14 protons.",
+      "They are different elements."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Both are carbon, so both have 6 protons.",
+      "It has 6 protons and 8 neutrons.",
+      "Both are carbon."
+    ],
+    "answer": 0,
+    "explanation": "Both have 6 protons (so both are carbon). Carbon-12 has 6 neutrons; carbon-14 has 8 neutrons.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.2-06",
+    "topic": "5.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What is nuclear fission?",
+    "options": [
+      "Two small nuclei joining to make a bigger one",
+      "A nucleus giving out a gamma ray",
+      "A large nucleus splitting into two smaller nuclei, releasing energy",
+      "An atom losing an electron"
+    ],
+    "optionFeedback": [
+      "That is fusion.",
+      "That is gamma emission.",
+      "Correct.",
+      "That is ionisation."
+    ],
+    "answer": 2,
+    "explanation": "In fission, a large nucleus such as uranium-235 absorbs a neutron and splits into two smaller nuclei, releasing neutrons and energy.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.2-07",
+    "topic": "5.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Which reaction powers the Sun?",
+    "options": [
+      "Fission of uranium",
+      "Fusion of hydrogen nuclei into helium",
+      "Burning of coal",
+      "Alpha decay"
+    ],
+    "optionFeedback": [
+      "That is used in nuclear power stations.",
+      "Correct.",
+      "There is no burning in the Sun.",
+      "Decay does not power the Sun."
+    ],
+    "answer": 1,
+    "explanation": "In the Sun, light nuclei (hydrogen) fuse to make heavier nuclei (helium). Nuclear fusion releases huge amounts of energy.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.2-08",
+    "topic": "5.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "What does the proton number Z tell you about the nucleus?",
+    "options": [
+      "Its relative charge",
+      "Its relative mass",
+      "The number of neutrons",
+      "How radioactive it is"
+    ],
+    "optionFeedback": [
+      "Correct. Each proton has charge +1.",
+      "That is the nucleon number A.",
+      "That is A − Z.",
+      "Z does not tell you this."
+    ],
+    "answer": 0,
+    "explanation": "The proton number Z gives the relative charge of the nucleus. The nucleon number A gives its relative mass.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.2-09",
+    "topic": "5.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "In a nuclear reactor, what is a chain reaction?",
+    "options": [
+      "Neutrons released by one fission go on to cause more fissions.",
+      "Electrons move along a chain of atoms.",
+      "Nuclei join together one after another.",
+      "The fuel burns in oxygen."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "The reaction involves neutrons and nuclei.",
+      "That describes fusion.",
+      "There is no burning in a reactor."
+    ],
+    "answer": 0,
+    "explanation": "Each fission releases two or three neutrons. If these cause more fissions, the reaction keeps going: a chain reaction.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.1.2-10",
+    "topic": "5.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "What do the control rods in a nuclear reactor do?",
+    "options": [
+      "Slow down the neutrons",
+      "Carry energy away from the core",
+      "Supply the uranium fuel",
+      "Absorb neutrons to control the rate of the chain reaction"
+    ],
+    "optionFeedback": [
+      "That is the moderator.",
+      "That is the coolant.",
+      "The fuel rods do that.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Control rods absorb neutrons. Lowering them in slows the chain reaction; raising them speeds it up.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.1-01",
+    "topic": "5.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is background radiation?",
+    "options": [
+      "Radiation that is around us all the time from natural and man-made sources",
+      "Radiation only from nuclear power stations",
+      "Radiation only from the Sun's light",
+      "Radiation from mobile phones"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Most of it is natural.",
+      "It comes from many sources.",
+      "Mobile phones do not give ionising radiation."
+    ],
+    "answer": 0,
+    "explanation": "Background radiation is ionising radiation that is always present, from sources such as radon gas, rocks and buildings, food and drink, and cosmic rays.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.1-02",
+    "topic": "5.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which is a natural source of background radiation?",
+    "options": [
+      "Television screens",
+      "Radon gas from rocks and soil",
+      "Microwave ovens",
+      "Light bulbs"
+    ],
+    "optionFeedback": [
+      "These are not a significant source.",
+      "Correct.",
+      "Microwaves are not ionising.",
+      "Light bulbs are not a source."
+    ],
+    "answer": 1,
+    "explanation": "Natural sources include radon gas, rocks and buildings, food and drink, and cosmic rays from space.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.1-03",
+    "topic": "5.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which detector is commonly used with a counter to measure ionising radiation?",
+    "options": [
+      "A thermometer",
+      "A voltmeter",
+      "A Geiger-Müller tube",
+      "A light-dependent resistor"
+    ],
+    "optionFeedback": [
+      "That measures temperature.",
+      "That measures p.d.",
+      "Correct.",
+      "That responds to light."
+    ],
+    "answer": 2,
+    "explanation": "A Geiger-Müller (GM) tube connected to a counter clicks each time ionising radiation enters it.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.1-04",
+    "topic": "5.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "In which units is count rate measured?",
+    "options": [
+      "Counts per second or counts per minute",
+      "Joules",
+      "Metres per second",
+      "Newtons"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "That is the unit of energy.",
+      "That is the unit of speed.",
+      "That is the unit of force."
+    ],
+    "answer": 0,
+    "explanation": "Count rate is the number of counts recorded per unit time, in counts/s or counts/min.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.1-05",
+    "topic": "5.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A GM tube records a few counts per minute even with no source nearby. Why?",
+    "options": [
+      "The tube is broken.",
+      "Background radiation is always present.",
+      "The counter adds counts by itself.",
+      "Sound from the room is detected."
+    ],
+    "optionFeedback": [
+      "A working tube records background radiation.",
+      "Correct.",
+      "The counts come from real radiation.",
+      "A GM tube does not detect sound."
+    ],
+    "answer": 1,
+    "explanation": "Background radiation is all around us, so a detector always records some counts.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.1-06",
+    "topic": "5.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which group of people receives more background radiation than average?",
+    "options": [
+      "People who never use electricity",
+      "People who live in houses with radon from granite rocks, or who fly a lot",
+      "People who eat no food",
+      "People who live near the sea"
+    ],
+    "optionFeedback": [
+      "Electricity use does not change background.",
+      "Correct.",
+      "All food has tiny amounts, but this is not the main factor.",
+      "That is not a known factor."
+    ],
+    "answer": 1,
+    "explanation": "Radon from granite areas and cosmic rays at high altitude (on long flights) both increase the dose people receive.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.1-07",
+    "topic": "5.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Background count rate is 20 counts/min. With a source present, the count rate is 140 counts/min. What is the corrected count rate?",
+    "options": [
+      "160 counts/min",
+      "140 counts/min",
+      "7 counts/min",
+      "120 counts/min"
+    ],
+    "optionFeedback": [
+      "Subtract the background, do not add it.",
+      "This includes the background.",
+      "Dividing is not the rule.",
+      "Correct. 140 − 20 = 120 counts/min."
+    ],
+    "answer": 3,
+    "explanation": "Corrected count rate = measured − background = 140 − 20 = 120 counts/min.",
+    "difficulty": "easy",
+    "type": "calculation"
+  },
+  {
+    "id": "p-5.2.1-08",
+    "topic": "5.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why should background count be measured for several minutes and averaged?",
+    "options": [
+      "The detector needs to warm up.",
+      "Radioactive decay is random, so a longer count gives a more reliable average.",
+      "Background radiation only appears after a few minutes.",
+      "It makes the background bigger."
+    ],
+    "optionFeedback": [
+      "That is not the reason.",
+      "Correct.",
+      "It is always there.",
+      "The rate stays about the same."
+    ],
+    "answer": 1,
+    "explanation": "Because decay is random, the count varies from second to second. Counting for longer and averaging gives a more reliable value.",
+    "difficulty": "medium",
+    "type": "practical"
+  },
+  {
+    "id": "p-5.2.1-09",
+    "topic": "5.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "Why is a GM tube not good for detecting alpha particles?",
+    "options": [
+      "Alpha particles are too fast.",
+      "Alpha particles have no charge.",
+      "Most alpha particles cannot get through the window of the tube.",
+      "GM tubes only detect light."
+    ],
+    "optionFeedback": [
+      "Speed is not the reason.",
+      "They are charged (+2).",
+      "Correct.",
+      "They detect ionising radiation."
+    ],
+    "answer": 2,
+    "explanation": "Alpha particles are stopped very easily, so most cannot pass through the tube's window. A cloud chamber or spark counter is used instead.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.1-10",
+    "topic": "5.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "Which detector is suitable for alpha particles?",
+    "options": [
+      "A spark counter or a cloud chamber",
+      "A thick lead block",
+      "A voltmeter",
+      "A thermometer"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Lead stops radiation; it does not detect it.",
+      "A voltmeter does not detect radiation.",
+      "A thermometer does not detect radiation."
+    ],
+    "answer": 0,
+    "explanation": "Alpha particles are detected with a cloud chamber (short, thick tracks) or a spark counter (sparks between wires).",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.2-01",
+    "topic": "5.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is an alpha particle?",
+    "options": [
+      "A fast electron",
+      "An electromagnetic wave",
+      "A neutron",
+      "A helium nucleus: two protons and two neutrons"
+    ],
+    "optionFeedback": [
+      "That is a beta particle.",
+      "That is gamma radiation.",
+      "An alpha particle contains neutrons, but it is more than one.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "An alpha particle is a helium nucleus: 2 protons and 2 neutrons, with a charge of +2.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.2-02",
+    "topic": "5.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which radiation is stopped by a sheet of paper?",
+    "options": [
+      "Alpha",
+      "Beta",
+      "Gamma",
+      "All three"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Beta passes through paper.",
+      "Gamma passes through paper.",
+      "Only alpha is stopped by paper."
+    ],
+    "answer": 0,
+    "explanation": "Alpha is stopped by paper (or a few cm of air). Beta is stopped by a few mm of aluminium. Gamma is only reduced by thick lead or concrete.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.2-03",
+    "topic": "5.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which radiation is the most strongly ionising?",
+    "options": [
+      "Gamma",
+      "Beta",
+      "Alpha",
+      "They are all the same."
+    ],
+    "optionFeedback": [
+      "Gamma is the least ionising.",
+      "Beta is in the middle.",
+      "Correct.",
+      "Alpha is far more ionising."
+    ],
+    "answer": 2,
+    "explanation": "Alpha is the most ionising and the least penetrating. Gamma is the least ionising and the most penetrating.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.2-04",
+    "topic": "5.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is gamma radiation?",
+    "options": [
+      "A helium nucleus",
+      "A high-energy electromagnetic wave with no mass and no charge",
+      "A fast electron",
+      "A proton"
+    ],
+    "optionFeedback": [
+      "That is alpha.",
+      "Correct.",
+      "That is beta.",
+      "Gamma is not a particle with mass."
+    ],
+    "answer": 1,
+    "explanation": "Gamma radiation is a high-frequency electromagnetic wave. It has no mass and no charge.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.2-05",
+    "topic": "5.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which material is needed to greatly reduce gamma radiation?",
+    "options": [
+      "Several centimetres of lead or thick concrete",
+      "A sheet of paper",
+      "A few millimetres of aluminium",
+      "A thin layer of air"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Paper stops only alpha.",
+      "Aluminium stops beta, not gamma.",
+      "Gamma travels far through air."
+    ],
+    "answer": 0,
+    "explanation": "Gamma is very penetrating. Only thick lead or concrete reduces it greatly.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.2-06",
+    "topic": "5.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Is the emission of radiation from a radioactive nucleus predictable?",
+    "options": [
+      "Yes, each nucleus decays at a set time.",
+      "Yes, heating makes it happen at once.",
+      "Only for gamma emission",
+      "No, it is spontaneous and random."
+    ],
+    "optionFeedback": [
+      "Decay is random.",
+      "Heating has no effect.",
+      "All emission is random.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Emission is spontaneous (nothing triggers it) and random (you cannot say which nucleus will decay next, or when).",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.2-07",
+    "topic": "5.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Alpha, beta and gamma pass between two charged plates. Which is not deflected?",
+    "options": [
+      "Alpha",
+      "Beta",
+      "Gamma",
+      "None is deflected."
+    ],
+    "optionFeedback": [
+      "Alpha is charged, so it is deflected.",
+      "Beta is charged, so it is deflected.",
+      "Correct. Gamma has no charge.",
+      "Alpha and beta are deflected."
+    ],
+    "answer": 2,
+    "explanation": "Gamma rays have no charge, so electric and magnetic fields do not deflect them. Alpha and beta are charged and are deflected.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.2-08",
+    "topic": "5.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why is beta deflected much more than alpha in an electric field?",
+    "options": [
+      "Beta has a bigger charge.",
+      "Beta is much lighter.",
+      "Beta is slower.",
+      "Beta has no charge."
+    ],
+    "optionFeedback": [
+      "Alpha has charge +2; beta −1.",
+      "Correct. Its tiny mass means it is easily pushed off course.",
+      "That is not the main reason.",
+      "Beta is negatively charged."
+    ],
+    "answer": 1,
+    "explanation": "A beta particle has a much smaller mass than an alpha particle, so the force from the field changes its direction much more. They bend in opposite directions because their charges are opposite.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.2-09",
+    "topic": "5.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "Why is alpha radiation the most strongly ionising?",
+    "options": [
+      "It has the largest charge and is slow and heavy, so it interacts strongly with atoms it passes.",
+      "It has no charge.",
+      "It travels at the speed of light.",
+      "It is an electromagnetic wave."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Alpha has charge +2.",
+      "That is gamma.",
+      "That is gamma."
+    ],
+    "answer": 0,
+    "explanation": "Ionising effect depends on kinetic energy and charge. Alpha has a large charge (+2) and moves relatively slowly, so it collides with and ionises many atoms in a short distance.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.2-10",
+    "topic": "5.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "Why does gamma radiation travel far through materials?",
+    "options": [
+      "It has a large charge.",
+      "It is very heavy.",
+      "It has no charge, so it ionises weakly and loses energy slowly.",
+      "It is slowed down by air."
+    ],
+    "optionFeedback": [
+      "Gamma has no charge.",
+      "Gamma has no mass.",
+      "Correct.",
+      "It is hardly slowed at all."
+    ],
+    "answer": 2,
+    "explanation": "Gamma has no charge, so it interacts weakly with atoms and loses its energy slowly. That is why it is so penetrating.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.3-01",
+    "topic": "5.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What does \"radioactive decay is random\" mean?",
+    "options": [
+      "Every nucleus decays at the same time.",
+      "You cannot predict which nucleus will decay next, or when.",
+      "Decay happens only when heated.",
+      "Decay always takes exactly one year."
+    ],
+    "optionFeedback": [
+      "They decay at different, unpredictable times.",
+      "Correct.",
+      "Temperature has no effect.",
+      "There is no fixed time for each nucleus."
+    ],
+    "answer": 1,
+    "explanation": "Radioactive decay is random: there is no way to tell which unstable nucleus will decay next, or when.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.3-02",
+    "topic": "5.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which types of decay change a nucleus into a different element?",
+    "options": [
+      "Gamma only",
+      "Alpha and gamma",
+      "None of them",
+      "Alpha and beta"
+    ],
+    "optionFeedback": [
+      "Gamma does not change the element.",
+      "Gamma does not change the element.",
+      "Alpha and beta do change the element.",
+      "Correct. They change the number of protons."
+    ],
+    "answer": 3,
+    "explanation": "Alpha and beta decay change the number of protons, so the element changes. Gamma emission only releases energy.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.3-03",
+    "topic": "5.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What happens to a nucleus when it emits a gamma ray?",
+    "options": [
+      "It loses energy but stays the same element.",
+      "It becomes a different element.",
+      "It loses two protons.",
+      "It gains a neutron."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "The proton number does not change.",
+      "That is alpha decay.",
+      "Gamma emission does not change particles."
+    ],
+    "answer": 0,
+    "explanation": "A gamma ray carries energy away. The numbers of protons and neutrons do not change, so it is the same element.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.3-04",
+    "topic": "5.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why does radioactive decay happen?",
+    "options": [
+      "Someone switches it on.",
+      "The nucleus is stable.",
+      "The nucleus is unstable and emits radiation to become more stable.",
+      "The atom is too cold."
+    ],
+    "optionFeedback": [
+      "It is spontaneous.",
+      "Stable nuclei do not decay.",
+      "Correct.",
+      "Temperature does not cause decay."
+    ],
+    "answer": 2,
+    "explanation": "Unstable nuclei decay spontaneously, giving out alpha, beta or gamma radiation, and become more stable.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.3-05",
+    "topic": "5.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Can heating a radioactive source make it decay faster?",
+    "options": [
+      "Yes, it decays twice as fast.",
+      "No, decay is spontaneous and is not affected by temperature or pressure.",
+      "Yes, but only for alpha sources.",
+      "Only if it is heated above 1000 °C"
+    ],
+    "optionFeedback": [
+      "Heating has no effect on decay.",
+      "Correct.",
+      "No type is affected.",
+      "Even then, it has no effect."
+    ],
+    "answer": 1,
+    "explanation": "Radioactive decay is spontaneous. It is not affected by temperature, pressure or chemical reactions.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.3-06",
+    "topic": "5.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Uranium-238 (A = 238, Z = 92) decays by alpha emission. What are A and Z of the new nucleus?",
+    "options": [
+      "A = 234, Z = 90",
+      "A = 238, Z = 91",
+      "A = 236, Z = 90",
+      "A = 234, Z = 92"
+    ],
+    "optionFeedback": [
+      "Correct. A falls by 4, Z falls by 2.",
+      "That would be beta decay.",
+      "A falls by 4, not 2.",
+      "Z also falls by 2."
+    ],
+    "answer": 0,
+    "explanation": "In alpha decay, the nucleus loses 2 protons and 2 neutrons: A goes down by 4 and Z goes down by 2. 238 − 4 = 234; 92 − 2 = 90 (thorium).",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-5.2.3-07",
+    "topic": "5.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Carbon-14 (A = 14, Z = 6) decays by beta emission. What are A and Z of the new nucleus?",
+    "options": [
+      "A = 10, Z = 4",
+      "A = 14, Z = 5",
+      "A = 13, Z = 7",
+      "A = 14, Z = 7"
+    ],
+    "optionFeedback": [
+      "That would be alpha decay.",
+      "Z goes up in beta decay, not down.",
+      "A does not change in beta decay.",
+      "Correct. A stays the same; Z goes up by 1."
+    ],
+    "answer": 3,
+    "explanation": "In beta decay, A stays the same and Z goes up by 1: A = 14, Z = 7 (nitrogen).",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-5.2.3-08",
+    "topic": "5.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "In a nuclear decay equation, what must balance?",
+    "options": [
+      "Only the element symbols",
+      "The total of the top numbers and the total of the bottom numbers on each side",
+      "Only the number of electrons",
+      "Nothing needs to balance."
+    ],
+    "optionFeedback": [
+      "The symbols change in alpha and beta decay.",
+      "Correct.",
+      "The equation balances nucleon and proton numbers.",
+      "The nucleon and proton numbers are conserved."
+    ],
+    "answer": 1,
+    "explanation": "The top numbers (nucleon numbers) add up to the same on both sides, and so do the bottom numbers (proton numbers or charge).",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.3-09",
+    "topic": "5.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "In beta decay, what happens inside the nucleus?",
+    "options": [
+      "A proton changes into a neutron and an electron.",
+      "Two protons and two neutrons leave.",
+      "A neutron changes into a proton and an electron, and the electron is emitted.",
+      "An electron falls into the nucleus."
+    ],
+    "optionFeedback": [
+      "It is a neutron that changes.",
+      "That is alpha decay.",
+      "Correct.",
+      "The electron is emitted, not absorbed."
+    ],
+    "answer": 2,
+    "explanation": "In beta decay, a neutron changes into a proton and an electron. The fast electron is emitted as the beta particle, so Z goes up by 1.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.3-10",
+    "topic": "5.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "Why do some isotopes decay by beta emission?",
+    "options": [
+      "They have too many neutrons compared with protons.",
+      "They have too few neutrons.",
+      "They have no protons.",
+      "They are too cold."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Then a different process occurs.",
+      "Every nucleus with an element name has protons.",
+      "Temperature does not matter."
+    ],
+    "answer": 0,
+    "explanation": "Isotopes with an excess of neutrons are unstable. Beta decay turns a neutron into a proton, making the nucleus more stable. Very heavy nuclei often decay by alpha emission.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.4-01",
+    "topic": "5.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is the half-life of a radioactive isotope?",
+    "options": [
+      "Half the time it takes for all the nuclei to decay",
+      "The time for its mass to double",
+      "The time for half the nuclei of the isotope in a sample to decay",
+      "The time for one nucleus to decay"
+    ],
+    "optionFeedback": [
+      "All the nuclei never decay at a set time.",
+      "Its mass of that isotope falls, not doubles.",
+      "Correct.",
+      "Single decays are random."
+    ],
+    "answer": 2,
+    "explanation": "The half-life is the time taken for half the nuclei of that isotope in any sample to decay.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.4-02",
+    "topic": "5.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A source has a count rate of 800 counts/min. Its half-life is 3 hours. What is the count rate after 9 hours?",
+    "options": [
+      "267 counts/min",
+      "100 counts/min",
+      "200 counts/min",
+      "0 counts/min"
+    ],
+    "optionFeedback": [
+      "Divide by 2 three times, not by 3.",
+      "Correct. 9 h is 3 half-lives: 800, 400, 200, 100.",
+      "That is after 6 hours.",
+      "It halves; it does not drop to zero."
+    ],
+    "answer": 1,
+    "explanation": "9 ÷ 3 = 3 half-lives. 800, then 400, then 200, then 100 counts/min.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-5.2.4-03",
+    "topic": "5.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A sample contains 64 g of a radioactive isotope with a half-life of 2 days. How much of the isotope is left after 8 days?",
+    "options": [
+      "32 g",
+      "16 g",
+      "8 g",
+      "4 g"
+    ],
+    "optionFeedback": [
+      "That is after only 2 days.",
+      "That is after 4 days.",
+      "That is after 6 days.",
+      "Correct. 8 days is 4 half-lives: 64, 32, 16, 8, 4."
+    ],
+    "answer": 3,
+    "explanation": "8 ÷ 2 = 4 half-lives. 64 g halves 4 times: 32, 16, 8, 4 g.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-5.2.4-04",
+    "topic": "5.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "The count rate of a source falls from 400 to 50 counts/min in 30 minutes. What is its half-life?",
+    "options": [
+      "15 min",
+      "10 min",
+      "30 min",
+      "7.5 min"
+    ],
+    "optionFeedback": [
+      "Count the halvings: 400, 200, 100, 50 is 3 halvings.",
+      "Correct. 3 halvings in 30 min gives 10 min each.",
+      "That is the total time, not one half-life.",
+      "That would need 4 halvings."
+    ],
+    "answer": 1,
+    "explanation": "400, then 200, then 100, then 50 is 3 half-lives. Half-life = 30 ÷ 3 = 10 min.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-5.2.4-05",
+    "topic": "5.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "On a decay curve, how do you find the half-life?",
+    "options": [
+      "Measure the steepness at the start.",
+      "Read the time where the curve meets the time axis.",
+      "Find the time for the count rate to fall to half of any starting value.",
+      "Read the highest count rate."
+    ],
+    "optionFeedback": [
+      "That gives a rate, not the half-life.",
+      "The curve never quite reaches zero.",
+      "Correct.",
+      "That is only the starting value."
+    ],
+    "answer": 2,
+    "explanation": "Pick any count rate, find when it has fallen to half that value, and read off the time taken. Repeat and average for accuracy.",
+    "difficulty": "easy",
+    "type": "diagram"
+  },
+  {
+    "id": "p-5.2.4-06",
+    "topic": "5.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why will a radioactive sample never quite reach zero activity?",
+    "options": [
+      "Each half-life, only half of the remaining nuclei decay, so some are always left.",
+      "The nuclei repair themselves.",
+      "Radioactivity grows back after it falls.",
+      "Background radiation adds nuclei."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Decayed nuclei do not change back.",
+      "It keeps falling.",
+      "Background does not add nuclei to the sample."
+    ],
+    "answer": 0,
+    "explanation": "Each half-life halves what is left. Halving again and again gets closer and closer to zero but, in theory, never reaches it.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.4-07",
+    "topic": "5.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Which source is best for a smoke alarm?",
+    "options": [
+      "A gamma source with a half-life of 6 hours",
+      "A beta source with a half-life of 2 days",
+      "An alpha source with a long half-life",
+      "An alpha source with a half-life of 1 minute"
+    ],
+    "optionFeedback": [
+      "Gamma ionises weakly, and it would not last.",
+      "It would need replacing very often.",
+      "Correct. Alpha ionises the air strongly and is easily stopped.",
+      "It would stop working almost at once."
+    ],
+    "answer": 2,
+    "explanation": "Smoke alarms use an alpha source (americium-241): strongly ionising, stopped by a few cm of air so safe, and with a long half-life so it lasts for years.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.4-08",
+    "topic": "5.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why do medical tracers injected into the body use a gamma emitter with a short half-life?",
+    "options": [
+      "Gamma can be detected outside the body, and a short half-life means little activity stays in the body.",
+      "Gamma is stopped by skin, so it is safe.",
+      "A short half-life makes the tracer last for years.",
+      "Gamma is the most ionising."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Gamma passes through the body.",
+      "It means the opposite.",
+      "It is the least ionising."
+    ],
+    "answer": 0,
+    "explanation": "Gamma passes out of the body to the detector and is weakly ionising. A short half-life (a few hours) means the patient is exposed for only a short time.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.4-09",
+    "topic": "5.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "Background is 20 counts/min. Measured count rates are 340 counts/min at 0 min and 100 counts/min at 24 min. What is the half-life?",
+    "options": [
+      "8 min",
+      "12 min",
+      "6 min",
+      "24 min"
+    ],
+    "optionFeedback": [
+      "That would need 3 halvings in 24 min. Subtract the background first: 320 to 80 is 2 halvings.",
+      "Correct. Corrected rates 320 to 80 is 2 halvings in 24 min.",
+      "That would need 4 halvings.",
+      "That is the total time."
+    ],
+    "answer": 1,
+    "explanation": "Subtract the background first: 340 − 20 = 320 and 100 − 20 = 80 counts/min. 320, then 160, then 80 is 2 half-lives in 24 min, so the half-life is 12 min.",
+    "difficulty": "hard",
+    "type": "calculation"
+  },
+  {
+    "id": "p-5.2.4-10",
+    "topic": "5.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "Why must the background count be subtracted before finding a half-life from measurements?",
+    "options": [
+      "Background radiation decays twice as fast.",
+      "The detector cannot measure background.",
+      "Background makes the source decay faster.",
+      "Background does not halve, so leaving it in gives the wrong half-life."
+    ],
+    "optionFeedback": [
+      "Background stays about the same.",
+      "It records background along with the source.",
+      "It does not affect decay.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Only the source's count rate halves each half-life. Background stays roughly constant, so it must be taken away from each reading first.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.4-11",
+    "topic": "5.2.4",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel"
+    ],
+    "question": "Living wood has a carbon-14 activity of 16 counts/min per gram. An old wooden tool has 4 counts/min per gram. The half-life of carbon-14 is 5700 years. How old is the tool?",
+    "options": [
+      "11 400 years",
+      "5700 years",
+      "22 800 years",
+      "2850 years"
+    ],
+    "optionFeedback": [
+      "Correct. 16, 8, 4 is 2 half-lives: 2 × 5700.",
+      "That is one half-life, which would leave 8 counts/min.",
+      "That would be 4 half-lives.",
+      "That is half a half-life."
+    ],
+    "answer": 0,
+    "explanation": "16, then 8, then 4 is 2 half-lives. Age = 2 × 5700 = 11 400 years.",
+    "difficulty": "hard",
+    "type": "calculation"
+  },
+  {
+    "id": "p-5.2.5-01",
+    "topic": "5.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which is an effect of too much ionising radiation on the body?",
+    "options": [
+      "Better eyesight",
+      "Stronger bones",
+      "Cell death, mutations and cancer",
+      "Faster healing"
+    ],
+    "optionFeedback": [
+      "Radiation does not improve the body.",
+      "Radiation does not do this.",
+      "Correct.",
+      "It damages cells."
+    ],
+    "answer": 2,
+    "explanation": "Ionising radiation can kill cells, cause mutations (changes to DNA) and lead to cancer.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.5-02",
+    "topic": "5.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How should a radioactive source be moved in a school laboratory?",
+    "options": [
+      "With long-handled tongs, held away from the body",
+      "Picked up with bare hands",
+      "In a pocket",
+      "Thrown to another person"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Never handle sources directly.",
+      "Never carry a source close to the body.",
+      "This is unsafe."
+    ],
+    "answer": 0,
+    "explanation": "Use long tongs, keep the source pointing away from people, and hold it at arm's length.",
+    "difficulty": "easy",
+    "type": "practical"
+  },
+  {
+    "id": "p-5.2.5-03",
+    "topic": "5.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How should radioactive sources be stored?",
+    "options": [
+      "In an open drawer",
+      "On a sunny windowsill",
+      "In a cardboard box",
+      "In a labelled, lead-lined box, locked away"
+    ],
+    "optionFeedback": [
+      "They must be shielded and secure.",
+      "They must be shielded and locked away.",
+      "Cardboard does not shield gamma.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Sources are kept in lead-lined boxes, labelled with the radiation symbol and locked in a secure store.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.5-04",
+    "topic": "5.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What does a film badge worn by a hospital radiographer do?",
+    "options": [
+      "Stops radiation from reaching the body",
+      "Measures how much radiation the worker has been exposed to",
+      "Makes the worker immune to radiation",
+      "Detects only sound"
+    ],
+    "optionFeedback": [
+      "A badge does not protect the body.",
+      "Correct.",
+      "Nothing gives immunity.",
+      "It detects radiation."
+    ],
+    "answer": 1,
+    "explanation": "A film badge (dosimeter) records the dose of radiation received, so exposure can be checked and kept within safe limits.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.5-05",
+    "topic": "5.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why is an alpha source very dangerous if it is swallowed?",
+    "options": [
+      "Alpha is strongly ionising, and all its energy is absorbed by nearby cells.",
+      "Alpha passes straight through the body.",
+      "Alpha is an electromagnetic wave.",
+      "Alpha is harmless inside the body."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Alpha is stopped within a very short distance.",
+      "Alpha is a particle.",
+      "It is very harmful inside."
+    ],
+    "answer": 0,
+    "explanation": "Outside the body, alpha is stopped by the skin. Inside, it is strongly ionising and all its energy goes into nearby cells, causing serious damage.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.5-06",
+    "topic": "5.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why should a radioactive source never be pointed at a person?",
+    "options": [
+      "It would make the source decay faster.",
+      "It would stop the radiation.",
+      "The radiation could damage their cells.",
+      "It would make the person radioactive for ever."
+    ],
+    "optionFeedback": [
+      "Pointing does not change decay.",
+      "It would expose the person to radiation.",
+      "Correct.",
+      "Exposure to radiation does not make you radioactive."
+    ],
+    "answer": 2,
+    "explanation": "Pointing a source at someone exposes them to ionising radiation, which can damage their cells.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.5-07",
+    "topic": "5.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why do workers stand behind a lead screen when X-rays or gamma rays are used?",
+    "options": [
+      "Lead absorbs much of the radiation, reducing their exposure.",
+      "Lead makes the radiation stronger.",
+      "Lead reflects the radiation back at the patient.",
+      "Lead is light and easy to move."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Lead absorbs it.",
+      "Lead mainly absorbs it.",
+      "Lead is heavy; it is used because it absorbs radiation."
+    ],
+    "answer": 0,
+    "explanation": "Lead is very dense and absorbs much of the X-ray and gamma radiation, so people behind it receive a much smaller dose.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.5-08",
+    "topic": "5.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Which three ways reduce a person's exposure to radiation?",
+    "options": [
+      "More time, less distance, no shielding",
+      "Less time, more distance, and shielding",
+      "Heating the source, cooling it, shaking it",
+      "Wearing white clothes, standing in sunlight, drinking water"
+    ],
+    "optionFeedback": [
+      "These all increase exposure.",
+      "Correct.",
+      "These do not change the radiation.",
+      "These do not protect from ionising radiation."
+    ],
+    "answer": 1,
+    "explanation": "Spend less time near the source, keep a greater distance from it, and use shielding such as lead.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.5-09",
+    "topic": "5.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why does keeping a greater distance from a source reduce the dose?",
+    "options": [
+      "The source decays faster.",
+      "Radiation becomes more ionising far away.",
+      "The radiation spreads out, and some is absorbed by the air, so less reaches you.",
+      "Radiation only travels a few centimetres."
+    ],
+    "optionFeedback": [
+      "Distance does not affect decay.",
+      "It does not.",
+      "Correct.",
+      "Gamma travels a long way."
+    ],
+    "answer": 2,
+    "explanation": "Radiation spreads out as it travels, and air absorbs alpha and some beta, so a bigger distance means a smaller dose.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-5.2.5-10",
+    "topic": "5.2.5",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A worker must handle a source for a task. Which plan gives the lowest dose?",
+    "options": [
+      "Work slowly and carefully next to the unshielded source",
+      "Use long tongs, work quickly, and stand behind a lead screen",
+      "Hold the source in gloved hands for a long time",
+      "Stand close but look away from the source"
+    ],
+    "optionFeedback": [
+      "More time and no shielding increase the dose.",
+      "Correct. Less time, more distance, shielding.",
+      "Gloves do not stop gamma, and the time is long.",
+      "Looking away does not reduce the dose."
+    ],
+    "answer": 1,
+    "explanation": "The dose is lowest when time is short, distance is large and shielding is used.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.1-01",
+    "topic": "6.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What causes day and night on Earth?",
+    "options": [
+      "The Earth orbiting the Sun",
+      "The Moon blocking the Sun",
+      "The Sun moving round the Earth",
+      "The Earth spinning on its axis about once every 24 hours"
+    ],
+    "optionFeedback": [
+      "That takes a year and causes the seasons' cycle.",
+      "That is an eclipse, which is rare.",
+      "The Sun only appears to move.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "The Earth rotates on its axis about once every 24 hours. The half facing the Sun has day; the half facing away has night.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.1-02",
+    "topic": "6.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "About how long does the Earth take to orbit the Sun once?",
+    "options": [
+      "24 hours",
+      "365 days",
+      "1 month",
+      "100 years"
+    ],
+    "optionFeedback": [
+      "That is one rotation (a day).",
+      "Correct.",
+      "That is roughly the Moon's orbit.",
+      "One orbit takes one year."
+    ],
+    "answer": 1,
+    "explanation": "The Earth orbits the Sun once in about 365 days: one year.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.1-03",
+    "topic": "6.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What causes the seasons on Earth?",
+    "options": [
+      "The Earth's tilted axis, so each hemisphere leans towards the Sun for part of the year",
+      "The Earth being much closer to the Sun in summer",
+      "The Moon's orbit",
+      "The Sun getting hotter and cooler"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Distance is not the main cause.",
+      "The Moon does not cause seasons.",
+      "The Sun's output is nearly constant."
+    ],
+    "answer": 0,
+    "explanation": "The Earth's axis is tilted. When a hemisphere leans towards the Sun, it has longer days and more concentrated sunlight: summer.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.1-04",
+    "topic": "6.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why does the Moon show phases?",
+    "options": [
+      "The Earth's shadow covers different amounts of it every night.",
+      "The Moon gives out different amounts of light.",
+      "As it orbits, we see different amounts of its sunlit half.",
+      "Clouds hide part of it."
+    ],
+    "optionFeedback": [
+      "That is an eclipse, which is rare.",
+      "The Moon does not make its own light.",
+      "Correct.",
+      "Phases happen whatever the weather."
+    ],
+    "answer": 2,
+    "explanation": "Half the Moon is always lit by the Sun. As it orbits the Earth over about a month, we see more or less of that lit half.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.1-05",
+    "topic": "6.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "The Sun is 1.5 × 10¹¹ m from the Earth. Light travels at 3.0 × 10⁸ m/s. How long does sunlight take to reach the Earth?",
+    "options": [
+      "50 s",
+      "4.5 × 10¹⁹ s",
+      "0.002 s",
+      "500 s"
+    ],
+    "optionFeedback": [
+      "Check the powers of ten: 10¹¹ ÷ 10⁸ = 10³.",
+      "This multiplies instead of dividing.",
+      "This divides the wrong way.",
+      "Correct. (1.5 × 10¹¹) ÷ (3.0 × 10⁸) = 500 s."
+    ],
+    "answer": 3,
+    "explanation": "time = distance ÷ speed = (1.5 × 10¹¹) ÷ (3.0 × 10⁸) = 500 s, just over 8 minutes.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-6.1.1-06",
+    "topic": "6.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "About how long does the Moon take to orbit the Earth?",
+    "options": [
+      "One day",
+      "About one month",
+      "One year",
+      "One hour"
+    ],
+    "optionFeedback": [
+      "That is the Earth's rotation.",
+      "Correct.",
+      "That is the Earth's orbit of the Sun.",
+      "Far too short."
+    ],
+    "answer": 1,
+    "explanation": "The Moon orbits the Earth about once a month (about 27 days).",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.1-07",
+    "topic": "6.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What is the shape of the Earth's orbit around the Sun?",
+    "options": [
+      "An ellipse that is almost a circle",
+      "A very stretched ellipse",
+      "A straight line",
+      "A square"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "It is very nearly circular.",
+      "An orbit goes round.",
+      "Orbits are smooth curves."
+    ],
+    "answer": 0,
+    "explanation": "The Earth's orbit is an ellipse, but so close to a circle that we usually treat it as circular.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.1-08",
+    "topic": "6.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A planet orbits a star at a radius of 2.0 × 10¹¹ m with a period of 4.0 × 10⁷ s. What is its average orbital speed?",
+    "options": [
+      "5.0 × 10³ m/s",
+      "3.1 × 10⁴ m/s",
+      "1.6 × 10³ m/s",
+      "5.0 × 10¹⁸ m/s"
+    ],
+    "optionFeedback": [
+      "This leaves out 2π.",
+      "Correct. v = 2π × 2.0 × 10¹¹ ÷ 4.0 × 10⁷ = 3.1 × 10⁴ m/s.",
+      "Check the formula: v = 2πr ÷ T.",
+      "This multiplies instead of dividing."
+    ],
+    "answer": 1,
+    "explanation": "v = 2πr ÷ T = (2 × π × 2.0 × 10¹¹) ÷ (4.0 × 10⁷) = 1.26 × 10¹² ÷ 4.0 × 10⁷ = 3.1 × 10⁴ m/s.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-6.1.1-09",
+    "topic": "6.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "The Moon orbits at a radius of 3.8 × 10⁸ m at a speed of 1.0 × 10³ m/s. What is its orbital period?",
+    "options": [
+      "3.8 × 10⁵ s",
+      "6.1 × 10⁴ s",
+      "2.4 × 10⁶ s",
+      "2.4 × 10¹² s"
+    ],
+    "optionFeedback": [
+      "This leaves out 2π.",
+      "Check the formula: T = 2πr ÷ v.",
+      "Correct. T = 2π × 3.8 × 10⁸ ÷ 1.0 × 10³ = 2.4 × 10⁶ s.",
+      "This multiplies by v instead of dividing."
+    ],
+    "answer": 2,
+    "explanation": "T = 2πr ÷ v = (2 × π × 3.8 × 10⁸) ÷ (1.0 × 10³) = 2.4 × 10⁶ s, about 28 days.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-6.1.1-10",
+    "topic": "6.1.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "In v = 2πr ÷ T, what must the units of r and T be to give v in m/s?",
+    "options": [
+      "r in km and T in days",
+      "r in m and T in hours",
+      "r in cm and T in s",
+      "r in m and T in s"
+    ],
+    "optionFeedback": [
+      "These give km/day.",
+      "These give m/h.",
+      "These give cm/s.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "For m/s, use the radius in metres and the period in seconds. Convert days to seconds first (× 24 × 60 × 60).",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.2-01",
+    "topic": "6.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How many planets are in the Solar System?",
+    "options": [
+      "Six",
+      "Nine",
+      "Eight",
+      "Ten"
+    ],
+    "optionFeedback": [
+      "There are eight.",
+      "Pluto is now a dwarf planet.",
+      "Correct.",
+      "There are eight."
+    ],
+    "answer": 2,
+    "explanation": "There are eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.2-02",
+    "topic": "6.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Earth",
+      "Mars"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Venus is second.",
+      "Earth is third.",
+      "Mars is fourth."
+    ],
+    "answer": 0,
+    "explanation": "In order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.2-03",
+    "topic": "6.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What force keeps the planets in orbit around the Sun?",
+    "options": [
+      "Magnetism",
+      "The Sun's gravitational attraction",
+      "Air resistance",
+      "Friction"
+    ],
+    "optionFeedback": [
+      "Magnetism does not hold the planets in orbit.",
+      "Correct.",
+      "There is no air in space.",
+      "There is nothing to give friction in space."
+    ],
+    "answer": 1,
+    "explanation": "The Sun's gravitational attraction pulls each planet towards it, keeping it in orbit.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.2-04",
+    "topic": "6.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What does the gravitational field strength at a planet's surface depend on?",
+    "options": [
+      "The planet's distance from the Sun",
+      "The colour of the planet",
+      "The number of moons",
+      "The planet's mass"
+    ],
+    "optionFeedback": [
+      "That does not decide surface gravity.",
+      "Colour has no effect.",
+      "Moons do not set surface gravity.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Surface gravity depends on the planet's mass (and size). A more massive planet pulls harder.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.2-05",
+    "topic": "6.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Neptune is about 4.5 × 10¹² m from the Sun. How long does sunlight take to reach it? (speed of light = 3.0 × 10⁸ m/s)",
+    "options": [
+      "1.5 × 10⁴ s",
+      "1.5 × 10⁵ s",
+      "1.35 × 10²¹ s",
+      "6.7 × 10⁻⁵ s"
+    ],
+    "optionFeedback": [
+      "Correct. (4.5 × 10¹²) ÷ (3.0 × 10⁸) = 1.5 × 10⁴ s, about 4 hours.",
+      "Check the powers of ten: 10¹² ÷ 10⁸ = 10⁴.",
+      "This multiplies instead of dividing.",
+      "This divides the wrong way."
+    ],
+    "answer": 0,
+    "explanation": "time = distance ÷ speed = (4.5 × 10¹²) ÷ (3.0 × 10⁸) = 1.5 × 10⁴ s (about 4 hours).",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-6.1.2-06",
+    "topic": "6.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "core",
+      "extended"
+    ],
+    "question": "Why are the four inner planets small and rocky?",
+    "options": [
+      "Near the young Sun it was hot, so only rock and metal could stay solid and clump together.",
+      "They formed after the outer planets.",
+      "They lost their rock to the Sun.",
+      "Gas is heavier than rock."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "The order of forming is not the reason.",
+      "That is not the accretion model.",
+      "Gas is much less dense."
+    ],
+    "answer": 0,
+    "explanation": "In the accretion disc, it was hot near the Sun. Only rock and metal could be solid there, so the inner planets formed small and rocky.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.2-07",
+    "topic": "6.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "How does a planet's orbital speed change with its distance from the Sun?",
+    "options": [
+      "It increases.",
+      "It stays the same.",
+      "It decreases.",
+      "It is zero for the outer planets."
+    ],
+    "optionFeedback": [
+      "Further planets move more slowly.",
+      "It changes with distance.",
+      "Correct. The Sun's gravity is weaker further out.",
+      "They still move, just more slowly."
+    ],
+    "answer": 2,
+    "explanation": "The Sun's gravitational field gets weaker with distance, so planets further out move more slowly in their orbits.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.2-08",
+    "topic": "6.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Planetary data shows Venus is hotter than Mercury, even though Mercury is closer to the Sun. What is the explanation?",
+    "options": [
+      "Venus is bigger.",
+      "Venus spins faster.",
+      "Mercury reflects all its sunlight.",
+      "Venus has a thick carbon dioxide atmosphere that traps heat."
+    ],
+    "optionFeedback": [
+      "Size is not the main reason.",
+      "Spin is not the main reason.",
+      "That is not the explanation.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "Surface temperature generally falls with distance from the Sun, but Venus's thick CO₂ atmosphere traps energy, making it the hottest planet.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.2-09",
+    "topic": "6.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "Where is the Sun in the elliptical orbit of a comet?",
+    "options": [
+      "At the centre of the ellipse",
+      "Off-centre, near one end of the ellipse",
+      "Outside the orbit",
+      "Moving round the comet"
+    ],
+    "optionFeedback": [
+      "The Sun is off-centre.",
+      "Correct.",
+      "The Sun is inside the orbit.",
+      "The comet orbits the Sun."
+    ],
+    "answer": 1,
+    "explanation": "In an elliptical orbit, the Sun is not at the centre but at a point off to one side, near one end.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.1.2-10",
+    "topic": "6.1.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "A comet moves towards the Sun in its elliptical orbit. What happens to its speed, and why?",
+    "options": [
+      "It slows down, because gravity is weaker near the Sun.",
+      "It stays the same, because energy is conserved.",
+      "It speeds up, because its gravitational potential energy decreases and its kinetic energy increases.",
+      "It speeds up, because it gains mass."
+    ],
+    "optionFeedback": [
+      "Gravity is stronger near the Sun.",
+      "Energy is conserved, but it changes between stores.",
+      "Correct.",
+      "Its mass does not change."
+    ],
+    "answer": 2,
+    "explanation": "As it falls towards the Sun, gravitational potential energy changes into kinetic energy. The total energy is conserved, so it moves faster.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.1-01",
+    "topic": "6.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What kind of star is the Sun?",
+    "options": [
+      "A white dwarf",
+      "A very large red supergiant",
+      "A medium-sized star",
+      "A planet"
+    ],
+    "optionFeedback": [
+      "The Sun is still a stable star.",
+      "The Sun is medium-sized.",
+      "Correct.",
+      "The Sun is a star."
+    ],
+    "answer": 2,
+    "explanation": "The Sun is a medium-sized star.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.1-02",
+    "topic": "6.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is the Sun mostly made of?",
+    "options": [
+      "Iron and nickel",
+      "Oxygen and carbon",
+      "Rock",
+      "Hydrogen and helium"
+    ],
+    "optionFeedback": [
+      "These are minor.",
+      "These are minor.",
+      "The Sun is a ball of gas.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "The Sun is mostly hydrogen (about three quarters) and helium (about one quarter).",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.1-03",
+    "topic": "6.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "In which parts of the electromagnetic spectrum does the Sun radiate most of its energy?",
+    "options": [
+      "Radio waves, microwaves and X-rays",
+      "Infrared, visible light and ultraviolet",
+      "Gamma rays only",
+      "Sound and light"
+    ],
+    "optionFeedback": [
+      "These are only small parts.",
+      "Correct.",
+      "Gamma is a tiny part.",
+      "Sound cannot travel through space."
+    ],
+    "answer": 1,
+    "explanation": "Most of the Sun's energy is radiated as infrared, visible light and ultraviolet.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.1-04",
+    "topic": "6.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Why does the Sun look much bigger and brighter than other stars?",
+    "options": [
+      "It is the biggest star in the Universe.",
+      "It is much closer to us.",
+      "Other stars are not real stars.",
+      "It is the only star that gives out light."
+    ],
+    "optionFeedback": [
+      "It is a medium-sized star.",
+      "Correct.",
+      "They are stars like the Sun.",
+      "All stars give out light."
+    ],
+    "answer": 1,
+    "explanation": "The Sun is an ordinary medium-sized star. It looks bigger and brighter only because it is so much closer.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.1-05",
+    "topic": "6.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which radiation from the Sun mostly warms the Earth's surface and our skin?",
+    "options": [
+      "Gamma",
+      "Radio waves",
+      "Infrared",
+      "X-rays"
+    ],
+    "optionFeedback": [
+      "Very little gamma reaches us.",
+      "These carry little energy from the Sun.",
+      "Correct.",
+      "The atmosphere absorbs these."
+    ],
+    "answer": 2,
+    "explanation": "Infrared radiation from the Sun is what we feel as warmth.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.1-06",
+    "topic": "6.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How does energy from the Sun reach the Earth?",
+    "options": [
+      "As electromagnetic radiation through the vacuum of space",
+      "By conduction through space",
+      "By convection currents in space",
+      "As sound waves"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Space is a vacuum; conduction needs particles.",
+      "Convection needs a fluid.",
+      "Sound cannot travel through a vacuum."
+    ],
+    "answer": 0,
+    "explanation": "The Sun's energy travels through space as electromagnetic radiation, which needs no medium.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.1-07",
+    "topic": "6.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What powers stars?",
+    "options": [
+      "Nuclear reactions that release energy",
+      "Burning coal and oil",
+      "Electricity from lightning",
+      "Chemical batteries"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "There is no burning in stars.",
+      "That is not the source.",
+      "Stars are powered by nuclear reactions."
+    ],
+    "answer": 0,
+    "explanation": "Stars are powered by nuclear reactions that release energy.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.1-08",
+    "topic": "6.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What reaction happens in the core of a stable star like the Sun?",
+    "options": [
+      "Fission of uranium",
+      "Hydrogen burning in oxygen",
+      "Alpha decay of helium",
+      "Fusion of hydrogen nuclei into helium"
+    ],
+    "optionFeedback": [
+      "That is used in power stations, not stars.",
+      "There is no burning.",
+      "Helium is stable.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "In stable stars, hydrogen nuclei fuse to form helium, releasing a large amount of energy.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.1-09",
+    "topic": "6.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why does fusion only happen in the core of a star, where it is extremely hot and dense?",
+    "options": [
+      "Nuclei are positive and repel, so they must move very fast and be close together to fuse.",
+      "Fusion needs oxygen, which is only in the core.",
+      "Fusion needs a magnetic field.",
+      "Fusion only happens in the dark."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "Fusion does not need oxygen.",
+      "That is not the reason.",
+      "Light has nothing to do with it."
+    ],
+    "answer": 0,
+    "explanation": "Nuclei are positively charged and repel each other. Only at very high temperature and pressure do they move fast enough and come close enough to fuse.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.1-10",
+    "topic": "6.2.1",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "In fusion in the Sun, where does the released energy come from?",
+    "options": [
+      "From burning hydrogen gas",
+      "From a small amount of mass being changed into energy",
+      "From the Sun's magnetic field",
+      "From radioactive decay of carbon"
+    ],
+    "optionFeedback": [
+      "There is no burning.",
+      "Correct.",
+      "That is not the source.",
+      "The energy comes from fusion."
+    ],
+    "answer": 1,
+    "explanation": "In each fusion reaction, a tiny amount of mass is converted into a large amount of energy.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.2-01",
+    "topic": "6.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is a galaxy?",
+    "options": [
+      "A single very bright star",
+      "A planet with many moons",
+      "A huge group of many billions of stars held together by gravity",
+      "A cloud of dust inside the Solar System"
+    ],
+    "optionFeedback": [
+      "A galaxy contains many stars.",
+      "That is not a galaxy.",
+      "Correct.",
+      "That is not a galaxy."
+    ],
+    "answer": 2,
+    "explanation": "A galaxy is made up of many billions of stars. The Sun is one star in the Milky Way galaxy.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.2-02",
+    "topic": "6.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which galaxy is the Sun in?",
+    "options": [
+      "Andromeda",
+      "The Milky Way",
+      "The Solar System",
+      "Proxima"
+    ],
+    "optionFeedback": [
+      "Andromeda is a separate galaxy.",
+      "Correct.",
+      "The Solar System is the Sun and its planets.",
+      "Proxima Centauri is a star, not a galaxy."
+    ],
+    "answer": 1,
+    "explanation": "The Sun is one of the many billions of stars in the Milky Way galaxy.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.2-03",
+    "topic": "6.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is a light-year?",
+    "options": [
+      "The time light takes to reach Earth from the Sun",
+      "A unit of time equal to one year",
+      "The brightness of a star",
+      "The distance light travels through a vacuum in one year"
+    ],
+    "optionFeedback": [
+      "That is about 8 minutes.",
+      "It is a unit of distance.",
+      "It is a distance.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "A light-year is a unit of distance: the distance light travels through a vacuum in one year.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.2-04",
+    "topic": "6.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "A star is 50 light-years away. What does this tell you about the light we see from it?",
+    "options": [
+      "It left the star 50 years ago.",
+      "It left the star 50 seconds ago.",
+      "The star is 50 years old.",
+      "The star will reach us in 50 years."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "A light-year is the distance light travels in a year.",
+      "The age of the star is not given.",
+      "The star is not moving towards us."
+    ],
+    "answer": 0,
+    "explanation": "Light takes 50 years to travel 50 light-years, so we see the star as it was 50 years ago.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.2-05",
+    "topic": "6.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How do the distances to other stars in the Milky Way compare with the distance to the Sun?",
+    "options": [
+      "They are about the same.",
+      "They are much greater.",
+      "They are smaller.",
+      "Some are inside the Solar System."
+    ],
+    "optionFeedback": [
+      "They are far, far greater.",
+      "Correct.",
+      "The Sun is the closest star.",
+      "No other star is in the Solar System."
+    ],
+    "answer": 1,
+    "explanation": "The Sun is about 8 light-minutes away; the next nearest star is about 4 light-years away. Other stars are much further away than the Sun.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.2-06",
+    "topic": "6.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What does a star form from?",
+    "options": [
+      "A cloud of interstellar gas and dust containing hydrogen",
+      "A white dwarf",
+      "A planet that heats up",
+      "A black hole"
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "A white dwarf is the end of a star.",
+      "Planets do not become stars.",
+      "Black holes do not form stars."
+    ],
+    "answer": 0,
+    "explanation": "A star forms when gravity pulls together a cloud of interstellar gas and dust (a nebula) containing hydrogen.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.2-07",
+    "topic": "6.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "Why is a star stable during most of its life?",
+    "options": [
+      "It has run out of fuel.",
+      "There are no forces on it.",
+      "Its gravity has switched off.",
+      "The inward pull of gravity is balanced by the outward pressure from its hot core."
+    ],
+    "optionFeedback": [
+      "A stable star is still fusing hydrogen.",
+      "There are strong forces acting.",
+      "Gravity is always acting.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "In a stable star, gravity pulling inwards is balanced by the outward pressure due to the very high temperature in the core.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.2-08",
+    "topic": "6.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "What happens at the end of the life of a star much more massive than the Sun?",
+    "options": [
+      "It becomes a red giant and then a white dwarf.",
+      "It shrinks into a planet.",
+      "It becomes a red supergiant, explodes as a supernova and leaves a neutron star or black hole.",
+      "It cools down and stays the same size for ever."
+    ],
+    "optionFeedback": [
+      "That is for a less massive star like the Sun.",
+      "Stars do not become planets.",
+      "Correct.",
+      "Massive stars end violently."
+    ],
+    "answer": 2,
+    "explanation": "A massive star expands into a red supergiant, then explodes as a supernova. The core is left as a neutron star or a black hole.",
+    "difficulty": "hard",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.2-09",
+    "topic": "6.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "What is the value of one light-year in metres?",
+    "options": [
+      "3.0 × 10⁸ m",
+      "9.5 × 10¹⁵ m",
+      "1.5 × 10¹¹ m",
+      "3.2 × 10⁷ m"
+    ],
+    "optionFeedback": [
+      "That is the distance light travels in one second.",
+      "Correct.",
+      "That is the Earth to Sun distance.",
+      "That is roughly the number of seconds in a year."
+    ],
+    "answer": 1,
+    "explanation": "1 light-year = 9.5 × 10¹⁵ m.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.2-10",
+    "topic": "6.2.2",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "A star is 10 light-years away. What is this distance in metres? (1 light-year = 9.5 × 10¹⁵ m)",
+    "options": [
+      "9.5 × 10¹⁴ m",
+      "9.5 × 10¹⁵ m",
+      "1.9 × 10¹⁶ m",
+      "9.5 × 10¹⁶ m"
+    ],
+    "optionFeedback": [
+      "This divides by 10 instead of multiplying.",
+      "That is only one light-year.",
+      "That is 2 light-years.",
+      "Correct. 10 × 9.5 × 10¹⁵ = 9.5 × 10¹⁶ m."
+    ],
+    "answer": 3,
+    "explanation": "distance = 10 × 9.5 × 10¹⁵ m = 9.5 × 10¹⁶ m.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-6.2.3-01",
+    "topic": "6.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "About how wide is the Milky Way?",
+    "options": [
+      "100 light-years",
+      "100 000 light-years",
+      "1 light-year",
+      "100 000 km"
+    ],
+    "optionFeedback": [
+      "It is much bigger.",
+      "Correct.",
+      "It is much bigger.",
+      "It is far bigger than this."
+    ],
+    "answer": 1,
+    "explanation": "The Milky Way is about 100 000 light-years across.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.3-02",
+    "topic": "6.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "What is redshift?",
+    "options": [
+      "Stars turning red as they cool",
+      "Light being absorbed by dust",
+      "An increase in the observed wavelength of light from stars and galaxies moving away from us",
+      "A decrease in wavelength from galaxies moving towards us"
+    ],
+    "optionFeedback": [
+      "That is a colour change, not redshift.",
+      "That is not redshift.",
+      "Correct.",
+      "That would be a shift towards blue."
+    ],
+    "answer": 2,
+    "explanation": "Redshift is an increase in the observed wavelength of electromagnetic radiation from receding stars and galaxies.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.3-03",
+    "topic": "6.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Light from distant galaxies is redshifted. What does this show?",
+    "options": [
+      "The galaxies are moving away from us, so the Universe is expanding.",
+      "The galaxies are moving towards us.",
+      "The galaxies are very hot.",
+      "The galaxies are shrinking."
+    ],
+    "optionFeedback": [
+      "Correct.",
+      "That would give blueshift.",
+      "Redshift is about motion, not temperature.",
+      "It shows they are moving away."
+    ],
+    "answer": 0,
+    "explanation": "Redshift shows distant galaxies are moving away from us. Galaxies in all directions are receding, so the Universe is expanding.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.3-04",
+    "topic": "6.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "Which theory is supported by the redshift of distant galaxies?",
+    "options": [
+      "The Steady State theory",
+      "The theory that the Earth is the centre of the Universe",
+      "The theory that galaxies are fixed in place",
+      "The Big Bang theory"
+    ],
+    "optionFeedback": [
+      "Redshift is evidence for an expanding Universe from a single point.",
+      "Redshift says nothing like this.",
+      "Redshift shows they are moving.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "If galaxies are moving apart, they were once closer together. This supports the Big Bang theory: the Universe began from a single point and has been expanding.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.3-05",
+    "topic": "6.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "core",
+      "extended"
+    ],
+    "question": "How many galaxies are there in the Universe?",
+    "options": [
+      "Only one: the Milky Way",
+      "About ten",
+      "Many billions",
+      "Exactly 100"
+    ],
+    "optionFeedback": [
+      "The Milky Way is one of many.",
+      "There are far more.",
+      "Correct.",
+      "There are many billions."
+    ],
+    "answer": 2,
+    "explanation": "The Milky Way is one of many billions of galaxies in the Universe.",
+    "difficulty": "easy",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.3-06",
+    "topic": "6.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "How does the redshift of a galaxy change with its distance from us?",
+    "options": [
+      "Further galaxies have smaller redshift.",
+      "Further galaxies have greater redshift, so they are moving away faster.",
+      "Redshift is the same for all galaxies.",
+      "Only nearby galaxies show redshift."
+    ],
+    "optionFeedback": [
+      "The reverse is true.",
+      "Correct.",
+      "It increases with distance.",
+      "Distant galaxies show the most."
+    ],
+    "answer": 1,
+    "explanation": "The further away a galaxy is, the greater its redshift and so the faster it is moving away.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.3-07",
+    "topic": "6.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "olevel",
+      "extended"
+    ],
+    "question": "A galaxy shows a very large redshift. What can you conclude?",
+    "options": [
+      "It is moving towards us quickly.",
+      "It is very close to us.",
+      "It has stopped moving.",
+      "It is far away and moving away from us quickly."
+    ],
+    "optionFeedback": [
+      "Redshift means moving away.",
+      "Large redshift means far away.",
+      "It is moving fast.",
+      "Correct."
+    ],
+    "answer": 3,
+    "explanation": "A large redshift means a high recession speed, and the fastest-receding galaxies are the most distant.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.3-08",
+    "topic": "6.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "What is the cosmic microwave background radiation (CMBR)?",
+    "options": [
+      "Radiation from mobile phone masts",
+      "Microwave radiation from every direction, produced soon after the Universe began and stretched as the Universe expanded",
+      "Light from the Sun",
+      "Radiation from the Earth's core"
+    ],
+    "optionFeedback": [
+      "It comes from space.",
+      "Correct.",
+      "The CMBR comes from all directions, not the Sun.",
+      "It comes from space."
+    ],
+    "answer": 1,
+    "explanation": "The CMBR was produced shortly after the Universe formed. The expansion of the Universe has stretched it to microwave wavelengths. It is evidence for the Big Bang.",
+    "difficulty": "medium",
+    "type": "concept"
+  },
+  {
+    "id": "p-6.2.3-09",
+    "topic": "6.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "A galaxy is moving away at 4.4 × 10⁶ m/s. The Hubble constant is 2.2 × 10⁻¹⁸ per second. How far away is it?",
+    "options": [
+      "2.0 × 10²⁴ m",
+      "9.7 × 10⁻¹² m",
+      "2.0 × 10¹² m",
+      "5.0 × 10⁻²⁵ m"
+    ],
+    "optionFeedback": [
+      "Correct. d = v ÷ H₀ = (4.4 × 10⁶) ÷ (2.2 × 10⁻¹⁸) = 2.0 × 10²⁴ m.",
+      "This multiplies instead of dividing.",
+      "Check the powers: 10⁶ ÷ 10⁻¹⁸ = 10²⁴.",
+      "This divides the wrong way."
+    ],
+    "answer": 0,
+    "explanation": "H₀ = v ÷ d, so d = v ÷ H₀ = (4.4 × 10⁶) ÷ (2.2 × 10⁻¹⁸) = 2.0 × 10²⁴ m.",
+    "difficulty": "medium",
+    "type": "calculation"
+  },
+  {
+    "id": "p-6.2.3-10",
+    "topic": "6.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "Using H₀ = 2.2 × 10⁻¹⁸ per second, what is the estimated age of the Universe in seconds?",
+    "options": [
+      "2.2 × 10¹⁸ s",
+      "4.5 × 10⁻¹⁹ s",
+      "1.4 × 10¹⁰ s",
+      "4.5 × 10¹⁷ s"
+    ],
+    "optionFeedback": [
+      "The age is 1 ÷ H₀, not H₀ with the sign of the power changed.",
+      "This is not 1 ÷ H₀.",
+      "That is the age in years, not seconds.",
+      "Correct. 1 ÷ (2.2 × 10⁻¹⁸) = 4.5 × 10¹⁷ s."
+    ],
+    "answer": 3,
+    "explanation": "Age ≈ 1 ÷ H₀ = 1 ÷ (2.2 × 10⁻¹⁸) = 4.5 × 10¹⁷ s, about 14 billion years.",
+    "difficulty": "hard",
+    "type": "calculation"
+  },
+  {
+    "id": "p-6.2.3-11",
+    "topic": "6.2.3",
+    "level": "Physics 5054/0625",
+    "levels": [
+      "extended"
+    ],
+    "question": "How can astronomers estimate the distance to a far galaxy?",
+    "options": [
+      "From the colour of its brightest star only",
+      "By timing a radar echo",
+      "From the brightness of a supernova in it",
+      "From its redshift alone, with no other information"
+    ],
+    "optionFeedback": [
+      "That does not give the distance.",
+      "Galaxies are far too distant for that.",
+      "Correct.",
+      "Redshift gives speed; distance needs another method."
+    ],
+    "answer": 2,
+    "explanation": "Certain supernovae all give out about the same amount of light. How dim one looks tells astronomers how far away its galaxy is.",
+    "difficulty": "medium",
+    "type": "concept"
   }
 ];
 
