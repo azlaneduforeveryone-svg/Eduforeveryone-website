@@ -4133,6 +4133,406 @@ export const PHYSICS_REVISION: Record<string, TopicRevision> = {
         "back": "Spend less time near the source, keep a greater distance, and use shielding such as lead."
       }
     ]
+  },
+  "6.1.1": {
+    "mindMap": {
+      "centre": "The Earth",
+      "branches": [
+        {
+          "label": "Spinning",
+          "items": [
+            "Once in about 24 hours",
+            "Gives day and night",
+            "Sun seems to move east to west"
+          ]
+        },
+        {
+          "label": "Orbiting the Sun",
+          "items": [
+            "Once in about 365 days",
+            "Tilted axis gives seasons"
+          ]
+        },
+        {
+          "label": "The Moon",
+          "items": [
+            "Orbits about once a month",
+            "Reflects sunlight",
+            "Gives phases"
+          ]
+        },
+        {
+          "label": "Light from the Sun",
+          "items": [
+            "About 500 s to reach Earth"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Orbit is a near-circular ellipse",
+            "v = 2πr ÷ T"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What causes day and night?",
+        "back": "The Earth spinning on its axis once in about 24 hours. The half facing the Sun has day."
+      },
+      {
+        "front": "Why does the Sun seem to move across the sky?",
+        "back": "The Earth is rotating, so the Sun appears to rise in the east and set in the west."
+      },
+      {
+        "front": "How long does the Earth take to orbit the Sun?",
+        "back": "About 365 days (one year)."
+      },
+      {
+        "front": "What causes the seasons?",
+        "back": "The Earth's tilted axis: each hemisphere leans towards the Sun for part of the year (summer) and away for part (winter)."
+      },
+      {
+        "front": "How long does the Moon take to orbit the Earth?",
+        "back": "About one month."
+      },
+      {
+        "front": "Why does the Moon have phases?",
+        "back": "As it orbits, we see different amounts of the half of the Moon that is lit by the Sun."
+      },
+      {
+        "front": "How long does light from the Sun take to reach the Earth?",
+        "back": "About 500 s (just over 8 minutes)."
+      },
+      {
+        "front": "(Extended and O Level) Write the equation for average orbital speed.",
+        "back": "v = 2πr ÷ T, where r is the average orbital radius and T is the orbital period."
+      },
+      {
+        "front": "(Extended and O Level) The Earth orbits at 1.5 × 10¹¹ m in 3.15 × 10⁷ s. Find its orbital speed.",
+        "back": "v = 2π × 1.5 × 10¹¹ ÷ 3.15 × 10⁷ = 3.0 × 10⁴ m/s."
+      }
+    ]
+  },
+  "6.1.2": {
+    "mindMap": {
+      "centre": "The Solar System",
+      "branches": [
+        {
+          "label": "Members",
+          "items": [
+            "One star: the Sun",
+            "Eight planets",
+            "Minor planets: dwarf planets, asteroids",
+            "Moons and comets"
+          ]
+        },
+        {
+          "label": "Gravity",
+          "items": [
+            "Surface gravity depends on mass",
+            "Weaker further away",
+            "Sun's gravity keeps planets in orbit"
+          ]
+        },
+        {
+          "label": "IGCSE only",
+          "items": [
+            "Inner: small and rocky",
+            "Outer: large and gaseous",
+            "Accretion model"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Period rises with distance",
+            "Orbital speed falls with distance"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "Elliptical orbits, Sun off-centre",
+            "Faster when nearer the Sun"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "Name the eight planets in order from the Sun.",
+        "back": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune."
+      },
+      {
+        "front": "Where is the asteroid belt?",
+        "back": "Between Mars and Jupiter."
+      },
+      {
+        "front": "What type of object is Pluto?",
+        "back": "A dwarf planet (a minor planet)."
+      },
+      {
+        "front": "What does the gravitational field strength at a planet's surface depend on?",
+        "back": "The planet's mass."
+      },
+      {
+        "front": "What force keeps the planets in orbit?",
+        "back": "The gravitational attraction of the Sun."
+      },
+      {
+        "front": "How long does light take to travel 7.8 × 10¹¹ m to Jupiter?",
+        "back": "7.8 × 10¹¹ ÷ 3.0 × 10⁸ = 2600 s (about 43 minutes)."
+      },
+      {
+        "front": "(IGCSE only) Why are the inner planets small and rocky?",
+        "back": "Near the young Sun it was hot, so only rock and metal could stay solid and clump together."
+      },
+      {
+        "front": "(IGCSE only) Why are the outer planets large and gaseous?",
+        "back": "Far from the Sun it was cold, so more solid material formed; large cores pulled in lots of hydrogen and helium gas."
+      },
+      {
+        "front": "(Extended and O Level) How does a planet's orbital speed change with distance from the Sun?",
+        "back": "It decreases, because the Sun's gravitational field gets weaker."
+      },
+      {
+        "front": "(Extended and O Level) Why is Venus hotter than Mercury?",
+        "back": "Its thick carbon dioxide atmosphere traps heat."
+      },
+      {
+        "front": "(Extended only) Where is the Sun in an elliptical orbit?",
+        "back": "Off-centre, near one end, not at the centre."
+      },
+      {
+        "front": "(Extended only) Why does a comet speed up as it nears the Sun?",
+        "back": "Its gravitational potential energy decreases and, since total energy is conserved, its kinetic energy increases."
+      }
+    ]
+  },
+  "6.2.1": {
+    "mindMap": {
+      "centre": "The Sun as a star",
+      "branches": [
+        {
+          "label": "What it is",
+          "items": [
+            "A medium-sized star",
+            "Mostly hydrogen and helium"
+          ]
+        },
+        {
+          "label": "Radiation",
+          "items": [
+            "Infrared",
+            "Visible light",
+            "Ultraviolet"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Nuclear fusion",
+            "Hydrogen fuses into helium"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What kind of star is the Sun?",
+        "back": "A medium-sized star."
+      },
+      {
+        "front": "What is the Sun mostly made of?",
+        "back": "Hydrogen and helium."
+      },
+      {
+        "front": "In which three parts of the spectrum does the Sun give out most of its energy?",
+        "back": "Infrared, visible light and ultraviolet."
+      },
+      {
+        "front": "(Extended and O Level) What powers stars?",
+        "back": "Nuclear reactions that release energy."
+      },
+      {
+        "front": "(Extended and O Level) What reaction happens in the core of a stable star?",
+        "back": "Nuclear fusion of hydrogen into helium."
+      }
+    ]
+  },
+  "6.2.2": {
+    "mindMap": {
+      "centre": "Stars",
+      "branches": [
+        {
+          "label": "Galaxies",
+          "items": [
+            "Many billions of stars",
+            "Sun is in the Milky Way",
+            "Other stars much further away"
+          ]
+        },
+        {
+          "label": "Light-year",
+          "items": [
+            "Distance light travels in a vacuum in one year",
+            "A distance, not a time"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Nebula, protostar, stable star",
+            "Red giant: planetary nebula and white dwarf",
+            "Red supergiant: supernova",
+            "Neutron star or black hole"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "1 light-year = 9.5 × 10¹⁵ m"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "What is a galaxy?",
+        "back": "A huge group of many billions of stars held together by gravity."
+      },
+      {
+        "front": "Which galaxy is the Sun in?",
+        "back": "The Milky Way."
+      },
+      {
+        "front": "Define a light-year.",
+        "back": "The distance light travels through a vacuum in one year."
+      },
+      {
+        "front": "Is a light-year a unit of time or distance?",
+        "back": "Distance."
+      },
+      {
+        "front": "(Extended and O Level) What does a star form from?",
+        "back": "A cloud of interstellar gas and dust containing hydrogen."
+      },
+      {
+        "front": "(Extended and O Level) What is a protostar?",
+        "back": "A cloud of gas and dust collapsing under gravity and heating up, before it becomes a star."
+      },
+      {
+        "front": "(Extended and O Level) Why is a stable star stable?",
+        "back": "The inward pull of gravity is balanced by the outward pressure from the high temperature in its core."
+      },
+      {
+        "front": "(Extended and O Level) What happens to a less massive star like the Sun at the end?",
+        "back": "It becomes a red giant, then forms a planetary nebula with a white dwarf at its centre."
+      },
+      {
+        "front": "(Extended and O Level) What happens to a more massive star at the end?",
+        "back": "It becomes a red supergiant, explodes as a supernova, and leaves a neutron star or a black hole."
+      },
+      {
+        "front": "(Extended and O Level) What can form from the nebula left by a supernova?",
+        "back": "New stars with orbiting planets."
+      },
+      {
+        "front": "(Extended only) What is 1 light-year in metres?",
+        "back": "9.5 × 10¹⁵ m."
+      },
+      {
+        "front": "(Extended only) A star is 4.2 light-years away. How far is that in metres?",
+        "back": "4.2 × 9.5 × 10¹⁵ = 4.0 × 10¹⁶ m."
+      }
+    ]
+  },
+  "6.2.3": {
+    "mindMap": {
+      "centre": "The Universe",
+      "branches": [
+        {
+          "label": "Galaxies",
+          "items": [
+            "Milky Way is one of billions",
+            "About 100 000 light-years across"
+          ]
+        },
+        {
+          "label": "Redshift",
+          "items": [
+            "Longer observed wavelength",
+            "Source moving away"
+          ]
+        },
+        {
+          "label": "Evidence",
+          "items": [
+            "Universe is expanding",
+            "Supports the Big Bang"
+          ]
+        },
+        {
+          "label": "Extended and O Level",
+          "items": [
+            "Further galaxies: bigger redshift",
+            "Further galaxies: faster"
+          ]
+        },
+        {
+          "label": "Extended only",
+          "items": [
+            "CMBR",
+            "H₀ = v ÷ d",
+            "Age ≈ 1 ÷ H₀"
+          ]
+        }
+      ]
+    },
+    "flashcards": [
+      {
+        "front": "About how wide is the Milky Way?",
+        "back": "About 100 000 light-years."
+      },
+      {
+        "front": "Define redshift.",
+        "back": "An increase in the observed wavelength of electromagnetic radiation from stars and galaxies that are moving away."
+      },
+      {
+        "front": "What does redshift from distant galaxies show?",
+        "back": "They are moving away, so the Universe is expanding. This supports the Big Bang theory."
+      },
+      {
+        "front": "What is the Big Bang theory?",
+        "back": "The Universe began from a single, extremely hot and dense point and has been expanding ever since."
+      },
+      {
+        "front": "(Extended and O Level) How does redshift change with a galaxy's distance?",
+        "back": "The further away the galaxy, the greater its redshift and the faster it is moving away."
+      },
+      {
+        "front": "(Extended only) What is the cosmic microwave background radiation?",
+        "back": "Microwave radiation from every direction, produced soon after the Universe began and stretched to microwave wavelengths as the Universe expanded."
+      },
+      {
+        "front": "(Extended only) How is the distance to a far galaxy found?",
+        "back": "From the brightness of a supernova in that galaxy."
+      },
+      {
+        "front": "(Extended only) Define the Hubble constant.",
+        "back": "The ratio of a galaxy's recession speed to its distance: H₀ = v ÷ d."
+      },
+      {
+        "front": "(Extended only) What is the current estimate of H₀?",
+        "back": "2.2 × 10⁻¹⁸ per second."
+      },
+      {
+        "front": "(Extended only) How do you estimate the age of the Universe?",
+        "back": "Age ≈ 1 ÷ H₀, about 4.5 × 10¹⁷ s or 14 billion years."
+      }
+    ]
   }
 };
 

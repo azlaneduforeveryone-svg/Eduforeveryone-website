@@ -123,7 +123,7 @@ export default function CoursesPage() {
             </div>
             <h2 className="text-xl font-bold text-white mb-1">Cambridge O Level and IGCSE Physics</h2>
             <p className="text-white/85 text-sm leading-relaxed">
-              One course for O Level 5054 and IGCSE 0625 (Core and Extended). Plain English notes with labelled diagrams and real-life examples solved step by step. Sections 1 to 5 (motion, forces and energy, thermal physics, waves, electricity and magnetism, and nuclear physics) are ready. Section 6 (space physics) is being added.
+              One course for O Level 5054 and IGCSE 0625 (Core and Extended). Plain English notes with labelled diagrams and real-life examples solved step by step. All six sections (motion, forces and energy, thermal physics, waves, electricity and magnetism, nuclear physics, and space physics) are ready.
             </p>
           </div>
           <div className="flex-shrink-0">

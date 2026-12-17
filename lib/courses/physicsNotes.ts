@@ -6210,6 +6210,539 @@ When ionising radiation passes through the body, it can damage the **cells**:
 
 - Learn the three effects: **cell death, mutations, cancer**.
 - For safety questions, use the three ideas: **time, distance, shielding**, with an example of each.`,
+  "6.1.1": `## What you need to know
+
+- That the Earth **spins** on a tilted axis once in about **24 hours**, which gives **day and night**.
+- That the Earth **orbits** the Sun once in about **365 days**, and that the tilt of its axis gives the **seasons**.
+- That the Moon orbits the Earth about once a **month**, which gives its **phases**.
+- That light from the Sun takes about **500 s** (just over 8 minutes) to reach the Earth.
+- Extended and O Level: that the Earth's orbit is an **ellipse** that is almost a circle, and how to use **v = 2πr ÷ T** for orbital speed.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Axis | The imaginary line through the North and South Poles that the Earth spins around |
+| Rotation | The Earth spinning on its axis, once in about 24 hours |
+| Orbit | The path of one object moving around another, such as the Earth around the Sun |
+| Orbital period | The time for one complete orbit |
+| Phases of the Moon | The changing shape of the lit part of the Moon that we see from Earth |
+
+## Day and night
+
+1. The Earth **spins** (rotates) on its axis once in about **24 hours**.
+2. At any moment, the half of the Earth facing the Sun has **day**. The half facing away has **night**.
+3. As the Earth spins from west to east, the Sun seems to rise in the **east**, move across the sky and set in the **west**. The Sun is not really moving across the sky: we are turning.
+
+## A year and the seasons
+
+The Earth **orbits** the Sun once in about **365 days**. That is one **year**.
+
+The Earth's axis is **tilted** (by about 23°), and the tilt always points the same way in space as the Earth goes round the Sun.
+
+![The Earth at two places in its orbit around the Sun. On the left the northern half leans towards the Sun: summer in the north. On the right it leans away: winter in the north](/images/physics/6-1-1-seasons.svg)
+
+1. When the **northern** half of the Earth leans **towards** the Sun, the Sun is higher in the sky there, days are longer and sunlight is more concentrated. It is **summer** in the north.
+2. Six months later, the northern half leans **away** from the Sun. The Sun is lower, days are shorter and the sunlight is spread over a bigger area. It is **winter** in the north.
+3. The southern half always has the opposite season. When it is summer in Pakistan, it is winter in Australia.
+
+> The seasons are **not** caused by the Earth being closer to the Sun in summer. They are caused by the **tilt** of the axis.
+
+## The Moon and its phases
+
+The Moon **orbits** the Earth about once a **month** (about 27 days). It does not give out its own light. We see it because it **reflects sunlight**.
+
+![The Moon at eight places around the Earth, with the Sun's light coming from the right. Each position shows how the Moon looks from Earth, from new moon to full moon and back](/images/physics/6-1-1-moon-phases.svg)
+
+1. One half of the Moon is always lit by the Sun.
+2. As the Moon goes round the Earth, we see **different amounts** of its lit half.
+3. When the Moon is between the Earth and the Sun, we see none of the lit half: a **new moon**.
+4. When the Earth is between the Moon and the Sun, we see all of the lit half: a **full moon**.
+5. In between we see a **crescent**, a **half moon** and a **gibbous** moon. The full cycle of phases takes about a month.
+
+## How long light takes to reach us
+
+Light travels at **3.0 × 10⁸ m/s**. The Sun is about **1.5 × 10¹¹ m** from the Earth.
+
+**Problem:** How long does light from the Sun take to reach the Earth?
+
+1. time = distance ÷ speed.
+2. time = (1.5 × 10¹¹) ÷ (3.0 × 10⁸).
+3. time = 500 s.
+
+**Answer:** 500 s (just over 8 minutes)
+
+> When you look at the Sun (never directly!), you see it as it was about 8 minutes ago.
+
+## Extended and O Level: orbital speed
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+The Earth's orbit is an **ellipse** (a stretched circle), but it is so close to a circle that we can treat it as one.
+
+In one orbit, the Earth travels once round a circle of radius r. The distance round a circle is **2πr**. So:
+
+> **average orbital speed v = 2πr ÷ T**
+
+where r is the average radius of the orbit (in m) and T is the orbital period (in s).
+
+**Problem:** The Earth orbits the Sun at an average radius of 1.5 × 10¹¹ m. The orbital period is 365 days. Find the Earth's average orbital speed.
+
+1. Change the period to seconds: T = 365 × 24 × 60 × 60 = 3.15 × 10⁷ s.
+2. v = 2πr ÷ T = (2 × π × 1.5 × 10¹¹) ÷ (3.15 × 10⁷).
+3. v = (9.42 × 10¹¹) ÷ (3.15 × 10⁷).
+4. v = 3.0 × 10⁴ m/s.
+
+**Answer:** 30 000 m/s (30 km/s)
+
+**Problem:** The Moon orbits the Earth at an average radius of 3.84 × 10⁸ m. Its orbital period is 27.3 days. Find its average orbital speed.
+
+1. T = 27.3 × 24 × 60 × 60 = 2.36 × 10⁶ s.
+2. v = (2 × π × 3.84 × 10⁸) ÷ (2.36 × 10⁶).
+3. v = (2.41 × 10⁹) ÷ (2.36 × 10⁶).
+4. v = 1020 m/s.
+
+**Answer:** about 1000 m/s (1.0 km/s)
+
+**Problem:** A satellite orbits the Earth at a radius of 4.2 × 10⁷ m with a speed of 3.1 × 10³ m/s. Find its orbital period in hours.
+
+1. Rearrange: T = 2πr ÷ v.
+2. T = (2 × π × 4.2 × 10⁷) ÷ (3.1 × 10³).
+3. T = (2.64 × 10⁸) ÷ (3.1 × 10³) = 85 000 s.
+4. In hours: 85 000 ÷ 3600 = 23.6 h.
+
+**Answer:** about 24 hours. This satellite goes round once a day, so it stays above the same place on Earth.
+
+## Common mistakes
+
+- Saying summer happens because the Earth is closer to the Sun. The **tilt** causes the seasons.
+- Saying the Moon's phases are caused by the Earth's shadow. The phases come from how much of the **lit half** we can see. (The Earth's shadow on the Moon is an eclipse, which is rare.)
+- Using the orbital period in days in v = 2πr ÷ T. Change it to **seconds** first.
+- Using the diameter instead of the radius in 2πr.
+
+## Exam tips
+
+- Learn the three periods: Earth spins in about **24 hours**, orbits the Sun in about **365 days**, Moon orbits the Earth in about **one month**.
+- For "explain day and night", mention that the Earth **rotates on its axis** and only the half facing the Sun is lit.
+- For "explain the seasons", mention the **tilted axis** and that each hemisphere leans towards the Sun for part of the year.`,
+  "6.1.2": `## What you need to know
+
+- What the **Solar System** contains: the Sun, eight planets in order, minor planets, moons and smaller bodies such as comets.
+- That the strength of **gravity** at a planet's surface depends on the planet's **mass**, and that gravity gets **weaker** further from the planet.
+- That the **Sun** has most of the mass of the Solar System, and its **gravity** keeps the planets in orbit.
+- How to work out how long **light** takes to travel across the Solar System.
+- IGCSE only: why the inner planets are **small and rocky** and the outer planets are **large and gaseous** (the **accretion model**).
+- Extended and O Level: how to **read planetary data**, and why the Sun's gravity and the planets' **orbital speeds** fall with distance.
+- Extended only: **elliptical orbits**, and why an object moves **faster** when it is nearer the Sun.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Planet | A large body that orbits the Sun and has cleared other objects from its path |
+| Minor planet | A smaller body orbiting the Sun, such as a dwarf planet (for example Pluto) or an asteroid |
+| Asteroid | A rocky object orbiting the Sun, most of them in the asteroid belt between Mars and Jupiter |
+| Comet | A small body of ice and dust that orbits the Sun, often in a very stretched orbit |
+| Moon (natural satellite) | A body that orbits a planet |
+| Gravitational field strength | The force of gravity on each kilogram of mass, in N/kg |
+
+## What is in the Solar System?
+
+![The Sun on the left and the eight planets in order from it: Mercury, Venus, Earth, Mars, the asteroid belt, Jupiter, Saturn, Uranus and Neptune. Not to scale](/images/physics/6-1-2-solar-system.svg)
+
+The Solar System contains:
+
+1. **One star**: the Sun.
+2. **Eight planets**. In order from the Sun: **Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune**.
+3. **Minor planets**: dwarf planets such as **Pluto**, and **asteroids**, most of which are in the asteroid belt between Mars and Jupiter.
+4. **Moons** orbiting most of the planets. Earth has one; Jupiter and Saturn have dozens each.
+5. Smaller bodies such as **comets**.
+
+> A way to remember the order: **M**y **V**ery **E**asy **M**ethod **J**ust **S**peeds **U**p **N**aming.
+
+## Gravity in the Solar System
+
+1. The strength of gravity at a planet's surface depends on the planet's **mass**. A more massive planet pulls harder. Jupiter's surface gravity is about 2.5 times the Earth's; Mars's is about 0.4 times the Earth's.
+2. Gravity gets **weaker** as you move **further** from a planet.
+3. The **Sun** contains almost all (about 99.8%) of the mass of the Solar System, so it has by far the strongest gravity.
+4. The **Sun's gravitational attraction** is the force that keeps the planets, minor planets and comets in their orbits. Without it, each planet would fly off in a straight line.
+
+## Light travel times
+
+Light travels at **3.0 × 10⁸ m/s**. Distances in the Solar System are so large that even light takes minutes or hours.
+
+**Problem:** Jupiter is about 7.8 × 10¹¹ m from the Sun. How long does sunlight take to reach Jupiter?
+
+1. time = distance ÷ speed.
+2. time = (7.8 × 10¹¹) ÷ (3.0 × 10⁸).
+3. time = 2600 s.
+4. In minutes: 2600 ÷ 60 = 43 minutes.
+
+**Answer:** 2600 s (about 43 minutes)
+
+**Problem:** A rover on Mars sends a radio signal to Earth when Mars is 2.25 × 10¹¹ m away. Radio waves travel at the speed of light. How long does the signal take?
+
+1. time = (2.25 × 10¹¹) ÷ (3.0 × 10⁸).
+2. time = 750 s = 12.5 minutes.
+
+**Answer:** 750 s. This is why rovers cannot be driven "live" with a joystick from Earth.
+
+## IGCSE only: why inner planets are rocky and outer planets are gassy
+
+> **IGCSE only (Core and Extended).** O Level students can skip this section.
+
+The four **inner** planets (Mercury, Venus, Earth, Mars) are **small and rocky**. The four **outer** planets (Jupiter, Saturn, Uranus, Neptune) are **large and gaseous**. The **accretion model** explains this:
+
+1. About 4.6 billion years ago, there was a huge cloud of **gas and dust** in space. It was mostly **hydrogen and helium**, with small amounts of heavier elements such as iron, silicon and oxygen.
+2. **Gravity** pulled the cloud together. As it shrank it started to **spin** and flattened into a disc: the **accretion disc**.
+3. Most of the material fell to the centre and formed the **Sun**.
+4. **Near the Sun** it was very **hot**. Only rock and metal could stay solid, so small rocky lumps stuck together to make the small **rocky** inner planets.
+5. **Far from the Sun** it was **cold**. Ices could also form, so there was much more solid material. These cores grew big enough for their gravity to pull in huge amounts of **hydrogen and helium gas**, making the large **gas** planets.
+
+## Extended and O Level: planetary data
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+You may be given a table of data about the planets and asked what it shows. Approximate values:
+
+| Planet | Distance from Sun / million km | Orbital period | Density / g/cm³ | Surface temperature / °C | Surface gravity / N/kg |
+|---|---|---|---|---|---|
+| Mercury | 58 | 88 days | 5.4 | 170 | 3.7 |
+| Venus | 108 | 225 days | 5.2 | 460 | 8.9 |
+| Earth | 150 | 365 days | 5.5 | 15 | 9.8 |
+| Mars | 228 | 687 days | 3.9 | −65 | 3.7 |
+| Jupiter | 778 | 12 years | 1.3 | −110 | 23 |
+| Saturn | 1430 | 29 years | 0.7 | −140 | 10 |
+| Uranus | 2870 | 84 years | 1.3 | −195 | 8.7 |
+| Neptune | 4500 | 165 years | 1.6 | −200 | 11 |
+
+What the data shows:
+
+1. **Orbital period** increases with distance from the Sun. The further planets have a longer path **and** move more slowly.
+2. **Density**: the inner planets are dense (rock and metal, about 4 to 5.5 g/cm³); the outer planets have low density (mostly gas). Saturn would float on water!
+3. **Surface temperature** generally falls with distance from the Sun. **Venus** breaks the pattern: it is hotter than Mercury because its thick carbon dioxide atmosphere traps heat.
+4. **Surface gravity** depends on the planet's **mass** (and size), not on its distance from the Sun. Mercury and Mars have the same surface gravity even though they are at very different distances.
+
+## Extended and O Level: gravity and speed further from the Sun
+
+1. The **Sun's gravitational field strength** gets **weaker** as distance from the Sun increases.
+2. So planets further from the Sun are pulled less strongly and move round their orbits more **slowly**. The **orbital speed** decreases with distance.
+
+| Planet | Average orbital speed / km/s |
+|---|---|
+| Mercury | 48 |
+| Earth | 30 |
+| Jupiter | 13 |
+| Neptune | 5.4 |
+
+> Outer planets have **both** a longer path and a lower speed. That is why Neptune takes 165 years to go round once.
+
+## Extended only: elliptical orbits
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+1. Planets, minor planets and comets move in **elliptical** orbits (stretched circles).
+2. The Sun is **not** at the centre of an ellipse. It is at a point off to one side (unless the orbit is almost a circle, as for the Earth).
+3. Comets often have very stretched orbits: they come very close to the Sun, then travel far out beyond the planets.
+
+![A very stretched elliptical orbit with the Sun off-centre near one end. The comet moves fast where it is close to the Sun and slowly where it is far away](/images/physics/6-1-2-ellipse.svg)
+
+An object in an elliptical orbit **speeds up** as it gets nearer the Sun and **slows down** as it moves away. This is explained by **conservation of energy**:
+
+1. As the object moves **towards** the Sun, it falls in the Sun's gravitational field. Its **gravitational potential energy decreases**.
+2. The total energy stays the same, so its **kinetic energy increases**. It moves **faster**.
+3. As it moves **away** from the Sun, it gains gravitational potential energy and loses kinetic energy. It moves **slower**.
+
+> It is like a ball rolling down into a dip and up the other side: fastest at the bottom, slowest at the top.
+
+## Common mistakes
+
+- Mixing up the order of the planets. Learn the mnemonic.
+- Saying Pluto is a planet. It is a **dwarf planet** (a minor planet).
+- Saying surface gravity depends on distance from the Sun. It depends on the planet's own **mass**.
+- Saying outer planets take longer only because their path is longer. They also move **more slowly**.
+- (Extended) Putting the Sun at the centre of an elliptical orbit.
+
+## Exam tips
+
+- "What keeps a planet in orbit?" Answer: the **gravitational attraction of the Sun**.
+- In data questions, describe the **pattern** first ("as distance increases, the period increases"), then point out any **exception** (such as Venus's temperature).
+- For light travel time, use time = distance ÷ speed with speed = 3.0 × 10⁸ m/s, and check your distance is in **metres**.`,
+  "6.2.1": `## What you need to know
+
+- That the Sun is a **star** of **medium size**, made mostly of **hydrogen** and **helium**.
+- That the Sun gives out most of its energy as **infrared**, **visible light** and **ultraviolet** radiation.
+- Extended and O Level: that stars are powered by **nuclear fusion**, and that in a stable star **hydrogen** fuses into **helium**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Star | A huge ball of hot gas that gives out its own light, powered by nuclear reactions |
+| Infrared | Electromagnetic radiation that we feel as heat |
+| Ultraviolet | Electromagnetic radiation with shorter wavelength than visible light; it causes sunburn |
+| Nuclear fusion | Two light nuclei joining to make a heavier nucleus, releasing energy |
+
+## The Sun is a star
+
+1. The Sun is a **star**, just like the stars we see at night. It looks so much bigger and brighter only because it is so much **closer** to us.
+2. The Sun is a **medium-sized** star. Some stars are hundreds of times bigger; many are smaller.
+3. The Sun is made mostly of **hydrogen** (about three quarters of its mass) and **helium** (about one quarter). There are only small amounts of other elements.
+
+## The energy the Sun gives out
+
+The Sun radiates energy as **electromagnetic waves**. Most of it is in three parts of the spectrum:
+
+| Radiation | What it does when it reaches Earth |
+|---|---|
+| **Infrared** | Warms the Earth and our skin |
+| **Visible light** | Lets us see; plants use it for photosynthesis |
+| **Ultraviolet** | Causes sunburn and tanning; most is absorbed by the ozone layer |
+
+> All three travel through the vacuum of space at the speed of light, **3.0 × 10⁸ m/s**.
+
+## Extended and O Level: what powers the Sun
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+1. Stars are powered by **nuclear reactions** that release energy. The Sun is not "burning" like a fire: there is no oxygen to burn with.
+2. In the core of a **stable** star like the Sun, the temperature is about 15 million °C and the pressure is enormous.
+3. Under these conditions, **hydrogen nuclei fuse** (join) to make **helium** nuclei. This is **nuclear fusion** (see topic 5.1.2).
+4. In each fusion, a tiny amount of **mass** is changed into a large amount of **energy**. This energy travels out through the Sun and is radiated from its surface.
+5. The Sun has enough hydrogen to keep fusing for billions more years.
+
+> Fusion needs very high temperature and pressure because nuclei are positive and repel each other. Only in a star's core are they forced close enough to join.
+
+## Common mistakes
+
+- Saying the Sun is a very large star. It is a **medium-sized** star.
+- Saying the Sun "burns" hydrogen like a fuel in a fire. It uses **nuclear fusion**, not burning.
+- Mixing up fusion and fission. The Sun uses **fusion** (joining small nuclei), not fission (splitting large ones).
+- Forgetting **infrared** when listing the Sun's radiation. It is a big part of what the Sun gives out.
+
+## Exam tips
+
+- Learn the three: the Sun is **medium-sized**, mostly **hydrogen and helium**, and radiates mostly **infrared, visible and ultraviolet**.
+- For "what is the source of the Sun's energy", write: **nuclear fusion of hydrogen into helium** in the core.`,
+  "6.2.2": `## What you need to know
+
+- That **galaxies** are each made of many **billions of stars**, and the Sun is a star in the **Milky Way** galaxy.
+- That the other stars in the Milky Way are **much further** from us than the Sun.
+- What a **light-year** is.
+- Extended and O Level: the **life cycle of a star**, and how it depends on the star's **mass**.
+- Extended only: that one light-year is **9.5 × 10¹⁵ m**, and how to convert distances.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Galaxy | A huge group of many billions of stars, held together by gravity |
+| Milky Way | The galaxy our Sun is in |
+| Light-year | The distance light travels through a vacuum in one year |
+| Nebula | A cloud of gas and dust in space |
+| Protostar | A cloud of gas and dust collapsing under gravity, before it becomes a star |
+
+## Galaxies and stars
+
+1. A **galaxy** is a huge group of **many billions of stars**, held together by gravity.
+2. The **Sun** is one star in the **Milky Way** galaxy.
+3. The other stars in the Milky Way are **much further** from the Earth than the Sun is. The Sun is about 8 light-minutes away; the next nearest star, **Proxima Centauri**, is about **4.2 light-years** away.
+
+## The light-year
+
+Distances to stars are so huge that metres and kilometres are awkward. Astronomers use the **light-year**:
+
+> **One light-year is the distance light travels through a vacuum in one year.**
+
+1. A light-year is a **distance**, not a time, even though it has "year" in it.
+2. If a star is 100 light-years away, its light took 100 years to reach us. We see the star as it **was** 100 years ago.
+
+## Extended and O Level: the life cycle of a star
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+![The life cycle of a star. A nebula forms a protostar, then a stable star. A less massive star becomes a red giant, then a planetary nebula with a white dwarf. A more massive star becomes a red supergiant, then a supernova, leaving a neutron star or a black hole, and a nebula that can form new stars](/images/physics/6-2-2-life-cycle.svg)
+
+**How every star starts:**
+
+1. A star forms from a cloud of **interstellar gas and dust** (a nebula) that contains **hydrogen**.
+2. **Gravity** pulls the cloud together. It collapses and **heats up**, forming a **protostar**.
+3. When the core is hot enough, hydrogen starts to **fuse** into helium. The star becomes **stable**: the **inward pull of gravity** is balanced by the **outward pressure** caused by the high temperature in the core. The Sun is at this stage now.
+4. Eventually, every star **runs out of hydrogen** in its core.
+5. Once the core hydrogen has turned into helium, the star **expands**. Most stars become **red giants**. More massive stars become **red supergiants**.
+
+**What happens next depends on the star's mass:**
+
+| Less massive star (like the Sun) | More massive star |
+|---|---|
+| Becomes a **red giant** | Becomes a **red supergiant** |
+| The outer layers drift away to form a **planetary nebula** | It **explodes** as a **supernova** |
+| A small, hot, dense **white dwarf** is left at the centre | A **neutron star** or a **black hole** is left |
+
+**After a supernova:**
+
+1. The supernova throws out a **nebula** containing hydrogen and **new, heavier elements** made in the star.
+2. This nebula may later collapse to form **new stars with orbiting planets**. The atoms in your body, other than hydrogen, were made inside stars.
+
+> **Planetary nebula** has nothing to do with planets. Early astronomers named it because it looked like a planet through their telescopes.
+
+## Extended only: light-years in metres
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+> **1 light-year = 9.5 × 10¹⁵ m**
+
+You can check this: distance = speed × time = (3.0 × 10⁸ m/s) × (365 × 24 × 60 × 60 s) = 9.5 × 10¹⁵ m.
+
+**Problem:** Proxima Centauri is 4.2 light-years away. Find this distance in metres.
+
+1. distance = 4.2 × 9.5 × 10¹⁵ m.
+2. distance = 4.0 × 10¹⁶ m.
+
+**Answer:** 4.0 × 10¹⁶ m
+
+**Problem:** A star is 1.9 × 10¹⁸ m away. How far is this in light-years?
+
+1. distance in light-years = (1.9 × 10¹⁸) ÷ (9.5 × 10¹⁵).
+2. distance = 200 light-years.
+
+**Answer:** 200 light-years
+
+## Common mistakes
+
+- Saying a light-year is a unit of **time**. It is a unit of **distance**.
+- Mixing up the order of the life cycle. Learn it as a story: cloud, protostar, stable star, red giant or supergiant, then the end.
+- Saying the Sun will explode as a supernova. The Sun is not massive enough: it will become a red giant, then a **white dwarf**.
+- Saying a planetary nebula forms planets. It is just the **outer layers** of a red giant drifting away.
+
+## Exam tips
+
+- Define the light-year in full: the distance light travels **through a vacuum in one year**.
+- For "why is a star stable?", mention **both** forces: gravity **inwards** and pressure from the hot core **outwards**, and say they are **balanced**.
+- In life-cycle questions, check whether the star is **less massive** or **more massive**, then follow the right branch.`,
+  "6.2.3": `## What you need to know
+
+- That the Milky Way is one of **many billions** of galaxies, and that it is about **100 000 light-years** across.
+- What **redshift** is.
+- That light from distant galaxies is **redshifted**, and that this is evidence that the Universe is **expanding** and supports the **Big Bang theory**.
+- Extended and O Level: that the **further** away a galaxy is, the **greater** its redshift and the **faster** it is moving away.
+- Extended only: **cosmic microwave background radiation**, the **Hubble constant H₀ = v ÷ d**, and how to estimate the **age of the Universe**.
+
+## Key words
+
+| Word | Meaning |
+|---|---|
+| Universe | Everything that exists: all of space, time, matter and energy |
+| Redshift | An increase in the observed wavelength of electromagnetic radiation from stars and galaxies that are moving away from us |
+| Recession speed | The speed at which a galaxy is moving away from us |
+| Big Bang theory | The theory that the Universe began from a single, extremely hot and dense point and has been expanding ever since |
+
+## Galaxies in the Universe
+
+1. The **Milky Way** is just one of **many billions** of galaxies in the Universe.
+2. The Milky Way is about **100 000 light-years** across. Light takes 100 000 years to cross it.
+3. The nearest large galaxy, Andromeda, is about 2.5 million light-years away.
+
+## Redshift
+
+Each element gives out or absorbs light at its own set of wavelengths. These show as lines in a spectrum, like a fingerprint.
+
+![Two spectra from violet to red. The top one is from a lab on Earth. The bottom one is from a distant galaxy: the same pattern of dark lines, but every line has moved towards the red end](/images/physics/6-2-3-redshift.svg)
+
+1. When we look at light from a **distant galaxy**, we see the **same pattern** of lines as from a lab on Earth.
+2. But every line has moved towards the **red** (longer wavelength) end of the spectrum.
+3. This **increase in the observed wavelength** is called **redshift**.
+4. Redshift happens when the source is **moving away** from us. The waves are stretched out.
+
+> The same thing happens with sound: a siren sounds lower as an ambulance drives away from you, because the sound waves reaching you are stretched.
+
+## Redshift and the Big Bang
+
+1. Light from **distant galaxies** is **redshifted**. So distant galaxies are **moving away** from us.
+2. Galaxies in **every direction** are moving away. This means the **Universe is expanding**.
+3. If the Universe is expanding, then in the past everything was **closer together**. Going back far enough, everything was squeezed into a single, extremely hot, dense point.
+4. This supports the **Big Bang theory**: the Universe began from a single point about 14 billion years ago and has been expanding ever since.
+
+> Think of dots drawn on a balloon. As you blow it up, every dot moves away from every other dot. No dot is the centre.
+
+## Extended and O Level: further means faster
+
+> **Extended and O Level only.** IGCSE Core students can skip from here to Common mistakes.
+
+When astronomers measure many galaxies, they find a clear pattern:
+
+1. The **further** away a galaxy is, the **greater** its redshift.
+2. A greater redshift means the galaxy is moving away **faster**. So more distant galaxies have a greater **recession speed**.
+
+This is exactly what an expanding Universe would give. On the balloon, dots that start further apart move apart faster.
+
+## Extended only: cosmic microwave background and the Hubble constant
+
+> **Extended only.** IGCSE Core and O Level students can skip this section.
+
+**Cosmic microwave background radiation (CMBR)**
+
+1. Microwave radiation of a particular frequency reaches us from **every direction** in space, almost equally. This is the **cosmic microwave background radiation**.
+2. It was produced **shortly after the Universe began**, when the Universe was very hot.
+3. As the Universe **expanded**, this radiation was stretched to much longer wavelengths. It is now in the **microwave** part of the spectrum.
+4. The CMBR is strong evidence for the Big Bang.
+
+**Measuring speed and distance**
+
+1. The **speed v** at which a galaxy moves away can be found from the **redshift** of its starlight: the bigger the change in wavelength, the faster it moves.
+2. The **distance d** to a far galaxy can be found from the **brightness of a supernova** in it. Supernovae of a certain type all give out about the same amount of light, so the dimmer one looks, the further away it is.
+
+**The Hubble constant**
+
+The ratio of a galaxy's speed to its distance is the same for all galaxies. It is the **Hubble constant, H₀**:
+
+> **H₀ = v ÷ d**
+
+The current estimate is **H₀ = 2.2 × 10⁻¹⁸ per second** (with v in m/s and d in m).
+
+**Problem:** A galaxy is moving away from us at 6.6 × 10⁶ m/s. How far away is it?
+
+1. Rearrange: d = v ÷ H₀.
+2. d = (6.6 × 10⁶) ÷ (2.2 × 10⁻¹⁸).
+3. d = 3.0 × 10²⁴ m.
+
+**Answer:** 3.0 × 10²⁴ m (about 320 million light-years)
+
+**Problem:** A galaxy is 4.0 × 10²⁴ m away. Find its recession speed.
+
+1. v = H₀ × d.
+2. v = 2.2 × 10⁻¹⁸ × 4.0 × 10²⁴.
+3. v = 8.8 × 10⁶ m/s.
+
+**Answer:** 8.8 × 10⁶ m/s
+
+**The age of the Universe**
+
+If everything started at one point and has been moving apart, then time = distance ÷ speed = d ÷ v. Since H₀ = v ÷ d, this is 1 ÷ H₀:
+
+> **age of the Universe ≈ 1 ÷ H₀**
+
+**Problem:** Estimate the age of the Universe in years. (1 year = 3.15 × 10⁷ s.)
+
+1. age = 1 ÷ (2.2 × 10⁻¹⁸) = 4.5 × 10¹⁷ s.
+2. In years: (4.5 × 10¹⁷) ÷ (3.15 × 10⁷) = 1.4 × 10¹⁰ years.
+
+**Answer:** about 1.4 × 10¹⁰ years (14 billion years)
+
+> The answer for d ÷ v is the same for every galaxy. This supports the idea that all the matter in the Universe was once at a **single point**.
+
+## Common mistakes
+
+- Saying redshift means the galaxy **is red**. It means the wavelengths are **longer** than expected.
+- Saying redshift shows the galaxy is moving **towards** us. It shows it is moving **away**.
+- Saying the Big Bang was an explosion at one place in space. Space itself is expanding everywhere.
+- (Extended) Forgetting that H₀ is in **per second**, so v must be in m/s and d in m.
+
+## Exam tips
+
+- Define redshift exactly: an **increase in the observed wavelength** of electromagnetic radiation from **receding** stars and galaxies.
+- For "what is the evidence for the Big Bang?", say: light from distant galaxies is **redshifted**, so they are **moving away**, so the Universe is **expanding**. Extended: also mention the **CMBR**.
+- (Extended) Learn H₀ = v ÷ d and age ≈ 1 ÷ H₀. Write H₀ = 2.2 × 10⁻¹⁸ per second if it is not given.`,
 };
 
 export function getPhysicsNotes(topic: string): string | undefined {
