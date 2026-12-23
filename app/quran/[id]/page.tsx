@@ -45,6 +45,9 @@ export default function Page({ params }: Props) {
   );
 }
 
+// Unknown ids return a real 404.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return Array.from({ length: 114 }, (_, i) => ({ id: String(i + 1) }));
 }

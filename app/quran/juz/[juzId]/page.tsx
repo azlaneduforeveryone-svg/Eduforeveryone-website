@@ -38,6 +38,9 @@ export default function Page({ params }: Props) {
   return <JuzPage juzId={id} />;
 }
 
+// Unknown ids return a real 404.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return Array.from({ length: 30 }, (_, i) => ({ juzId: String(i + 1) }));
 }

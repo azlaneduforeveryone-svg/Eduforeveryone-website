@@ -24,6 +24,15 @@ export default function Page() {
         { name: "Quantitative Reasoning", path: "/gmat/quant" },
       ])} />
       <QuantPractice />
+      <section className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
+        <h1 className="text-xl font-bold text-gray-900 mb-3 font-display">GMAT Quantitative Reasoning practice</h1>
+        <p className="text-sm text-gray-600 leading-relaxed mb-3">
+          This page has Problem Solving questions for the Quantitative Reasoning section of the GMAT Focus Edition. They test arithmetic and algebra, and how well you reason with numbers.
+        </p>
+        <p className="text-sm text-gray-600 leading-relaxed mb-3">
+          Each session gives you 10 questions picked at random, with a 22 minute timer. You can also practise without the timer. At the end you see an estimated section score and an explanation for every question.
+        </p>
+      </section>
     </>
   );
 }

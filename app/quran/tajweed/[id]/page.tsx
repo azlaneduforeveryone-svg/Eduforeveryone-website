@@ -3,6 +3,9 @@ import TajweedQuranReader from "./TajweedQuranReader";
 import { SURAH_META } from "@/lib/quranSurahMeta";
 import { loadTajweedSurah } from "@/lib/quranTajweedServer";
 
+// Unknown ids return a real 404.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return SURAH_META.map(s => ({ id: String(s.number) }));
 }

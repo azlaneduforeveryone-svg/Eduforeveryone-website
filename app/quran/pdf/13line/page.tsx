@@ -33,6 +33,12 @@ export default function Page() {
         { name: "13 Line Tajweed Quran PDF", path: "/quran/pdf/13line" },
       ])} />
       <QuranPDFViewer type="13line" />
+      <section className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
+        <h2 className="text-xl font-bold text-gray-900 mb-3 font-display">13 line colour coded Tajweed Quran PDF</h2>
+        <p className="text-sm text-gray-600 leading-relaxed mb-3">
+          This is a 13 line Quran with 851 pages. The Tajweed rules are marked in colour on every page. It is free to read and has no ads.
+        </p>
+      </section>
     </>
   );
 }

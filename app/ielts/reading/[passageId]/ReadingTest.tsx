@@ -196,8 +196,37 @@ export default function ReadingTest({ passage }: Props) {
   // ── Loading ────────────────────────────────────────────────────────────────
   if (phase === "loading") {
     return (
-      <div className="flex items-center justify-center min-h-[50vh]">
-        <div className="text-gray-400 text-sm">Loading questions…</div>
+      <div className="min-h-screen bg-efe-bg">
+        {/* Same frame as the test phase, so the page does not jump when questions load */}
+        <div className="sticky top-0 z-30 bg-efe-surface border-b border-efe-line shadow-sm">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center gap-2 text-sm text-efe-muted">
+            <Link href="/ielts/reading" className="hover:text-efe-accent transition-colors shrink-0">Reading</Link>
+            <span>›</span>
+            <span className="font-medium text-efe-fg truncate">{passage.title}</span>
+          </div>
+          <div className="h-1 bg-gray-100" />
+        </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex flex-col lg:flex-row gap-6">
+          <div className="lg:w-[55%]">
+            <div className="lg:hidden bg-efe-surface border border-efe-line rounded-xl px-4 py-3 text-sm font-semibold text-efe-fg mb-3">
+              📄 Show Reading Passage
+            </div>
+            <div className="hidden lg:block bg-efe-surface border border-efe-line rounded-2xl p-6 shadow-sm lg:sticky lg:top-[72px] lg:max-h-[calc(100vh-100px)] lg:overflow-y-auto">
+              <div className="flex flex-wrap items-center gap-2 mb-4">
+                <span className="text-xs efe-skill-reading px-2.5 py-1 rounded-full font-medium">{passage.tag}</span>
+                <span className="text-xs bg-efe-bg text-efe-muted px-2.5 py-1 rounded-full">{passage.level}</span>
+                <span className="text-xs bg-efe-bg text-efe-muted px-2.5 py-1 rounded-full">~{passage.wordCount} words</span>
+              </div>
+              <h1 className="text-xl font-bold text-efe-fg mb-5 font-display">{passage.title}</h1>
+              {passage.text.split("\n\n").map((para, i) => (
+                <p key={i} className="text-gray-700 leading-[1.9] mb-4 last:mb-0 text-[0.94rem]">{para}</p>
+              ))}
+            </div>
+          </div>
+          <div className="lg:w-[45%]">
+            <div className="bg-efe-surface border border-efe-line rounded-xl p-4 text-sm text-efe-muted">Loading questions…</div>
+          </div>
+        </div>
       </div>
     );
   }

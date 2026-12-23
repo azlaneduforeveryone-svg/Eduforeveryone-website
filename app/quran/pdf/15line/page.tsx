@@ -33,6 +33,12 @@ export default function Page() {
         { name: "15 Line Quran PDF", path: "/quran/pdf/15line" },
       ])} />
       <QuranPDFViewer type="15line" />
+      <section className="max-w-4xl mx-auto px-4 sm:px-6 py-10">
+        <h2 className="text-xl font-bold text-gray-900 mb-3 font-display">15 line Quran PDF in Uthmani script</h2>
+        <p className="text-sm text-gray-600 leading-relaxed mb-3">
+          This is a traditional 15 line Quran in Uthmani script with 612 pages. It is free to read and has no ads.
+        </p>
+      </section>
     </>
   );
 }
