@@ -1,5 +1,5 @@
 // app/api/writing/route.ts
-import { requireAiQuota } from '@/lib/server/aiGuard';
+import { aiTimeLeft, isTimeout, requireAiQuota } from '@/lib/server/aiGuard';
 
 export const runtime = 'edge';
 
@@ -19,11 +19,9 @@ const json = (data: unknown, status = 200) =>
   });
 
 export async function POST(req: Request) {
+  const startedAt = Date.now();
   const apiKey = process.env.DEEPSEEK_API_KEY;
   if (!apiKey) return json({ error: 'Server configuration error.' }, 500);
-
-  const quota = await requireAiQuota(req);
-  if (!quota.ok) return json({ error: quota.error }, quota.status);
 
   const body = await req.json().catch(() => null);
   if (!body) return json({ error: 'Invalid JSON body.' }, 400);
@@ -40,6 +38,10 @@ export async function POST(req: Request) {
 
   if (typeof studentResponse !== 'string' || studentResponse.length < 50 || studentResponse.length > 10000)
     return json({ error: 'Response must be between 50 and 10,000 characters.' }, 400);
+
+  // Checked last, so an invalid request does not use up a daily AI request.
+  const quota = await requireAiQuota(req);
+  if (!quota.ok) return json({ error: quota.error }, quota.status);
 
   const wordCount = studentResponse.trim().split(/\s+/).length;
 
@@ -166,6 +168,7 @@ Return ONLY valid JSON as specified.`;
         temperature: 0.3,
         response_format: { type: 'json_object' },
       }),
+      signal: aiTimeLeft(startedAt),
     });
 
     if (!deepseekRes.ok) {
@@ -216,6 +219,10 @@ Return ONLY valid JSON as specified.`;
           : 'Focus on the weakest criterion above.',
     });
   } catch (err: unknown) {
+    if (isTimeout(err)) {
+      console.error('[writing] DeepSeek timed out');
+      return json({ error: 'Scoring took too long. Please try again in a minute.' }, 504);
+    }
     console.error('[writing] Unexpected error:', err);
     return json(
       { error: 'Failed to reach scoring service. Check your connection and try again.' },

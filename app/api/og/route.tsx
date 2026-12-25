@@ -49,7 +49,7 @@ export async function GET(req: Request) {
                 fontWeight: 700,
               }}
             >
-              Topic {topic}
+              {`Topic ${topic}`}
             </div>
           ) : null}
         </div>

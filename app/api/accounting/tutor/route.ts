@@ -20,7 +20,7 @@ import { getMathsNotes } from "@/lib/courses/mathsNotes";
 import { getMathsTopicByCode } from "@/lib/courses/mathsSyllabus";
 import { getPhysicsNotes } from "@/lib/courses/physicsNotes";
 import { getPhysicsTopicByCode } from "@/lib/courses/physicsSyllabus";
-import { requireAiQuota } from "@/lib/server/aiGuard";
+import { aiTimeLeft, isTimeout, requireAiQuota } from "@/lib/server/aiGuard";
 
 export const runtime = "edge";
 
@@ -38,20 +38,11 @@ const json = (data: unknown, status = 200) =>
 type Turn = { role: "user" | "assistant"; content: string };
 
 export async function POST(req: Request) {
+  const startedAt = Date.now();
   const deepseekKey = process.env.DEEPSEEK_API_KEY;
   if (!deepseekKey) {
     return json({ error: "The tutor is not set up yet. Please try again later." }, 500);
   }
-
-  // ── Auth & Daily Quota ──
-  const quota = await requireAiQuota(req);
-  if (!quota.ok) {
-    return json(
-      quota.status === 429 ? { error: quota.error, remaining: 0 } : { error: quota.error },
-      quota.status
-    );
-  }
-  const { remaining } = quota;
 
   // ── Input ──
   const body = (await req.json().catch(() => null)) as
@@ -100,6 +91,17 @@ export async function POST(req: Request) {
         .slice(-MAX_HISTORY_TURNS * 2)
         .map((t) => ({ role: t.role, content: t.content.slice(0, MAX_HISTORY_CHARS) }))
     : [];
+
+  // ── Auth & Daily Quota ──
+  // Checked last, so an invalid request does not use up a daily AI request.
+  const quota = await requireAiQuota(req);
+  if (!quota.ok) {
+    return json(
+      quota.status === 429 ? { error: quota.error, remaining: 0 } : { error: quota.error },
+      quota.status
+    );
+  }
+  const { remaining } = quota;
 
   // ── Prompt ──
   const mathsPrompt = `You are a friendly, patient maths tutor for Cambridge O Level Mathematics (4024) and IGCSE Mathematics (0580), Core and Extended.
@@ -196,6 +198,7 @@ ${notes}`;
         temperature: 0.3,
         max_tokens: 700,
       }),
+      signal: aiTimeLeft(startedAt),
     });
     if (!res.ok) {
       console.error(`[tutor] DeepSeek error ${res.status}:`, await res.text().catch(() => ""));
@@ -209,6 +212,10 @@ ${notes}`;
     const clean = answer.replace(/\s*[–—]\s*/g, ", ").replace(/→|->|=>/g, "to");
     return json({ answer: clean, remaining });
   } catch (e) {
+    if (isTimeout(e)) {
+      console.error("[tutor] DeepSeek timed out");
+      return json({ error: "The tutor took too long to answer. Please try again in a minute.", remaining }, 504);
+    }
     console.error("[tutor] request failed:", e);
     return json({ error: "The tutor could not answer just now. Please try again.", remaining }, 502);
   }

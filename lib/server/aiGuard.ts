@@ -4,6 +4,20 @@
 
 export const DAILY_LIMIT = 10;
 
+// Edge functions must start replying within 25 seconds, so each AI request
+// gets 23 seconds in total and still has time to send a clear error.
+const AI_TOTAL_MS = 23_000;
+const GUARD_CALL_MS = 5_000;
+
+/** Stops an AI call when the request that began at startedAt runs out of time. */
+export function aiTimeLeft(startedAt: number): AbortSignal {
+  return AbortSignal.timeout(Math.max(1, AI_TOTAL_MS - (Date.now() - startedAt)));
+}
+
+export function isTimeout(e: unknown): boolean {
+  return (e as { name?: string } | null)?.name === "TimeoutError";
+}
+
 export type AiQuotaResult =
   | { ok: true; uid: string; remaining: number }
   | { ok: false; status: number; error: string };
@@ -23,6 +37,7 @@ export async function verifyFirebaseIdToken(
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ idToken }),
+      signal: AbortSignal.timeout(GUARD_CALL_MS),
     }
   );
   if (!res.ok) return null;
@@ -63,7 +78,10 @@ async function readUsage(
 ): Promise<number> {
   const res = await fetch(
     `https://firestore.googleapis.com/v1/${usageDocPath(projectId, uid, date)}`,
-    { headers: firestoreHeaders(idToken, appCheckToken) }
+    {
+      headers: firestoreHeaders(idToken, appCheckToken),
+      signal: AbortSignal.timeout(GUARD_CALL_MS),
+    }
   );
   if (res.status === 404) return 0;
   if (!res.ok) throw new Error(`usage read ${res.status}`);
@@ -93,6 +111,7 @@ async function bumpUsage(
           },
         ],
       }),
+      signal: AbortSignal.timeout(GUARD_CALL_MS),
     }
   );
   return res.ok;
