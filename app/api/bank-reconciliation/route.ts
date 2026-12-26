@@ -39,6 +39,7 @@ import { applyMapping } from "../../../lib/bank-reconciliation/mapping";
 import { reconcile } from "../../../lib/bank-reconciliation/engine";
 import { buildReconciliationWorkbook } from "../../../lib/bank-reconciliation/statement";
 import { getReconType } from "../../../lib/bank-reconciliation/reconTypes";
+import { errorText, log } from "../../../lib/server/log";
 import type { ColumnMapping } from "../../../lib/bank-reconciliation/types";
 
 // ExcelJS needs Node APIs (Buffer, etc.) - this route can't run on the
@@ -158,7 +159,7 @@ export async function POST(req: NextRequest) {
       },
     });
   } catch (err) {
-    console.error("Reconciliation error:", err);
+    log("error", "reconciliation_failed", { error: errorText(err) });
     return NextResponse.json(
       { error: err instanceof Error ? err.message : "Something went wrong processing the files." },
       { status: 500 }

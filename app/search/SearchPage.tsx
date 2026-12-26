@@ -3,6 +3,8 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { fuzzySearch, type SearchEntry } from "@/lib/search/fuzzy";
 import { useSearchIndex } from "@/lib/search/useSearchIndex";
+import { useDebounced } from "@/lib/search/useDebounced";
+import SkeletonRows from "@/components/ui/Skeleton";
 
 const POPULAR = [
   "quran", "depreciation", "osmosis", "photosynthesis", "ielts writing",
@@ -33,6 +35,7 @@ export default function SearchPage() {
   const [query, setQuery] = useState("");
   const [catFilter, setCatFilter] = useState("All");
   const { index, ensure } = useSearchIndex();
+  const settled = useDebounced(query);
 
   // Load the index straight away on this page, and seed the query from ?q=
   // (shareable search links and the WebSite SearchAction target).
@@ -43,8 +46,8 @@ export default function SearchPage() {
   }, [ensure]);
 
   const results: SearchEntry[] = useMemo(
-    () => (index && query.trim().length >= 2 ? fuzzySearch(index, query, 40) : []),
-    [index, query]
+    () => (index && settled.trim().length >= 2 ? fuzzySearch(index, settled, 40) : []),
+    [index, settled]
   );
   const categories = useMemo(
     () => ["All", ...Array.from(new Set(results.map((r) => r.c)))],
@@ -52,9 +55,9 @@ export default function SearchPage() {
   );
   const filtered = catFilter === "All" ? results : results.filter((r) => r.c === catFilter);
 
-  useEffect(() => setCatFilter("All"), [query]);
+  useEffect(() => setCatFilter("All"), [settled]);
 
-  const searching = query.trim().length >= 2;
+  const searching = settled.trim().length >= 2;
 
   return (
     <div className="efe-page min-h-screen">
@@ -109,7 +112,7 @@ export default function SearchPage() {
               ))}
             </div>
             <p className="text-sm text-efe-muted mb-4">
-              {filtered.length} result{filtered.length !== 1 ? "s" : ""} for <strong>&ldquo;{query}&rdquo;</strong>
+              {filtered.length} result{filtered.length !== 1 ? "s" : ""} for <strong>&ldquo;{settled}&rdquo;</strong>
               {catFilter !== "All" && ` in ${catFilter}`}
             </p>
           </>
@@ -149,7 +152,7 @@ export default function SearchPage() {
           </div>
         )}
 
-        {searching && !index && <p className="text-sm text-efe-muted">Loading…</p>}
+        {searching && !index && <SkeletonRows label="Loading search results" />}
       </div>
     </div>
   );

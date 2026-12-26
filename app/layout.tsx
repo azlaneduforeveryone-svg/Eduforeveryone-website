@@ -13,6 +13,7 @@ import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import Script from 'next/script';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import JsonLd from '@/components/JsonLd';
 import { AuthProvider } from '@/contexts/AuthContext';
 import { SOCIAL_LINKS } from '@/lib/social';
@@ -184,6 +185,7 @@ export default function RootLayout({
             className="lg:hidden h-14 pb-[env(safe-area-inset-bottom)]"
           />
           <MobileTabBar />
+          <SpeedInsights />
 
         </AuthProvider>
       </body>

@@ -22,6 +22,7 @@ import { getPhysicsNotes } from "@/lib/courses/physicsNotes";
 import { getPhysicsTopicByCode } from "@/lib/courses/physicsSyllabus";
 import { closeCutAnswer } from "@/lib/courses/tutorText";
 import { aiTimeLeft, isTimeout, requireAiQuota } from "@/lib/server/aiGuard";
+import { errorText, log } from "@/lib/server/log";
 
 export const runtime = "edge";
 
@@ -204,7 +205,8 @@ ${notes}`;
       signal: aiTimeLeft(startedAt),
     });
     if (!res.ok) {
-      console.error(`[tutor] DeepSeek error ${res.status}:`, await res.text().catch(() => ""));
+      const detail = await res.text().catch(() => "");
+      log("error", "ai_error", { route: "tutor", course, status: res.status, detail: detail.slice(0, 300) });
       return json({ error: "The tutor could not answer just now. Please try again.", remaining }, 502);
     }
     const data = (await res.json()) as {
@@ -213,7 +215,13 @@ ${notes}`;
     };
     const choice = data.choices?.[0];
     const cut = choice?.finish_reason === "length";
-    if (cut) console.warn(`[tutor] answer cut off (${course} ${topic}, ${data.usage?.completion_tokens} tokens)`);
+    log(cut ? "warn" : "info", cut ? "ai_cut_off" : "ai_ok", {
+      route: "tutor",
+      course,
+      topic,
+      ms: Date.now() - startedAt,
+      tokens: data.usage?.completion_tokens,
+    });
     const answer = (choice?.message?.content ?? "").trim();
     if (!answer) return json({ error: "The tutor gave an empty answer. Please try again.", remaining }, 502);
 
@@ -222,10 +230,10 @@ ${notes}`;
     return json({ answer: cut ? closeCutAnswer(clean) : clean, remaining });
   } catch (e) {
     if (isTimeout(e)) {
-      console.error("[tutor] DeepSeek timed out");
+      log("error", "ai_timeout", { route: "tutor", course, ms: Date.now() - startedAt });
       return json({ error: "The tutor took too long to answer. Please try again in a minute.", remaining }, 504);
     }
-    console.error("[tutor] request failed:", e);
+    log("error", "ai_failed", { route: "tutor", course, error: errorText(e) });
     return json({ error: "The tutor could not answer just now. Please try again.", remaining }, 502);
   }
 }

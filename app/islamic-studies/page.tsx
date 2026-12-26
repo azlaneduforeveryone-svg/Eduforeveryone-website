@@ -32,7 +32,7 @@ const resources = [
   },
   {
     href: "/quiz/islamic-quiz",
-    image: "/Islamic_Quiz_Logo.jpeg", emoji: null,
+    image: "/Islamic_Quiz_Logo_192.webp", emoji: null,
     title: "Islamic Quiz", titleAr: "الاختبار الإسلامي",
     description: "Test your Islamic knowledge across 7 categories in English, Urdu and Hindi. Quran, Hadith, Fiqh, Seerah, History, Pillars of Islam and 99 Names of Allah.",
     tags: ["7 Categories","4 Difficulty Levels","3 Languages"],

@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { HomeIcon } from "./HomeIcons";
 import { fuzzySearch } from "@/lib/search/fuzzy";
 import { useSearchIndex } from "@/lib/search/useSearchIndex";
+import { useDebounced } from "@/lib/search/useDebounced";
 
 /**
  * Home page search box with suggestions as you type.
@@ -18,16 +19,17 @@ export default function HomeSearch() {
   const [active, setActive] = useState(-1);
   const router = useRouter();
   const { index, ensure } = useSearchIndex();
+  const settled = useDebounced(query);
   const wrapRef = useRef<HTMLFormElement>(null);
   const listId = useId();
 
   const hits = useMemo(
-    () => (index && query.trim().length >= 2 ? fuzzySearch(index, query, 8) : []),
-    [index, query]
+    () => (index && settled.trim().length >= 2 ? fuzzySearch(index, settled, 8) : []),
+    [index, settled]
   );
-  const showList = open && query.trim().length >= 2 && index !== null;
+  const showList = open && settled.trim().length >= 2 && index !== null;
 
-  useEffect(() => setActive(-1), [query]);
+  useEffect(() => setActive(-1), [query, settled]);
 
   useEffect(() => {
     const onDown = (e: MouseEvent) => {

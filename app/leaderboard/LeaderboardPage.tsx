@@ -1,5 +1,6 @@
 "use client";
 // app/leaderboard/LeaderboardPage.tsx
+import SkeletonRows from "@/components/ui/Skeleton";
 import { useEffect, useState } from "react";
 import { getGlobalLeaderboard, getCategoryLeaderboard } from "@/lib/firebaseDB";
 import { useAuth } from "@/contexts/AuthContext";
@@ -74,9 +75,7 @@ export default function LeaderboardPage() {
         {/* Leaderboard list */}
         <div className="efe-card overflow-hidden shadow-sm">
           {loading ? (
-            <div className="flex items-center justify-center py-16">
-              <div className="w-8 h-8 border-4 border-efe-accent border-t-transparent rounded-full animate-spin" />
-            </div>
+            <SkeletonRows rows={8} label="Loading the leaderboard" className="p-4" />
           ) : entries.length === 0 ? (
             <div className="text-center py-16">
               <p className="text-4xl mb-3">📭</p>

@@ -1,5 +1,6 @@
 // app/api/writing/route.ts
 import { aiTimeLeft, isTimeout, requireAiQuota } from '@/lib/server/aiGuard';
+import { errorText, log } from '@/lib/server/log';
 
 export const runtime = 'edge';
 
@@ -172,8 +173,8 @@ Return ONLY valid JSON as specified.`;
     });
 
     if (!deepseekRes.ok) {
-      const errorText = await deepseekRes.text();
-      console.error(`[writing] DeepSeek error ${deepseekRes.status}:`, errorText);
+      const detail = await deepseekRes.text().catch(() => "");
+      log("error", "ai_error", { route: "writing", status: deepseekRes.status, detail: detail.slice(0, 300) });
       return json({ error: `DeepSeek API error: ${deepseekRes.status}` }, 502);
     }
 
@@ -181,7 +182,7 @@ Return ONLY valid JSON as specified.`;
     const rawContent = deepseekData.choices?.[0]?.message?.content;
 
     if (!rawContent) {
-      console.error('[writing] No content in DeepSeek response', deepseekData);
+      log("error", "ai_empty", { route: "writing" });
       return json({ error: 'Invalid response from scoring service.' }, 502);
     }
 
@@ -194,7 +195,7 @@ Return ONLY valid JSON as specified.`;
     try {
       parsed = JSON.parse(cleaned);
     } catch (err) {
-      console.error('[writing] JSON parse failed. Raw output:', cleaned, err);
+      log("error", "ai_bad_json", { route: "writing", length: cleaned.length, error: errorText(err) });
       return json({ error: 'Could not parse scores. Please try again.' }, 502);
     }
 
@@ -206,6 +207,7 @@ Return ONLY valid JSON as specified.`;
           : 'No specific feedback provided.',
     });
 
+    log("info", "ai_ok", { route: "writing", ms: Date.now() - startedAt });
     return json({
       overall: clamp(parsed.overall),
       ta: safe('ta'),
@@ -220,10 +222,10 @@ Return ONLY valid JSON as specified.`;
     });
   } catch (err: unknown) {
     if (isTimeout(err)) {
-      console.error('[writing] DeepSeek timed out');
+      log("error", "ai_timeout", { route: "writing", ms: Date.now() - startedAt });
       return json({ error: 'Scoring took too long. Please try again in a minute.' }, 504);
     }
-    console.error('[writing] Unexpected error:', err);
+    log("error", "ai_failed", { route: "writing", error: errorText(err) });
     return json(
       { error: 'Failed to reach scoring service. Check your connection and try again.' },
       502

@@ -85,7 +85,7 @@ export default function IslamicQuizGame() {
   useEffect(() => {
     getAdminQuizQuestions()
       .then(data => {
-        setFirebaseQs(data as Question[]);
+        setFirebaseQs(data as unknown as Question[]);
         setFbLoading(false);
       })
       .catch(() => setFbLoading(false));
@@ -362,7 +362,7 @@ export default function IslamicQuizGame() {
       {/* Game Over */}
       {gameOver && (
         <div className="bg-gradient-to-b from-teal-50 to-white border border-teal-100 rounded-2xl p-6 text-center">
-          <img src="/Islamic_Quiz_Logo.jpeg" alt="Islamic Quiz" className="w-16 h-16 object-contain mx-auto mb-2 rounded-xl" />
+          <img src="/Islamic_Quiz_Logo_192.webp" alt="Islamic Quiz" width={64} height={64} className="w-16 h-16 object-contain mx-auto mb-2 rounded-xl" />
           <p className="text-4xl font-black text-teal-600 my-2">{score}</p>
           <p className="text-lg font-bold text-gray-900 mb-1">{correct}/{qList.length} {u.correct}</p>
           <p className="text-gray-500 text-sm mb-4">{msg}</p>

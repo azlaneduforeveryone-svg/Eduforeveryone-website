@@ -4,7 +4,7 @@
 // Falls back to local data if Firebase is empty or fails
 
 import { useState, useEffect } from "react";
-import { getCollectionData } from "./adminDB";
+import { getPublicCollection } from "./adminDB";
 
 export function useAdminCollection<T>(
   collectionName: string,
@@ -16,7 +16,7 @@ export function useAdminCollection<T>(
   const [fromFirebase, setFromFirebase] = useState(false);
 
   useEffect(() => {
-    getCollectionData(collectionName)
+    getPublicCollection(collectionName)
       .then(raw => {
         if (raw.length > 0) {
           const transformed = transform(raw);

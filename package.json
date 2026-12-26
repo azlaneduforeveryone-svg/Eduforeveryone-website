@@ -15,12 +15,15 @@
     "quran:build-search": "tsx scripts/quran-search-data.ts build",
     "start": "next start",
     "lint": "next lint",
+    "test:unit": "tsx --test tests/unit.test.ts",
+    "test": "npx -y firebase-tools@16.0.1 emulators:exec --only auth,firestore --project demo-efe \"tsx --test --test-force-exit tests/unit.test.ts tests/saving.test.ts\"",
     "validate": "tsx scripts/validate-gmat.ts",
     "validate:duas": "tsx scripts/validate-duas.ts",
     "images:sizes": "tsx scripts/image-sizes.ts",
     "check-links": "blc https://eduforeveryone.com -ro --exclude britishcouncil.org --exclude idp.com"
   },
   "dependencies": {
+    "@vercel/speed-insights": "^2.1.1",
     "exceljs": "^4.4.0",
     "firebase": "^12.14.0",
     "next": "14.2.35",

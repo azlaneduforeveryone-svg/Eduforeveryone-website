@@ -1,5 +1,6 @@
 "use client";
 // app/profile/ProfilePage.tsx
+import SkeletonRows from "@/components/ui/Skeleton";
 import { useEffect, useState } from "react";
 import { useAuth } from "@/contexts/AuthContext";
 import {
@@ -124,8 +125,8 @@ export default function ProfilePage() {
   }, [user]);
 
   if (loading || fetching) return (
-    <div className="efe-page flex items-center justify-center min-h-64">
-      <div className="w-10 h-10 border-4 border-efe-accent border-t-transparent rounded-full animate-spin" />
+    <div className="efe-page min-h-screen">
+      <SkeletonRows rows={6} label="Loading your profile" className="max-w-4xl mx-auto px-4 sm:px-6 py-10" />
     </div>
   );
 

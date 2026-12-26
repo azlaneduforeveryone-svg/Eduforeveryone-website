@@ -2,6 +2,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import crypto from "crypto";
 import { verifyFirebaseIdToken } from "@/lib/server/aiGuard";
+import { log } from "@/lib/server/log";
 
 const ADMIN_UID = "Vbw90jysj8c4X4R02sPmdNKjvrf2";
 const MAX_ATTEMPTS = 5;
@@ -51,7 +52,7 @@ export async function POST(req: NextRequest) {
   const ADMIN_SECRET   = process.env.ADMIN_SECRET;
 
   if (!ADMIN_PASSWORD || !ADMIN_SECRET) {
-    console.error("[admin] ADMIN_PASSWORD or ADMIN_SECRET not set in env");
+    log("error", "admin_not_configured");
     return NextResponse.json({ error: "Server not configured" }, { status: 500 });
   }
 

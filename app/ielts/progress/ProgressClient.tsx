@@ -1,4 +1,5 @@
 "use client";
+import SkeletonRows from "@/components/ui/Skeleton";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { useAuth } from "@/contexts/AuthContext";
@@ -114,9 +115,8 @@ export default function ProgressClient() {
   if (authLoading || dataLoading) {
     return (
       <div className="efe-page">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 py-16 text-center">
-          <div className="w-8 h-8 border-4 border-efe-line border-t-efe-accent rounded-full animate-spin mx-auto mb-4" />
-          <p className="text-efe-muted text-sm">Loading your progress…</p>
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 py-16">
+          <SkeletonRows rows={6} label="Loading your progress" />
         </div>
       </div>
     );

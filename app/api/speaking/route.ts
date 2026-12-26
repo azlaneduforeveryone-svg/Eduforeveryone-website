@@ -1,5 +1,6 @@
 // app/api/speaking/route.ts
 import { aiTimeLeft, isTimeout, requireAiQuota } from "@/lib/server/aiGuard";
+import { errorText, log } from "@/lib/server/log";
 
 export const runtime = "edge";
 
@@ -96,15 +97,15 @@ Grade ONLY lexical resource, grammar and coherence from this transcript. Return 
     });
 
     if (!res.ok) {
-      const errorText = await res.text();
-      console.error(`[speaking] DeepSeek error ${res.status}:`, errorText);
+      const detail = await res.text().catch(() => "");
+      log("error", "ai_error", { route: "speaking", status: res.status, detail: detail.slice(0, 300) });
       return json({ error: `Scoring service error (${res.status}). Please try again.` }, 502);
     }
 
     const data = await res.json();
     const rawContent = data.choices?.[0]?.message?.content;
     if (!rawContent) {
-      console.error("[speaking] No content in DeepSeek response", data);
+      log("error", "ai_empty", { route: "speaking" });
       return json({ error: "Invalid response from scoring service." }, 502);
     }
 
@@ -114,7 +115,7 @@ Grade ONLY lexical resource, grammar and coherence from this transcript. Return 
     try {
       parsed = JSON.parse(cleaned);
     } catch (err) {
-      console.error("[speaking] JSON parse failed. Raw:", cleaned, err);
+      log("error", "ai_bad_json", { route: "speaking", length: cleaned.length, error: errorText(err) });
       return json({ error: "Could not parse scores. Please try again." }, 502);
     }
 
@@ -132,6 +133,7 @@ Grade ONLY lexical resource, grammar and coherence from this transcript. Return 
     // Recompute overall from the three assessed criteria so it is always consistent.
     const overall = clamp((lr.score + gra.score + coh.score) / 3);
 
+    log("info", "ai_ok", { route: "speaking", ms: Date.now() - startedAt });
     return json({
       overall,
       scope: "text", // signals to the UI that pronunciation/full fluency were not graded
@@ -144,10 +146,10 @@ Grade ONLY lexical resource, grammar and coherence from this transcript. Return 
     });
   } catch (err: unknown) {
     if (isTimeout(err)) {
-      console.error("[speaking] DeepSeek timed out");
+      log("error", "ai_timeout", { route: "speaking", ms: Date.now() - startedAt });
       return json({ error: "Scoring took too long. Please try again in a minute." }, 504);
     }
-    console.error("[speaking] Unexpected error:", err);
+    log("error", "ai_failed", { route: "speaking", error: errorText(err) });
     return json({ error: "Failed to reach the scoring service. Check your connection and try again." }, 502);
   }
 }

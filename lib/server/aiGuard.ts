@@ -2,6 +2,8 @@
 // Shared server-side guard for paid AI routes (Edge runtime compatible).
 // Uses Firebase Identity Toolkit + Firestore REST API with the user's own ID token.
 
+import { errorText, log } from "@/lib/server/log";
+
 export const DAILY_LIMIT = 10;
 
 // Edge functions must start replying within 25 seconds, so each AI request
@@ -146,7 +148,7 @@ export async function requireAiQuota(req: Request): Promise<AiQuotaResult> {
   try {
     used = await readUsage(projectId, idToken, uid, date, appCheckToken);
   } catch (e) {
-    console.error("[aiGuard] usage read failed:", e);
+    log("error", "ai_usage_read_failed", { error: errorText(e) });
     return { ok: false, status: 503, error: "AI feedback is not available right now. Please try again later." };
   }
 
@@ -160,7 +162,7 @@ export async function requireAiQuota(req: Request): Promise<AiQuotaResult> {
 
   const counted = await bumpUsage(projectId, idToken, uid, date, appCheckToken).catch(() => false);
   if (!counted) {
-    console.error("[aiGuard] usage write refused (check aiTutorUsage rule in firestore.rules)");
+    log("error", "ai_usage_write_refused", { hint: "check the aiTutorUsage rule in firestore.rules" });
     return { ok: false, status: 503, error: "AI feedback is not available right now. Please try again later." };
   }
 

@@ -1,6 +1,7 @@
 "use client";
 // A student's own practice-exam results, across every subject. Only the signed-in student
 // can read these (enforced by firestore.rules).
+import SkeletonRows from "@/components/ui/Skeleton";
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import PageHeader from "@/components/ui/PageHeader";
@@ -48,7 +49,7 @@ export default function MyResultsClient() {
       />
       <main className="max-w-4xl mx-auto px-4 sm:px-6 py-10 flex-1 w-full space-y-6">
         {loading ? (
-          <p className="text-efe-muted">Checking your account…</p>
+          <SkeletonRows rows={4} label="Checking your account" />
         ) : !user ? (
           <div className="efe-card p-6 space-y-3">
             <p className="font-semibold text-efe-fg">Sign in to see your results.</p>
@@ -59,7 +60,7 @@ export default function MyResultsClient() {
         ) : error ? (
           <p className="text-red-700">Your results could not be loaded. Please refresh the page.</p>
         ) : !attempts ? (
-          <p className="text-efe-muted">Loading your results…</p>
+          <SkeletonRows rows={4} label="Loading your results" />
         ) : attempts.length === 0 ? (
           <div className="efe-card p-6 space-y-3">
             <p className="font-semibold text-efe-fg">You have not handed in a practice exam yet.</p>
