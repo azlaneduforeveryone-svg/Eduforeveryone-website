@@ -137,7 +137,7 @@ export default function NotesContent({ notes }: { notes: string }) {
 
         if (lines.every((l) => /^\s*\d+\.\s+/.test(l))) {
           return (
-            <ol key={key} className="list-decimal pl-6 space-y-1.5">
+            <ol key={key} start={parseInt(first, 10)} className="list-decimal pl-6 space-y-1.5">
               {lines.map((l, li) => (
                 <li key={`${key}-li${li}`}>{inline(l.replace(/^\s*\d+\.\s+/, ""), `${key}-li${li}`)}</li>
               ))}

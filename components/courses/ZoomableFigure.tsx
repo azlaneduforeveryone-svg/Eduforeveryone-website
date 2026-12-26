@@ -4,6 +4,7 @@
 // so labels are readable on small phones. Esc or the Close button closes it.
 
 import { useEffect, useRef, useState } from "react";
+import { imageSize } from "@/lib/courses/imageSize";
 
 export default function ZoomableFigure({ src, caption }: { src: string; caption: string }) {
   const [open, setOpen] = useState(false);
@@ -34,6 +35,7 @@ export default function ZoomableFigure({ src, caption }: { src: string; caption:
         <img
           src={src}
           alt={caption}
+          {...imageSize(src)}
           loading="lazy"
           decoding="async"
           className="w-full h-auto bg-white border-y sm:border border-efe-line sm:rounded-xl"

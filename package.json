@@ -17,6 +17,7 @@
     "lint": "next lint",
     "validate": "tsx scripts/validate-gmat.ts",
     "validate:duas": "tsx scripts/validate-duas.ts",
+    "images:sizes": "tsx scripts/image-sizes.ts",
     "check-links": "blc https://eduforeveryone.com -ro --exclude britishcouncil.org --exclude idp.com"
   },
   "dependencies": {

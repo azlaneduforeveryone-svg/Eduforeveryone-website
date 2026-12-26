@@ -20,6 +20,7 @@ import { getMathsNotes } from "@/lib/courses/mathsNotes";
 import { getMathsTopicByCode } from "@/lib/courses/mathsSyllabus";
 import { getPhysicsNotes } from "@/lib/courses/physicsNotes";
 import { getPhysicsTopicByCode } from "@/lib/courses/physicsSyllabus";
+import { closeCutAnswer } from "@/lib/courses/tutorText";
 import { aiTimeLeft, isTimeout, requireAiQuota } from "@/lib/server/aiGuard";
 
 export const runtime = "edge";
@@ -196,7 +197,9 @@ ${notes}`;
         model: "deepseek-v4-flash",
         messages,
         temperature: 0.3,
-        max_tokens: 700,
+        // The model thinks before it answers, and that thinking counts towards max_tokens.
+        reasoning_effort: "low",
+        max_tokens: 2500,
       }),
       signal: aiTimeLeft(startedAt),
     });
@@ -204,13 +207,19 @@ ${notes}`;
       console.error(`[tutor] DeepSeek error ${res.status}:`, await res.text().catch(() => ""));
       return json({ error: "The tutor could not answer just now. Please try again.", remaining }, 502);
     }
-    const data = (await res.json()) as { choices?: { message?: { content?: string } }[] };
-    const answer = (data.choices?.[0]?.message?.content ?? "").trim();
+    const data = (await res.json()) as {
+      choices?: { message?: { content?: string }; finish_reason?: string }[];
+      usage?: { completion_tokens?: number };
+    };
+    const choice = data.choices?.[0];
+    const cut = choice?.finish_reason === "length";
+    if (cut) console.warn(`[tutor] answer cut off (${course} ${topic}, ${data.usage?.completion_tokens} tokens)`);
+    const answer = (choice?.message?.content ?? "").trim();
     if (!answer) return json({ error: "The tutor gave an empty answer. Please try again.", remaining }, 502);
 
     // Keep the site's no-dash style
     const clean = answer.replace(/\s*[–—]\s*/g, ", ").replace(/→|->|=>/g, "to");
-    return json({ answer: clean, remaining });
+    return json({ answer: cut ? closeCutAnswer(clean) : clean, remaining });
   } catch (e) {
     if (isTimeout(e)) {
       console.error("[tutor] DeepSeek timed out");

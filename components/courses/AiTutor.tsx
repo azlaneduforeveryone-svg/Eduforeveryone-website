@@ -9,6 +9,7 @@ import { useAuth } from "@/contexts/AuthContext";
 import { getAppCheckHeader } from "@/lib/appCheck";
 import { track } from "@/lib/analytics";
 import NotesContent from "@/components/courses/NotesContent";
+import { separateLists } from "@/lib/courses/tutorText";
 
 type Turn = { role: "user" | "assistant"; content: string };
 
@@ -172,7 +173,7 @@ export default function AiTutor({
                 <div className="text-[11px] font-bold uppercase tracking-wider text-efe-accent-ink mb-2">
                   AI tutor
                 </div>
-                <NotesContent notes={t.content} />
+                <NotesContent notes={separateLists(t.content)} />
               </div>
             )
           )}

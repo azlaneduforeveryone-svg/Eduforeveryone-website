@@ -738,6 +738,9 @@ export default function ReconciliationClient({ rt }: { rt: ReconType }) {
       form.set("bookClosingBalance", bookClosing);
 
       const res = await fetch("/api/bank-reconciliation", { method: "POST", body: form });
+      if (res.status === 429) {
+        throw new Error("You have reached the limit of 10 reconciliations in 10 minutes. Please wait a few minutes and try again.");
+      }
       if (!res.ok) {
         const body = await res.json().catch(() => ({}));
         throw new Error(body.error || `Request failed (${res.status})`);
