@@ -1,6 +1,6 @@
 // Signs students in, saves results with the site's own code, and checks them against
 // firestore.rules. Uses Firebase's local test database, never the live one.
-// Run: npm test (needs Java)
+// Run: npm test (needs Java 25 or newer)
 import test, { before } from "node:test";
 import assert from "node:assert/strict";
 import type { User } from "firebase/auth";
