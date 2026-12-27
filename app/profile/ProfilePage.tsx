@@ -1,5 +1,6 @@
 "use client";
 // app/profile/ProfilePage.tsx
+import { LEADERBOARD_ON } from "@/lib/siteFlags";
 import SkeletonRows from "@/components/ui/Skeleton";
 import { useEffect, useState } from "react";
 import { useAuth } from "@/contexts/AuthContext";
@@ -158,7 +159,7 @@ export default function ProfilePage() {
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 mb-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
             <div>
               <p className="text-sm font-semibold text-amber-900">
-                Verify your email to appear on leaderboards and use AI feedback.
+                Verify your email to use AI feedback.
               </p>
               {verifyMsg && <p className="text-xs text-amber-700 mt-1">{verifyMsg}</p>}
             </div>
@@ -214,10 +215,10 @@ export default function ProfilePage() {
 
         {/* Stats grid */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
-          <StatCard href="/leaderboard"          label="Total Score"    value={(profile?.totalScore || 0).toLocaleString()} emoji="🏆" color="bg-amber-50 border border-amber-100" />
+          <StatCard href="#category-performance" label="Total Score"    value={(profile?.totalScore || 0).toLocaleString()} emoji="🏆" color="bg-amber-50 border border-amber-100" />
           <StatCard href="#recent-activity"      label="Games Played"   value={profile?.totalGames || 0}     emoji="🎮" color="bg-teal-50 border border-teal-100" />
           <StatCard href="#category-performance" label="Accuracy"       value={`${accuracy}%`}               emoji="🎯" color="bg-blue-50 border border-blue-100" />
-          <StatCard href="/leaderboard"          label="Best Streak"    value={profile?.bestStreak || 0}      emoji="🔥" color="bg-orange-50 border border-orange-100" />
+          <StatCard href="#recent-activity"      label="Best Streak"    value={profile?.bestStreak || 0}      emoji="🔥" color="bg-orange-50 border border-orange-100" />
         </div>
 
         {/* Category breakdown */}
@@ -383,11 +384,19 @@ export default function ProfilePage() {
 
         {/* Links */}
         <div className="grid grid-cols-2 gap-3">
-          <Link href="/leaderboard" className="efe-card p-4 text-center hover:border-efe-accent hover:shadow-md transition-all">
-            <p className="text-2xl mb-1">🏆</p>
-            <p className="font-bold text-efe-fg text-sm">Leaderboard</p>
-            <p className="text-xs text-efe-muted">See global rankings</p>
-          </Link>
+          {LEADERBOARD_ON ? (
+            <Link href="/leaderboard" className="efe-card p-4 text-center hover:border-efe-accent hover:shadow-md transition-all">
+              <p className="text-2xl mb-1">🏆</p>
+              <p className="font-bold text-efe-fg text-sm">Leaderboard</p>
+              <p className="text-xs text-efe-muted">See global rankings</p>
+            </Link>
+          ) : (
+            <Link href="/my-results" className="efe-card p-4 text-center hover:border-efe-accent hover:shadow-md transition-all">
+              <p className="text-2xl mb-1">📝</p>
+              <p className="font-bold text-efe-fg text-sm">My exam results</p>
+              <p className="text-xs text-efe-muted">See your practice exams</p>
+            </Link>
+          )}
           <Link href="/quiz/islamic-quiz" className="efe-card p-4 text-center hover:border-efe-accent hover:shadow-md transition-all">
             <p className="text-2xl mb-1">☪️</p>
             <p className="font-bold text-efe-fg text-sm">Play Quiz</p>

@@ -5,6 +5,7 @@ import {
   serverTimestamp, where, writeBatch, addDoc,
 } from "firebase/firestore";
 import { db } from "./firebase";
+import { LEADERBOARD_ON } from "./siteFlags";
 import type { GmatSessionResult } from "./gmat/types";
 
 export const MAX_GAME_SCORE = 2000;       // keep in sync with firestore.rules
@@ -156,7 +157,7 @@ export async function saveQuizScore(params: {
     return updatedMs > 0 && Date.now() - updatedMs < LEADERBOARD_MIN_INTERVAL_MS;
   };
 
-  const canWriteLeaderboard = emailVerified !== false;
+  const canWriteLeaderboard = LEADERBOARD_ON && emailVerified !== false;
   const lbSnap = canWriteLeaderboard ? await getDoc(doc(db, "leaderboard", uid)) : null;
   const lbData = lbSnap?.exists() ? lbSnap.data() : undefined;
 

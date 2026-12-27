@@ -377,9 +377,9 @@ export default function IslamicQuizGame() {
             <div className="bg-teal-50 border border-teal-100 rounded-2xl p-4 mb-4 text-center">
               <p className="text-sm font-bold text-teal-800 mb-1">💾 {lang==="en"?"Save Your Score!":lang==="ur"?"اپنا اسکور محفوظ کریں!":"अपना स्कोर सेव करें!"}</p>
               <p className="text-xs text-teal-600 mb-3">
-                {lang==="en"?"Sign in to track your progress and appear on the leaderboard.":
-                 lang==="ur"?"اپنی پیشرفت ٹریک کرنے اور لیڈربورڈ پر آنے کے لیے سائن ان کریں۔":
-                 "अपनी प्रगति ट्रैक करने और लीडरबोर्ड पर आने के लिए साइन इन करें।"}
+                {lang==="en"?"Sign in to save your score and track your progress.":
+                 lang==="ur"?"اپنا اسکور محفوظ کرنے اور اپنی پیشرفت دیکھنے کے لیے سائن ان کریں۔":
+                 "अपना स्कोर सेव करने और अपनी प्रगति देखने के लिए साइन इन करें।"}
               </p>
               <button onClick={() => setShowAuth(true)}
                 className="bg-teal-600 text-white text-sm font-bold px-6 py-2.5 rounded-xl hover:bg-teal-700 transition-all"

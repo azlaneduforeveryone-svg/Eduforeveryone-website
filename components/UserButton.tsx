@@ -1,5 +1,6 @@
 "use client";
 // components/UserButton.tsx
+import { LEADERBOARD_ON } from "@/lib/siteFlags";
 import { useState } from "react";
 import Link from "next/link";
 import { useAuth } from "@/contexts/AuthContext";
@@ -62,10 +63,12 @@ export default function UserButton() {
                 className="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 font-medium">
                 📝 My exam results
               </Link>
-              <Link href="/leaderboard" onClick={() => setShowDropdown(false)}
-                className="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 font-medium">
-                🏆 Leaderboard
-              </Link>
+              {LEADERBOARD_ON && (
+                <Link href="/leaderboard" onClick={() => setShowDropdown(false)}
+                  className="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 font-medium">
+                  🏆 Leaderboard
+                </Link>
+              )}
               <Link href="/quiz/islamic-quiz" onClick={() => setShowDropdown(false)}
                 className="flex items-center gap-3 px-4 py-2.5 text-sm text-gray-700 hover:bg-gray-50 font-medium">
                 ☪️ Islamic Quiz

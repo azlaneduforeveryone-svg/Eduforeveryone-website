@@ -55,7 +55,7 @@ test("signing up with an email creates a profile", async () => {
   assert.equal((await site.getUserProfile(user.uid))?.totalScore, 100, "an unverified student still keeps their score");
 });
 
-test("a finished quiz is saved to the profile, history and leaderboards", async () => {
+test("a finished quiz is saved to the profile and history", async () => {
   const u = await googleUser("ali");
   await signIn(u);
   await quiz(u);
@@ -63,9 +63,6 @@ test("a finished quiz is saved to the profile, history and leaderboards", async 
   assert.equal(p?.totalScore, 100);
   assert.equal(p?.totalGames, 1);
   assert.equal((await site.getUserSessions(u.uid)).length, 1);
-  const mine = (rows: { id: string }[]) => rows.find((r) => r.id === u.uid) as { totalScore?: number } | undefined;
-  assert.equal(mine(await site.getGlobalLeaderboard())?.totalScore, 100);
-  assert.equal(mine(await site.getCategoryLeaderboard("quran"))?.totalScore, 100);
   await signIn(u);
   assert.equal((await site.getUserProfile(u.uid))?.totalScore, 100, "signing in again must not reset the score");
 });
@@ -93,10 +90,6 @@ test("students cannot see or change each other's data", async () => {
   await denied(setDoc(doc(db, "users", victim.uid), { totalScore: 0 }));
   await denied(setDoc(doc(db, "admin_notes", "x"), { title: "hacked" }));
   await denied(exams.getAllAttempts());
-  await denied(setDoc(doc(db, "leaderboard", other.uid), {
-    uid: other.uid, displayName: "Cheat", photoURL: "", totalScore: 999999, bestScore: 999999, totalGames: 1,
-    updatedAt: fs.serverTimestamp(),
-  }));
 });
 
 test("the admin can read every exam result", async () => {
@@ -113,4 +106,12 @@ test("AI questions stop at 10 a day", async () => {
   for (let count = 1; count <= 10; count++) await setDoc(ref, { uid: u.uid, date, count });
   await denied(setDoc(ref, { uid: u.uid, date, count: 11 }));
   await denied(setDoc(ref, { uid: u.uid, date, count: 1 }));
+});
+
+test("the hidden leaderboard cannot be read or written", async () => {
+  const { doc, setDoc } = fs;
+  const u = await googleUser("player");
+  await denied(site.getGlobalLeaderboard());
+  await denied(site.getCategoryLeaderboard("quran"));
+  await denied(setDoc(doc(fb.db, "leaderboard", u.uid), { uid: u.uid, displayName: "Player", totalScore: 1 }));
 });

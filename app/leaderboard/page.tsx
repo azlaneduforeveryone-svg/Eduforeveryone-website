@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { redirect } from "next/navigation";
+import { LEADERBOARD_ON } from "@/lib/siteFlags";
 import LeaderboardPage from "./LeaderboardPage";
 
 export const metadata: Metadata = {
@@ -19,5 +21,6 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
+  if (!LEADERBOARD_ON) redirect("/profile");
   return <LeaderboardPage />;
 }
