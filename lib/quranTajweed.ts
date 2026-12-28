@@ -39,3 +39,14 @@ export interface WbwSurah {
   /** Ayah number to list of English words, index = QUL word number - 1. */
   ayahs: Record<string, WbwWord[]>;
 }
+
+/** Language of the word-by-word meanings. */
+export type WbwLang = "en" | "ur";
+
+/** Urdu word by word (public/quran/wbw-ur/*.json), built by scripts/quran-wbw-ur-data.ts. */
+export interface WbwUrduSurah {
+  surah: number;
+  attribution: string;
+  /** Ayah number to list of Urdu meanings, index = QUL word number - 1. */
+  ayahs: Record<string, (string | null)[]>;
+}
