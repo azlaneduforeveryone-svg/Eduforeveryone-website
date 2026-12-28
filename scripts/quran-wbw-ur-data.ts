@@ -4,13 +4,14 @@
  * Urdu: "Urdu wbw translation", Quranic Universal Library (QUL)
  * (qul.tarteel.ai/resources/translation/urdu-wbw-translation). The same source
  * file the Quran Word Meanings game uses. The wording is never changed, only
- * repeated spaces are collapsed and known source errors are left blank (WITHHELD).
+ * repeated spaces are collapsed and ten ayahs with misplaced meanings are corrected
+ * (scripts/quran-wbw-fixes.ts).
  *
  * Keyed by the same QUL word numbers as the tajweed file, so word N of the
  * Urdu always sits under word N of the Arabic.
  *
  * A null means no Urdu under that word: QUL left it empty (usually because the
- * meaning is given with a neighbouring word), it is withheld, or it is the ayah number.
+ * meaning is given with a neighbouring word), it is left out as wrong, or it is the ayah number.
  *
  *   npx tsx scripts/quran-wbw-ur-data.ts build
  *   npx tsx scripts/quran-wbw-ur-data.ts verify
@@ -18,6 +19,7 @@
 import { createHash } from "crypto";
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from "fs";
 import { join } from "path";
+import { correctUrduWbw } from "./quran-wbw-fixes";
 
 const ROOT = join(__dirname, "..");
 const TAJWEED_SRC = join(ROOT, "data/quran/source/qul-qpc-hafs-tajweed-wbw.json");
@@ -34,9 +36,6 @@ const ATTRIBUTION =
 // The only words QUL has no Urdu entry for. In all three the word is "ma",
 // and its meaning is given with the word before or after it.
 const NO_ENTRY = new Set(["2:181:4", "8:6:5", "13:37:9"]);
-// Wrong in the QUL file, so shown blank until QUL corrects it.
-// 5:116:3 is the name Allah, but the file has the word for "a god".
-const WITHHELD = new Set(["5:116:3"]);
 const AYAH_NUMBER = /^\([\u06F0-\u06F9\u0660-\u0669]+\)$/;
 
 const sha = (p: string) => createHash("sha256").update(readFileSync(p)).digest("hex");
@@ -48,7 +47,7 @@ function buildAll() {
 
   type TV = { surah: string; ayah: string; word: string };
   const arabic = Object.values(JSON.parse(readFileSync(TAJWEED_SRC, "utf8")) as Record<string, TV>);
-  const urdu = JSON.parse(readFileSync(UR_SRC, "utf8")) as Record<string, string>;
+  const urdu = correctUrduWbw(JSON.parse(readFileSync(UR_SRC, "utf8")) as Record<string, string>);
 
   const lengths = new Map<string, number>();
   const refs = new Set<string>();
@@ -75,9 +74,8 @@ function buildAll() {
         // Every ayah's last entry is its number. A number anywhere else means the words have shifted.
         if (AYAH_NUMBER.test(text) !== (w === n)) fail(`${ref}: ayah number out of place`);
         if (w === n) { list.push(null); continue; }
-        const shown = WITHHELD.has(ref) ? null : text || null;
-        if (shown) stats.words++; else stats.empty++;
-        list.push(shown);
+        if (text) stats.words++; else stats.empty++;
+        list.push(text || null);
       }
       ayahs[String(a)] = list;
     }

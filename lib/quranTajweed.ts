@@ -40,6 +40,52 @@ export interface WbwSurah {
   ayahs: Record<string, WbwWord[]>;
 }
 
+// ── Indo-Pak words ───────────────────────────────────────────────────────────
+// The Indo-Pak text is stored as whole ayahs. These rules cut it into the same
+// numbered words as the QUL meanings. scripts/quran-indopak-words.ts checks every
+// ayah on every build.
+
+/** Whole words the Indo-Pak font draws as one private-use sign (18:19 and 73:20). */
+const INDOPAK_SIGN_WORDS = ["\uF658", "\uF666"];
+/** Two written words that QUL counts as one: ayah to word number. */
+const INDOPAK_JOINED: Record<string, number> = { "37:130": 3, "72:16": 1 };
+
+function startsIndopakWord(piece: string): boolean {
+  if (INDOPAK_SIGN_WORDS.includes(piece)) return true;
+  // Pieces with no letters are waqf signs: they stay with the word before them.
+  return /[\u0621-\u064A\u0671-\u06D3]/.test(piece);
+}
+
+/**
+ * Indo-Pak ayah cut into words, tajweed colours kept. Item i is QUL word i + 1;
+ * the last item is the ayah-end sign. Joining the items with a space gives back
+ * exactly the same text.
+ */
+export function splitIndopakWords(runs: TajweedRun[], surah: number, ayah: number): TajweedRun[][] {
+  // Cut at every space first.
+  const pieces: TajweedRun[][] = [[]];
+  for (const run of runs) {
+    run[0].split(" ").forEach((text, i) => {
+      if (i > 0) pieces.push([]);
+      if (text) pieces[pieces.length - 1].push(run.length === 1 ? [text] : [text, run[1]]);
+    });
+  }
+  const joined = INDOPAK_JOINED[`${surah}:${ayah}`];
+  const words: TajweedRun[][] = [];
+  let joinNext = false;
+  pieces.forEach((piece, i) => {
+    const isEnd = i === pieces.length - 1;
+    if (words.length && !isEnd && (joinNext || !startsIndopakWord(piece.map(r => r[0]).join("")))) {
+      words[words.length - 1].push([" "], ...piece);
+      joinNext = false;
+    } else {
+      words.push(piece);
+      joinNext = words.length === joined;
+    }
+  });
+  return words;
+}
+
 /** Language of the word-by-word meanings. */
 export type WbwLang = "en" | "ur";
 
