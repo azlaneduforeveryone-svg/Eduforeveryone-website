@@ -1010,6 +1010,31 @@ export default function ReconciliationClient({ rt }: { rt: ReconType }) {
         </p>
       )}
 
+      {/* ---------------- Course links (bank only) ---------------- */}
+      {rt.id === "bank" && (
+        <section aria-labelledby="learn-recon-heading" className="efe-card p-5 sm:p-6 mt-12">
+          <h2 id="learn-recon-heading" className="text-lg font-bold font-display text-efe-fg">
+            Learn how bank reconciliation works
+          </h2>
+          <p className="text-sm text-efe-muted mt-1">
+            Free notes, flashcards and practice questions from our O Level and IGCSE Accounting course.
+          </p>
+          <ul className="mt-3 space-y-2 text-sm font-semibold">
+            {[
+              { slug: "3-3", label: "3.3 Bank reconciliation" },
+              { slug: "3-2", label: "3.2 Correction of errors" },
+              { slug: "3-4", label: "3.4 Control accounts" },
+            ].map((t) => (
+              <li key={t.slug}>
+                <Link href={`/courses/accounting/o-level/${t.slug}`} className="text-efe-accent-ink underline">
+                  {t.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       {/* ---------------- Contact ---------------- */}
       <p className="mt-12 text-center text-sm text-efe-muted">
         Found an issue or have a suggestion? We would love to hear from you at{" "}

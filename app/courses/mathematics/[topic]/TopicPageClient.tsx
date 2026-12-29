@@ -305,7 +305,7 @@ export default function TopicPageClient({
           { label: "Home", href: "/" },
           { label: "Courses", href: "/courses" },
           { label: "Mathematics", href: "/courses/mathematics" },
-          { label: `Topic ${myNumber}` },
+          { label: topicMeta.topicTitle },
         ]}
       />
 

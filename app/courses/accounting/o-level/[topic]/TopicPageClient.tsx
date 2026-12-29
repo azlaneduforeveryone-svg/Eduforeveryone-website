@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect, useCallback } from "react";
+import Link from "next/link";
 import PageHeader from "@/components/ui/PageHeader";
 import { useAuth } from "@/contexts/AuthContext";
 import type { AccountingMcq } from "@/lib/courses/oLevelAccountingMcqs";
@@ -254,7 +255,7 @@ export default function TopicPageClient({
           { label: "Home", href: "/" },
           { label: "Courses", href: "/courses" },
           { label: "Accounting", href: "/courses/accounting" },
-          { label: `Topic ${topicMeta.topic}` },
+          { label: `${topicMeta.topic} ${topicMeta.topicTitle}` },
         ]}
       />
 
@@ -803,6 +804,23 @@ export default function TopicPageClient({
         </section>
 
         {/* Bottom Navigation: Course Hub / Previous / Next Topic */}
+        {topicMeta.topic === "3.3" && (
+          <section aria-labelledby="practise-tool-heading" className="efe-card p-5 sm:p-6">
+            <h2 id="practise-tool-heading" className="text-lg font-bold font-display text-efe-fg">
+              Practise bank reconciliation
+            </h2>
+            <p className="text-sm text-efe-muted mt-1">
+              Load the sample bank statement and cash book, and see how the differences are matched.
+            </p>
+            <Link
+              href="/tools/finance-tools/reconciliation/bank"
+              className="inline-block mt-3 text-sm font-semibold text-efe-accent-ink underline"
+            >
+              Practise with the free bank reconciliation tool
+            </Link>
+          </section>
+        )}
+
         {topicNav("bottom")}
       </main>
 

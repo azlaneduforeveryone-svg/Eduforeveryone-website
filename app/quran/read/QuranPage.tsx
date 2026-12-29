@@ -3,35 +3,38 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import SurahName from "@/components/quran/SurahName";
 import TajweedClassesBanner from "@/components/TajweedClassesBanner";
+import { SURAH_META } from "@/lib/quranSurahMeta";
 
-interface Surah {
-  number: number;
-  name: string;
+// English meanings and the API's own spelling of each name (used only for search).
+interface SurahExtra {
   englishName: string;
   englishNameTranslation: string;
-  numberOfAyahs: number;
-  revelationType: string;
 }
 
 const JUZS = Array.from({ length: 30 }, (_, i) => i + 1);
 
 export default function QuranPage() {
-  const [surahs, setSurahs] = useState<Surah[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [extras, setExtras] = useState<Record<number, SurahExtra>>({});
   const [search, setSearch] = useState("");
   const [filter, setFilter] = useState<"all" | "makki" | "madani">("all");
 
+  // The list itself comes from SURAH_META, so all 114 links are in the page HTML.
+  // The API only adds the English meanings; if it fails, the list still works.
   useEffect(() => {
     fetch("https://api.alquran.cloud/v1/surah")
       .then(r => r.json())
-      .then(d => { setSurahs(d.data); setLoading(false); })
-      .catch(() => setLoading(false));
+      .then((d: { data?: (SurahExtra & { number: number })[] }) => {
+        if (Array.isArray(d.data)) setExtras(Object.fromEntries(d.data.map(s => [s.number, s])));
+      })
+      .catch(() => {});
   }, []);
 
-  const filtered = surahs.filter(s => {
-    const matchSearch = s.englishName.toLowerCase().includes(search.toLowerCase()) ||
-      s.name.includes(search) || s.number.toString().includes(search);
-    const matchFilter = filter === "all" || s.revelationType.toLowerCase() === filter;
+  const query = search.trim().toLowerCase();
+  const filtered = SURAH_META.filter(s => {
+    const matchSearch = s.name.toLowerCase().includes(query) ||
+      Boolean(extras[s.number]?.englishName.toLowerCase().includes(query)) ||
+      s.arabicName.includes(query) || s.number.toString().includes(query);
+    const matchFilter = filter === "all" || s.revelation === (filter === "makki" ? "Meccan" : "Medinan");
     return matchSearch && matchFilter;
   });
 
@@ -70,34 +73,26 @@ export default function QuranPage() {
         </div>
       </div>
 
-      {loading ? (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {Array(12).fill(0).map((_, i) => (
-            <div key={i} className="h-24 bg-gray-100 rounded-2xl animate-pulse" />
-          ))}
-        </div>
-      ) : (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {filtered.map(s => (
-            <Link key={s.number} href={`/quran/${s.number}`}
-              className="group bg-white border border-gray-200 rounded-2xl p-4 hover:border-teal-300 hover:shadow-md transition-all flex items-center gap-4">
-              <div className="w-12 h-12 bg-teal-50 border border-teal-100 rounded-xl flex items-center justify-center flex-shrink-0">
-                <span className="text-teal-700 font-bold text-sm">{s.number}</span>
-              </div>
-              <div className="flex-1 min-w-0">
-                <div className="flex justify-between items-start">
-                  <div>
-                    <p className="font-bold text-gray-900 text-base group-hover:text-teal-600 transition-colors">{s.englishName}</p>
-                    <p className="text-gray-500 text-xs">{s.englishNameTranslation}</p>
-                    <p className="text-gray-400 text-xs">{s.numberOfAyahs} Ayahs · {s.revelationType}</p>
-                  </div>
-                  <SurahName surah={s.number} size={26} className="text-teal-800 ml-2" />
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {filtered.map(s => (
+          <Link key={s.number} href={`/quran/${s.number}`}
+            className="group bg-white border border-gray-200 rounded-2xl p-4 hover:border-teal-300 hover:shadow-md transition-all flex items-center gap-4">
+            <div className="w-12 h-12 bg-teal-50 border border-teal-100 rounded-xl flex items-center justify-center flex-shrink-0">
+              <span className="text-teal-700 font-bold text-sm">{s.number}</span>
+            </div>
+            <div className="flex-1 min-w-0">
+              <div className="flex justify-between items-start">
+                <div>
+                  <p className="font-bold text-gray-900 text-base group-hover:text-teal-600 transition-colors">{s.name}</p>
+                  <p className="text-gray-500 text-xs min-h-4">{extras[s.number]?.englishNameTranslation}</p>
+                  <p className="text-gray-400 text-xs">{s.ayahs} Ayahs · {s.revelation}</p>
                 </div>
+                <SurahName surah={s.number} size={26} className="text-teal-800 ml-2" />
               </div>
-            </Link>
-          ))}
-        </div>
-      )}
+            </div>
+          </Link>
+        ))}
+      </div>
 
       {/* PDF Reader Banner */}
       <div className="mt-10 bg-amber-50 border border-amber-100 rounded-2xl p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
