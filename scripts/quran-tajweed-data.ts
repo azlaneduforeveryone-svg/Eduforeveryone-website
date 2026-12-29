@@ -24,6 +24,7 @@ import { createHash } from "crypto";
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from "fs";
 import { join } from "path";
 import { TAJWEED_RULE_IDS } from "../lib/quranTajweed";
+import { correctEnglishWbw } from "./quran-wbw-fixes";
 
 const ROOT = join(__dirname, "..");
 const READER_SRC = join(ROOT, "data/quran/source/qul-qpc-hafs.json");
@@ -197,7 +198,7 @@ function loadSources() {
 
   const wbw = JSON.parse(readFileSync(WBW_SRC, "utf8")) as Record<string, string>;
   if (Object.keys(wbw).length !== 77429) fail(`word-by-word source has ${Object.keys(wbw).length} words, expected 77,429`);
-  return { reader, tajweed, wbw };
+  return { reader, tajweed, wbw: correctEnglishWbw(wbw) };
 }
 
 // ── Build in memory ──────────────────────────────────────────────────────────
@@ -252,7 +253,7 @@ function buildAll() {
       const list: ([string, string][] | null)[] = [];
       for (const { n } of qul) {
         const html = wbw[`${key}:${n}`];
-        if (html === undefined) { list.push(null); continue; }
+        if (!html) { list.push(null); continue; }
         const spans = [...html.matchAll(/<span class='([a-z]+)'>([^<]*)<\/span>/g)];
         const rest = html.replace(/<span class='[a-z]+'>[^<]*<\/span>/g, "").trim();
         if (rest) fail(`${key}:${n}: unexpected English markup`);

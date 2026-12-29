@@ -27,7 +27,7 @@ import type { MathsHubSection, MathsHubTopic } from "./page";
 // the other course hubs). Maths has no 3D step.
 const STEPS: HowItWorksStep[] = [
   { title: "Start here", text: "See what you will learn and the key words for the topic." },
-  { title: "Watch", text: "A short video lesson on the topic.", soon: true },
+  { title: "Watch", text: "A short video lesson. Ready for the first topics, with more being added." },
   { title: "Read the notes", text: "Plain English notes with real-life examples, solved step by step." },
   { title: "Mind map", text: "The whole topic on one page, to see how the ideas link." },
   { title: "Flashcards", text: "Test your memory of rules, formulas and key words." },
@@ -52,6 +52,11 @@ export default function MathsHubClient({ sections }: MathsHubClientProps) {
       sections
         .map((s) => ({ ...s, topics: s.topics.filter((t) => inLevel(t, level)) }))
         .filter((s) => s.topics.length > 0),
+    [sections, level]
+  );
+  // Topics outside the chosen syllabus, listed separately so every topic page has a link.
+  const otherTopics = useMemo(
+    () => sections.flatMap((s) => s.topics).filter((t) => !inLevel(t, level)),
     [sections, level]
   );
   const allTopics = useMemo(() => levelSections.flatMap((s) => s.topics), [levelSections]);
@@ -249,6 +254,29 @@ export default function MathsHubClient({ sections }: MathsHubClientProps) {
             ))}
           </div>
         </section>
+
+        {otherTopics.length > 0 && (
+          <section aria-labelledby="other-topics-heading" className="efe-card p-6">
+            <h2 id="other-topics-heading" className="text-xl font-bold font-display text-efe-fg">
+              Topics in other syllabuses
+            </h2>
+            <p className="text-sm text-efe-muted mt-1">
+              These are not in {levelInfo.label}, so you can skip them. They do not count towards your progress.
+            </p>
+            <ul className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-3 text-sm">
+              {otherTopics.map((t) => (
+                <li key={t.topicId}>
+                  <Link href={`/courses/mathematics/${t.slug}`} className="font-semibold text-efe-accent-ink underline">
+                    {t.topicTitle}
+                  </Link>{" "}
+                  <span className="text-efe-muted">
+                    ({t.oLevel ? "O Level and IGCSE Extended" : "IGCSE Extended"})
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </main>
 
       {/* Footer Disclaimer */}

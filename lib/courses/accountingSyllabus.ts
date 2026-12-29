@@ -1,6 +1,7 @@
 // O Level Accounting 7707 syllabus metadata & client-safe quiz draw helpers.
 // Note: Does NOT import the 336-question array so client components stay lightweight.
 
+import { attachTopicVideos } from "./topicVideos";
 import type { AccountingMcq } from "./oLevelAccountingMcqs";
 
 export interface AccountingTopicMeta {
@@ -99,6 +100,9 @@ export const O_LEVEL_ACCOUNTING_SECTIONS: AccountingSectionMeta[] = [
     ],
   },
 ];
+
+// Lesson videos live in topicVideos.ts.
+attachTopicVideos(O_LEVEL_ACCOUNTING_SECTIONS);
 
 export const ALL_O_LEVEL_TOPICS: AccountingTopicMeta[] =
   O_LEVEL_ACCOUNTING_SECTIONS.flatMap((s) => s.topics);

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 };
 
 export default function PrivacyPolicyPage() {
-  const lastUpdated = "April 25, 2026";
+  const lastUpdated = "December 29, 2026";
 
   return (
     <div className="efe-page min-h-screen">
@@ -31,6 +31,12 @@ export default function PrivacyPolicyPage() {
                 eduforeveryone.com
               </a>
               .
+            </p>
+            <p className="mt-3">
+              EduForEveryone is owned and managed by{" "}
+              <strong>Mahmood &amp; Sons Technologies (Private) Limited</strong>, a company registered in Pakistan
+              (SECP registration number 0369490). The company is responsible for the personal information
+              described in this policy.
             </p>
             <p className="mt-3">
               By using our website, you agree to the terms of this Privacy Policy. If you do not agree,
@@ -183,6 +189,9 @@ export default function PrivacyPolicyPage() {
             </p>
             <div className="mt-3 efe-card p-4">
               <p className="text-efe-fg"><strong>EduForEveryone</strong></p>
+              <p>Mahmood &amp; Sons Technologies (Private) Limited</p>
+              <p>Registered office: Double Flat, 2nd Floor, Satti Plaza, Gul Ahmed Block, Phase 4-C (C11-4), Ghauri Town, Islamabad, Pakistan</p>
+              <p>Email: <a href="mailto:azlaneduforeveryone@gmail.com" className="text-efe-accent hover:underline">azlaneduforeveryone@gmail.com</a></p>
               <p>Website: <a href="https://eduforeveryone.com" className="text-efe-accent hover:underline">eduforeveryone.com</a></p>
             </div>
           </section>

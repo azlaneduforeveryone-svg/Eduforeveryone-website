@@ -18,7 +18,7 @@ import {
 // (Biology has one extra step: Explore in 3D).
 const STEPS: HowItWorksStep[] = [
   { title: "Start here", text: "See what you will learn in the topic and the key words." },
-  { title: "Watch", text: "A short video lesson on the topic.", soon: true },
+  { title: "Watch", text: "A short video lesson. Ready for the first topics, with more being added." },
   { title: "Read the notes", text: "Clear notes with layouts, rules, worked examples and exam tips." },
   { title: "Mind map", text: "The whole topic on one page, to see how the ideas link." },
   { title: "Flashcards", text: "Test your memory of key terms, debits and credits, and ratios." },
