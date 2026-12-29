@@ -7,6 +7,8 @@
 // Client-safe: metadata only. Notes, revision data and MCQs live in separate
 // server-only files so they never land in a client bundle.
 
+import { attachTopicVideos } from "./topicVideos";
+
 export interface BiologyTopicMeta {
   topic: string;       // e.g. "11.2"
   slug: string;        // URL-safe: "11-2"
@@ -139,6 +141,9 @@ export const O_LEVEL_BIOLOGY_SECTIONS: BiologySectionMeta[] = [
     t("19.5", 19, "Conservation"),
   ]},
 ];
+
+// Lesson videos live in topicVideos.ts.
+attachTopicVideos(O_LEVEL_BIOLOGY_SECTIONS);
 
 export const ALL_O_LEVEL_BIOLOGY_TOPICS: BiologyTopicMeta[] = O_LEVEL_BIOLOGY_SECTIONS.flatMap((s) => s.topics);
 

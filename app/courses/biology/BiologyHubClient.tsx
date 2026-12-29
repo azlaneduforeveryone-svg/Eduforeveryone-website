@@ -25,7 +25,7 @@ import type { BiologyHubSection, BiologyHubTopic } from "./page";
 
 const STEPS: HowItWorksStep[] = [
   { title: "Start here", text: "See what you need to know and learn the key words for the topic." },
-  { title: "Watch", text: "A short video lesson on the topic.", soon: true },
+  { title: "Watch", text: "A short video lesson. Ready for the first topics, with more being added." },
   { title: "Read the notes", text: "Clear notes with labelled diagrams, common mistakes and exam tips." },
   { title: "Explore in 3D", text: "Turn and tap 3D models of organs such as the heart, on selected topics.", soon: true },
   { title: "Mind map", text: "The whole topic on one page, to see how the ideas link." },

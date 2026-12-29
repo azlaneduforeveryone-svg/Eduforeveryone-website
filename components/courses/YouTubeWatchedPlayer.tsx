@@ -1,6 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import JsonLd from "@/components/JsonLd";
+import { videoSchema } from "@/lib/courses/topicVideos";
 
 interface YouTubeWatchedPlayerProps {
   videoId: string;
@@ -144,8 +146,11 @@ export default function YouTubeWatchedPlayer({
     };
   }, [videoId, onWatched90Percent]);
 
+  const schema = videoSchema(videoId);
+
   return (
     <div>
+      {schema && <JsonLd data={schema} />}
       <div className="aspect-video w-full rounded-xl overflow-hidden bg-black border border-efe-line">
         <div ref={containerRef} className="w-full h-full" />
       </div>
