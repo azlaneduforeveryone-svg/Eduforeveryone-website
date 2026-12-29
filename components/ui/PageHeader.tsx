@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import JsonLd from "@/components/JsonLd";
 
 export interface BreadcrumbItem {
   label: React.ReactNode;
@@ -18,6 +19,31 @@ export interface PageHeaderProps {
   className?: string;
 }
 
+const SITE = "https://eduforeveryone.com";
+
+/**
+ * Breadcrumb data for search engines, built from the same crumbs the page shows.
+ * Returns null when it would be invalid: a label that is not plain text, or a
+ * crumb before the last one that has no link.
+ */
+function breadcrumbSchema(items: BreadcrumbItem[]): Record<string, unknown> | null {
+  if (items.length < 2) return null;
+  const valid = items.every(
+    (b, i) => typeof b.label === "string" && (Boolean(b.href) || i === items.length - 1)
+  );
+  if (!valid) return null;
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((b, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: b.label,
+      ...(b.href ? { item: `${SITE}${b.href}` } : {}),
+    })),
+  };
+}
+
 export default function PageHeader({
   title,
   eyebrow,
@@ -29,8 +55,10 @@ export default function PageHeader({
   calm = false,
   className = "",
 }: PageHeaderProps) {
+  const schema = breadcrumbs ? breadcrumbSchema(breadcrumbs) : null;
   return (
     <section className={`efe-page-header ${className}`.trim()}>
+      {schema && <JsonLd data={schema} />}
       {!calm && <div className="efe-page-header-pattern" aria-hidden="true" />}
       <div className="efe-page-header-inner">
         {breadcrumbs && breadcrumbs.length > 0 && (

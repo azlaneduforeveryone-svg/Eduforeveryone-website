@@ -54,6 +54,11 @@ export default function MathsHubClient({ sections }: MathsHubClientProps) {
         .filter((s) => s.topics.length > 0),
     [sections, level]
   );
+  // Topics outside the chosen syllabus, listed separately so every topic page has a link.
+  const otherTopics = useMemo(
+    () => sections.flatMap((s) => s.topics).filter((t) => !inLevel(t, level)),
+    [sections, level]
+  );
   const allTopics = useMemo(() => levelSections.flatMap((s) => s.topics), [levelSections]);
 
   useEffect(() => {
@@ -249,6 +254,29 @@ export default function MathsHubClient({ sections }: MathsHubClientProps) {
             ))}
           </div>
         </section>
+
+        {otherTopics.length > 0 && (
+          <section aria-labelledby="other-topics-heading" className="efe-card p-6">
+            <h2 id="other-topics-heading" className="text-xl font-bold font-display text-efe-fg">
+              Topics in other syllabuses
+            </h2>
+            <p className="text-sm text-efe-muted mt-1">
+              These are not in {levelInfo.label}, so you can skip them. They do not count towards your progress.
+            </p>
+            <ul className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-3 text-sm">
+              {otherTopics.map((t) => (
+                <li key={t.topicId}>
+                  <Link href={`/courses/mathematics/${t.slug}`} className="font-semibold text-efe-accent-ink underline">
+                    {t.topicTitle}
+                  </Link>{" "}
+                  <span className="text-efe-muted">
+                    ({t.oLevel ? "O Level and IGCSE Extended" : "IGCSE Extended"})
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </main>
 
       {/* Footer Disclaimer */}

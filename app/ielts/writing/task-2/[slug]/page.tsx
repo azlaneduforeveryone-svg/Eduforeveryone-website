@@ -36,6 +36,10 @@ export default function Page({ params }: { params: { slug: string } }) {
   const prompt = model ? task2Pool.find(p => p.id === model.id) : undefined;
   if (!model || !prompt) notFound();
 
+  // The next 6 samples after this one, so every sample gets linked, not only the first 6.
+  const position = TASK2_MODEL_ANSWERS.findIndex(m => m.slug === model.slug);
+  const related = [1, 2, 3, 4, 5, 6].map(k => TASK2_MODEL_ANSWERS[(position + k) % TASK2_MODEL_ANSWERS.length]);
+
   const wordCount = model.modelAnswer.trim().split(/\s+/).length;
 
   return (
@@ -120,7 +124,7 @@ export default function Page({ params }: { params: { slug: string } }) {
         <div className="mt-10">
           <h2 className="text-lg font-bold text-efe-fg font-display mb-4">More IELTS Task 2 Practice</h2>
           <div className="grid sm:grid-cols-2 gap-3">
-            {TASK2_MODEL_ANSWERS.filter(m => m.slug !== model.slug).slice(0, 6).map(m => {
+            {related.map(m => {
               const p = task2Pool.find(x => x.id === m.id);
               return (
                 <Card
