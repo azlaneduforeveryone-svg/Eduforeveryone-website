@@ -3,7 +3,9 @@ import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import SurahName from "@/components/quran/SurahName";
 import QuranScriptSelector, { QuranScript, QURAN_SCRIPTS } from "@/components/quran/QuranScriptSelector";
+import WordByWord, { type WbwMeanings } from "@/components/quran/WordByWord";
 import type { LocalSurah } from "@/lib/quranLocalServer";
+import type { WbwLang } from "@/lib/quranTajweed";
 
 interface Edition {
   identifier: string; language: string; name: string;
@@ -53,7 +55,15 @@ export default function QuranReader({ surahId, initialSurah }: { surahId: number
   const [playAll,         setPlayAll]         = useState(false);
   const [scriptStyle,     setScriptStyle]     = useState<QuranScript>("uthmani");
   const [hifzMode,        setHifzMode]        = useState(false);
+  const [meanings,        setMeanings]        = useState<WbwMeanings>({ en: null, ur: null });
+  const [meaningsFailed,  setMeaningsFailed]  = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+
+  // Word by word comes on with an English or Urdu translation. Edition ids start with the language.
+  const selectedLangs = selectedEd.map(id => id.split(".")[0]);
+  const wantEn = selectedLangs.includes("en");
+  const wantUr = selectedLangs.includes("ur");
+  const otherLang = selectedLangs.some(l => l !== "en" && l !== "ur");
 
   // ── Load saved script preference ──────────────────────────────────────────
   useEffect(() => {
@@ -102,6 +112,27 @@ export default function QuranReader({ surahId, initialSurah }: { surahId: number
         setTranslations(t); setLoadingTrans(false);
       }).catch(() => setLoadingTrans(false));
   }, [selectedEd, surahId]);
+
+  // ── Load word meanings (only when English or Urdu is chosen; large for long surahs) ──
+  useEffect(() => {
+    const missing = ([["en", wantEn], ["ur", wantUr]] as [WbwLang, boolean][])
+      .filter(([l, want]) => want && meanings[l]?.surah !== surahId).map(([l]) => l);
+    if (missing.length === 0) return;
+    let cancelled = false;
+    setMeaningsFailed(false);
+    missing.forEach(l => {
+      fetch(`/quran/wbw-${l}/${surahId}.json`)
+        .then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+        .then(d => { if (!cancelled) setMeanings(m => ({ ...m, [l]: d })); })
+        .catch(() => { if (!cancelled) setMeaningsFailed(true); });
+    });
+    return () => { cancelled = true; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [wantEn, wantUr, surahId]);
+
+  const wbwLangs: WbwLang[] = [];
+  if (wantUr && meanings.ur?.surah === surahId) wbwLangs.push("ur");
+  if (wantEn && meanings.en?.surah === surahId) wbwLangs.push("en");
 
   // ── Audio ──────────────────────────────────────────────────────────────────
   const playAudio = (ayahNum: number) => {
@@ -320,6 +351,16 @@ export default function QuranReader({ surahId, initialSurah }: { surahId: number
                 </button>
               )}
             </div>
+            {otherLang && (
+              <p role="status" className={`mt-3 text-sm rounded-xl border px-4 py-3 ${darkMode ? "bg-amber-900/20 border-amber-800 text-amber-300" : "bg-amber-50 border-amber-200 text-amber-800"}`}>
+                Word by word translation is currently available only in English and Urdu. We are working on more languages.
+                To request your language, please{" "}
+                <Link href="/contact" className="font-bold underline">contact us</Link>.
+              </p>
+            )}
+            {meaningsFailed && (wantEn || wantUr) && (
+              <p role="alert" className="mt-3 text-sm text-red-500">Could not load the word meanings. Please try again.</p>
+            )}
           </div>
         </div>
 
@@ -428,10 +469,16 @@ export default function QuranReader({ surahId, initialSurah }: { surahId: number
                 </div>
 
                 {/* Arabic text */}
-                <p className={`text-right mb-4 ${fontClass}`}
-                  style={{ fontSize:`${arabicSize}px`, direction:"rtl", lineHeight: scriptLineHeight, color: darkMode?"#f0fdf4":"#111827" }}>
-                  {displayText}
-                </p>
+                {wbwLangs.length > 0 ? (
+                  <WordByWord surah={surahId} ayah={ayah.numberInSurah} text={displayText} counts={ayah.wordCounts}
+                    isUthmani={isUthmani} langs={wbwLangs} meanings={meanings} fontClass={fontClass}
+                    arabicSize={arabicSize} transSize={transSize} lineHeight={scriptLineHeight} darkMode={darkMode} />
+                ) : (
+                  <p className={`text-right mb-4 ${fontClass}`}
+                    style={{ fontSize:`${arabicSize}px`, direction:"rtl", lineHeight: scriptLineHeight, color: darkMode?"#f0fdf4":"#111827" }}>
+                    {displayText}
+                  </p>
+                )}
 
                 {/* Translations */}
                 {selectedEd.length > 0 && (
@@ -478,6 +525,7 @@ export default function QuranReader({ surahId, initialSurah }: { surahId: number
         <p className={`text-xs ${sub} text-center mt-8`}>
           Indo-Pak text: <a href="https://qul.tarteel.ai" target="_blank" rel="noopener noreferrer" className="underline hover:text-teal-600">QUL</a> Indo-Pak Nastaleeq; font: AlQuran IndoPak by <a href="https://quranwbw.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-teal-600">QuranWBW</a>.
           Uthmani text and font: <a href="https://qurancomplex.gov.sa" target="_blank" rel="noopener noreferrer" className="underline hover:text-teal-600">King Fahd Glorious Quran Printing Complex</a> (QPC Hafs), via <a href="https://qul.tarteel.ai" target="_blank" rel="noopener noreferrer" className="underline hover:text-teal-600">QUL</a>.
+          Word by word English (Tarteel AI) and Urdu: <a href="https://qul.tarteel.ai" target="_blank" rel="noopener noreferrer" className="underline hover:text-teal-600">QUL</a>.
           Translations and audio: <a href="https://alquran.cloud" target="_blank" rel="noopener noreferrer" className="underline hover:text-teal-600">AlQuran Cloud</a>.
         </p>
       </div>
