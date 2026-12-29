@@ -14,6 +14,7 @@
 import { createHash } from "crypto";
 import { readFileSync, writeFileSync, mkdirSync } from "fs";
 import { join } from "path";
+import { correctEnglishWbw, correctUrduWbw } from "./quran-wbw-fixes";
 
 const ROOT = join(__dirname, "..");
 const READER_SRC = join(ROOT, "data/quran/source/qul-qpc-hafs.json");
@@ -46,8 +47,8 @@ function build(): Map<string, string> {
   const reader = Object.values(JSON.parse(readFileSync(READER_SRC, "utf8")) as Record<string, RV>)
     .sort((a, b) => a.surah - b.surah || a.ayah - b.ayah);
   if (reader.length !== 6236) fail(`Reader source has ${reader.length} ayahs`);
-  const en = JSON.parse(readFileSync(EN_SRC, "utf8")) as Record<string, string>;
-  const ur = JSON.parse(readFileSync(UR_SRC, "utf8")) as Record<string, string>;
+  const en = correctEnglishWbw(JSON.parse(readFileSync(EN_SRC, "utf8")) as Record<string, string>);
+  const ur = correctUrduWbw(JSON.parse(readFileSync(UR_SRC, "utf8")) as Record<string, string>);
 
   const counts: number[] = [];
   const ar: string[] = [], enA: string[][] = [], urA: string[][] = [];
