@@ -14,7 +14,7 @@ const CLASS_COLORS: Record<string, { color: string; dark: string }> = {
   paren: { color: "#6b7280", dark: "#9ca3af" },
   punc:  { color: "#6b7280", dark: "#9ca3af" },
 };
-const URDU_FONT = "var(--font-indopak), 'Noto Naskh Arabic', serif";
+export const URDU_FONT = "var(--font-indopak), 'Noto Naskh Arabic', serif";
 
 // English pieces are stored separately, punctuation included: "any", "[", "one", "]".
 const needsSpace = (prev: string, next: string) => !/^[\[(/]$/.test(prev) && !/^[\]),.!?:/]$/.test(next);

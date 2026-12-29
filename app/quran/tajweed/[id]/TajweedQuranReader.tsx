@@ -225,9 +225,9 @@ export default function TajweedQuranReader({ surahId, initialSurah }: { surahId:
             <span className="text-white/60 text-xs self-center">Rule language:</span>
             {(["en","ur","hi"] as ReaderLang[]).map(l => (
               <button key={l} onClick={e => { e.stopPropagation(); setRuleLang(l); }}
-                className={`px-3 py-1 rounded-full text-xs font-bold border transition-all
+                className={`inline-flex items-center justify-center min-h-[40px] px-4 rounded-full text-sm font-bold border transition-all
                   ${ruleLang===l?"bg-white text-amber-700 border-white":"bg-white/10 text-white border-white/30 hover:bg-white/20"}`}>
-                {l==="en"?"English":l==="ur"?"اردو":"हिन्दी"}
+                {l==="en"?"English":l==="ur"?<span lang="ur" style={{ fontFamily: URDU_FONT, fontSize:"20px", lineHeight:"1.5" }}>اردو</span>:"हिन्दी"}
               </button>
             ))}
           </div>
@@ -366,8 +366,8 @@ export default function TajweedQuranReader({ surahId, initialSurah }: { surahId:
               {(["en", "ur"] as WbwLang[]).map(l => (
                 <button key={l} lang={l} aria-pressed={wbwLang === l}
                   onClick={(e) => { e.stopPropagation(); chooseWbwLang(l); }}
-                  className={`px-3 py-1.5 rounded-lg text-xs font-bold border transition-all ${wbwLang===l?"bg-amber-500 text-white border-amber-600":`${darkMode?"border-gray-700 text-gray-300":"border-gray-200 text-gray-600"} hover:border-amber-400`}`}>
-                  {l === "en" ? "English" : "اردو"}
+                  className={`inline-flex items-center justify-center min-h-[44px] px-5 rounded-xl text-sm font-bold border transition-all ${wbwLang===l?"bg-amber-500 text-white border-amber-600":`${darkMode?"border-gray-700 text-gray-300":"border-gray-200 text-gray-600"} hover:border-amber-400`}`}>
+                  {l === "en" ? "English" : <span lang="ur" style={{ fontFamily: URDU_FONT, fontSize:"20px", lineHeight:"1.5" }}>اردو</span>}
                 </button>
               ))}
             </div>
