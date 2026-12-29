@@ -69,8 +69,9 @@ export default function AboutPage() {
           <div className="space-y-4 text-efe-muted text-base leading-relaxed">
             <p>
               EduForEveryone was founded and built by <strong className="text-efe-fg">Azlan Mahmood</strong>, a member of
-              the Association of Chartered Certified Accountants (ACCA). It is an independent
-              project, developed and maintained by one person rather than a company or institution.
+              the Association of Chartered Certified Accountants (ACCA). It is owned and managed by{" "}
+              <strong className="text-efe-fg">Mahmood &amp; Sons Technologies (Private) Limited</strong>, a company
+              registered in Pakistan.
             </p>
             <p>
               The platform exists to address a single problem: access. Quality courses, study
@@ -88,12 +89,31 @@ export default function AboutPage() {
               IELTS partners or GMAC. Practice scores are estimates, not official results.
             </p>
             <p>
-              The project is run by a Kashmiri Pakistani national working in Saudi Arabia, built in
-              personal time out of a belief that access to education should not depend on what a
-              student can afford. Its purpose is straightforward: to make meaningful educational
+              The project was started by a Kashmiri Pakistani national working in Saudi Arabia, out of a
+              belief that access to education should not depend on what a student can afford. Its purpose is straightforward: to make meaningful educational
               practice available to anyone who needs it.
             </p>
           </div>
+        </Card>
+
+        {/* Company details */}
+        <Card className="p-8 mb-12">
+          <h2 className="text-2xl font-bold text-efe-fg font-display mb-4">Company Information</h2>
+          <dl className="space-y-4 text-base">
+            {[
+              { label: "Company", value: "Mahmood & Sons Technologies (Private) Limited" },
+              { label: "SECP registration number (CUIN)", value: "0369490" },
+              {
+                label: "Registered office",
+                value: "Double Flat, 2nd Floor, Satti Plaza, Gul Ahmed Block, Phase 4-C (C11-4), Ghauri Town, Islamabad, Pakistan",
+              },
+            ].map((d) => (
+              <div key={d.label}>
+                <dt className="text-sm text-efe-muted">{d.label}</dt>
+                <dd className="font-semibold text-efe-fg">{d.value}</dd>
+              </div>
+            ))}
+          </dl>
         </Card>
 
         {/* What's on the site */}

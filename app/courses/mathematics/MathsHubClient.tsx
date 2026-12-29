@@ -27,7 +27,7 @@ import type { MathsHubSection, MathsHubTopic } from "./page";
 // the other course hubs). Maths has no 3D step.
 const STEPS: HowItWorksStep[] = [
   { title: "Start here", text: "See what you will learn and the key words for the topic." },
-  { title: "Watch", text: "A short video lesson on the topic.", soon: true },
+  { title: "Watch", text: "A short video lesson. Ready for the first topics, with more being added." },
   { title: "Read the notes", text: "Plain English notes with real-life examples, solved step by step." },
   { title: "Mind map", text: "The whole topic on one page, to see how the ideas link." },
   { title: "Flashcards", text: "Test your memory of rules, formulas and key words." },

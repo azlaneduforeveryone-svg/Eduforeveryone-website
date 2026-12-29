@@ -9,6 +9,8 @@
 // server-only files so they never land in a client bundle.
 
 /** Which syllabus a student follows. */
+import { attachTopicVideos } from "./topicVideos";
+
 export type PhysicsLevel = "olevel" | "core" | "extended";
 
 export const PHYSICS_LEVELS: { id: PhysicsLevel; label: string; short: string; code: string }[] = [
@@ -125,6 +127,9 @@ export const PHYSICS_SECTIONS: PhysicsSectionMeta[] = [
     t("6.2.3", 6, "The Universe", "the-universe", "6.2.3", "part"),
   ]},
 ];
+
+// Lesson videos live in topicVideos.ts.
+attachTopicVideos(PHYSICS_SECTIONS);
 
 export const ALL_PHYSICS_TOPICS: PhysicsTopicMeta[] = PHYSICS_SECTIONS.flatMap((s) => s.topics);
 

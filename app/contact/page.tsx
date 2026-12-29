@@ -2,6 +2,14 @@ import type { Metadata } from "next";
 import PageHeader from "@/components/ui/PageHeader";
 import SectionHeader from "@/components/ui/SectionHeader";
 import Card from "@/components/ui/Card";
+import { SOCIAL_LINKS, YOUTUBE_CHANNELS } from "@/lib/social";
+
+const FOLLOW_LINKS = [
+  { name: "Facebook", detail: "Edu For Everyone", url: SOCIAL_LINKS.facebook },
+  { name: "Instagram", detail: "@eduforeveryonecom", url: SOCIAL_LINKS.instagram },
+  { name: "TikTok", detail: "@edu.for.everyone", url: SOCIAL_LINKS.tiktok },
+  ...YOUTUBE_CHANNELS.map((c) => ({ name: `YouTube ${c.subject}`, detail: "O Level and IGCSE lessons", url: c.url })),
+];
 
 export const metadata: Metadata = {
   title: "Contact Us | EduForEveryone",
@@ -52,6 +60,29 @@ export default function ContactPage() {
             </span>
           </Card>
         </div>
+
+        {/* Social media */}
+        <Card className="p-8 mb-12">
+          <SectionHeader title="Follow Us" />
+          <ul className="grid sm:grid-cols-2 gap-3">
+            {FOLLOW_LINKS.map((l) => (
+              <li key={l.url}>
+                <a
+                  href={l.url}
+                  target="_blank"
+                  rel="noopener"
+                  className="flex items-center justify-between gap-3 min-h-[52px] px-4 py-3 rounded-xl border border-efe-line hover:border-efe-accent hover:bg-efe-accent-soft transition-colors"
+                >
+                  <span className="min-w-0">
+                    <span className="block font-semibold text-efe-fg text-sm">{l.name}</span>
+                    <span className="block text-efe-muted text-xs break-words">{l.detail}</span>
+                  </span>
+                  <span className="text-efe-accent-ink text-sm font-semibold shrink-0">Open</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </Card>
 
         {/* What to contact about */}
         <Card className="p-8 mb-12">

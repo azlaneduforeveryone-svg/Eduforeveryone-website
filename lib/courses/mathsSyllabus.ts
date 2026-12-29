@@ -8,6 +8,8 @@
 // server-only files so they never land in a client bundle.
 
 /** Which syllabus a student follows. */
+import { attachTopicVideos } from "./topicVideos";
+
 export type MathsLevel = "olevel" | "core" | "extended";
 
 export const MATHS_LEVELS: { id: MathsLevel; label: string; short: string; code: string }[] = [
@@ -140,6 +142,9 @@ export const MATHS_SECTIONS: MathsSectionMeta[] = [
     t("9.7", 9, "Histograms", "histograms", "9.7", "extended"),
   ]},
 ];
+
+// Lesson videos live in topicVideos.ts.
+attachTopicVideos(MATHS_SECTIONS);
 
 export const ALL_MATHS_TOPICS: MathsTopicMeta[] = MATHS_SECTIONS.flatMap((s) => s.topics);
 

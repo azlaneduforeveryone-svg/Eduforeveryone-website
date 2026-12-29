@@ -16,7 +16,7 @@ import Script from 'next/script';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import JsonLd from '@/components/JsonLd';
 import { AuthProvider } from '@/contexts/AuthContext';
-import { SOCIAL_LINKS } from '@/lib/social';
+import { SOCIAL_LINKS, YOUTUBE_CHANNELS } from '@/lib/social';
 import ServiceWorkerRegistrar from '@/components/pwa/ServiceWorkerRegistrar';
 import MobileTabBar from '@/components/pwa/MobileTabBar';
 
@@ -140,7 +140,7 @@ export default function RootLayout({
           name: "EduForEveryone",
           url: "https://eduforeveryone.com",
           logo: "https://eduforeveryone.com/Main_Logo.jpg",
-          sameAs: Object.values(SOCIAL_LINKS).filter(Boolean),
+          sameAs: [...Object.values(SOCIAL_LINKS).filter(Boolean), ...YOUTUBE_CHANNELS.map((c) => c.url)],
         }} />
         <AuthProvider>
 
