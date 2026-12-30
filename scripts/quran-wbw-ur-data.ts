@@ -4,7 +4,8 @@
  * Urdu: "Urdu wbw translation", Quranic Universal Library (QUL)
  * (qul.tarteel.ai/resources/translation/urdu-wbw-translation). The same source
  * file the Quran Word Meanings game uses. The wording is never changed, only
- * repeated spaces are collapsed and ten ayahs with misplaced meanings are corrected
+ * repeated spaces are collapsed and ten ayahs with misplaced meanings are corrected,
+ * and 15 empty words take the meaning of the same Arabic word in another ayah
  * (scripts/quran-wbw-fixes.ts).
  *
  * Keyed by the same QUL word numbers as the tajweed file, so word N of the
@@ -19,7 +20,7 @@
 import { createHash } from "crypto";
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from "fs";
 import { join } from "path";
-import { correctUrduWbw } from "./quran-wbw-fixes";
+import { correctUrduWbw, fillSameUrduWords } from "./quran-wbw-fixes";
 
 const ROOT = join(__dirname, "..");
 const TAJWEED_SRC = join(ROOT, "data/quran/source/qul-qpc-hafs-tajweed-wbw.json");
@@ -45,9 +46,12 @@ function buildAll() {
   if (sha(TAJWEED_SRC) !== TAJWEED_SHA256) fail("QUL tajweed source changed.");
   if (sha(UR_SRC) !== UR_SHA256) fail("QUL Urdu word-by-word source changed. It must not be edited.");
 
-  type TV = { surah: string; ayah: string; word: string };
+  type TV = { surah: string; ayah: string; word: string; text: string };
   const arabic = Object.values(JSON.parse(readFileSync(TAJWEED_SRC, "utf8")) as Record<string, TV>);
-  const urdu = correctUrduWbw(JSON.parse(readFileSync(UR_SRC, "utf8")) as Record<string, string>);
+  const arabicOf = new Map(arabic.map(v => [`${+v.surah}:${+v.ayah}:${+v.word}`, v.text] as [string, string]));
+  const urdu = fillSameUrduWords(
+    correctUrduWbw(JSON.parse(readFileSync(UR_SRC, "utf8")) as Record<string, string>),
+    ref => arabicOf.get(ref));
 
   const lengths = new Map<string, number>();
   const refs = new Set<string>();

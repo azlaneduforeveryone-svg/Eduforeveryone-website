@@ -25,8 +25,9 @@ const INDOPAK_FONT = join(ROOT, "data/quran/fonts/alquran-indopak-quranwbw.woff2
 const TAJWEED_SRC = join(ROOT, "data/quran/source/qul-qpc-hafs-tajweed-wbw.json");
 const OUT = join(ROOT, "data/quran/indopak");
 
-// SHA-256 of the files exactly as downloaded from QUL (6 Nov 2026).
-const INDOPAK_SHA256 = "4b803f399a82b8cc7267b05b3584c6f2052679811b8b87cab5605cf76e956eb3";
+// SHA-256 of the files exactly as downloaded from QUL. Font and tajweed: 6 Nov 2026.
+// Indo-Pak text: 30 Dec 2026 (QUL change log 95, words corrected in 4:15, 27:21, 30:45, 39:56 and 59:13).
+const INDOPAK_SHA256 = "2679242eb13454f49b58321c5453ae3cc7aace8a8cdda977bbcda100514df122";
 const FONT_SHA256 = "01f10434c0f0e30303647603e0018fb9fe08b81e3e7716804e00dfc37d2b5a7c";
 const TAJWEED_SHA256 = "cd0b16e25cd69dbfddad11c5d2fb509c1f252bb6ccb249cf74f224a6d10908b7";
 

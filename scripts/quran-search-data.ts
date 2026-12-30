@@ -14,7 +14,7 @@
 import { createHash } from "crypto";
 import { readFileSync, writeFileSync, mkdirSync } from "fs";
 import { join } from "path";
-import { correctEnglishWbw, correctUrduWbw } from "./quran-wbw-fixes";
+import { correctEnglishWbw, correctUrduWbw, fillSameUrduWords } from "./quran-wbw-fixes";
 
 const ROOT = join(__dirname, "..");
 const READER_SRC = join(ROOT, "data/quran/source/qul-qpc-hafs.json");
@@ -24,6 +24,8 @@ const OUT = join(ROOT, "public/quran/search");
 
 const READER_SHA256 = "93864197a949dac54f324875f41348875455bb138b7abdfde43daefe87230403";
 const EN_SHA256 = "33a66d94fc955e8e33880ef4a0e122c9528315776af76fb203024cd867d027c5";
+// Only used to check that a copied Urdu meaning comes from the same Arabic word.
+const TAJWEED_SRC = join(ROOT, "data/quran/source/qul-qpc-hafs-tajweed-wbw.json");
 const UR_SHA256 = "005f2ad0cdcb0bb18ed1e368c4d622162569e62ca78d17e0434a95f0848f4ace";
 
 const sha = (p: string) => createHash("sha256").update(readFileSync(p)).digest("hex");
@@ -48,7 +50,12 @@ function build(): Map<string, string> {
     .sort((a, b) => a.surah - b.surah || a.ayah - b.ayah);
   if (reader.length !== 6236) fail(`Reader source has ${reader.length} ayahs`);
   const en = correctEnglishWbw(JSON.parse(readFileSync(EN_SRC, "utf8")) as Record<string, string>);
-  const ur = correctUrduWbw(JSON.parse(readFileSync(UR_SRC, "utf8")) as Record<string, string>);
+  type TV = { surah: string; ayah: string; word: string; text: string };
+  const arabicOf = new Map(Object.values(JSON.parse(readFileSync(TAJWEED_SRC, "utf8")) as Record<string, TV>)
+    .map(v => [`${+v.surah}:${+v.ayah}:${+v.word}`, v.text] as [string, string]));
+  const ur = fillSameUrduWords(
+    correctUrduWbw(JSON.parse(readFileSync(UR_SRC, "utf8")) as Record<string, string>),
+    ref => arabicOf.get(ref));
 
   const counts: number[] = [];
   const ar: string[] = [], enA: string[][] = [], urA: string[][] = [];
