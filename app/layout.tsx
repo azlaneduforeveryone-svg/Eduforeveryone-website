@@ -14,6 +14,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import Script from 'next/script';
 import { SpeedInsights } from '@vercel/speed-insights/next';
+import { Analytics } from '@vercel/analytics/next';
 import JsonLd from '@/components/JsonLd';
 import { AuthProvider } from '@/contexts/AuthContext';
 import { SOCIAL_LINKS, YOUTUBE_CHANNELS } from '@/lib/social';
@@ -186,6 +187,7 @@ export default function RootLayout({
           />
           <MobileTabBar />
           <SpeedInsights />
+          <Analytics />
 
         </AuthProvider>
       </body>

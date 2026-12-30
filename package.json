@@ -24,6 +24,7 @@
     "check-links": "blc https://eduforeveryone.com -ro --exclude britishcouncil.org --exclude idp.com"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "@vercel/speed-insights": "^2.1.1",
     "exceljs": "^4.4.0",
     "firebase": "^12.14.0",
